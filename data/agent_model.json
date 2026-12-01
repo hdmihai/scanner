@@ -1,50 +1,50 @@
 {
   "model": {
     "weights": {
-      "trend": -0.021978,
-      "momentum": 0.007956,
-      "volatility": -0.296478,
-      "volume": -0.163922,
+      "trend": -0.02206,
+      "momentum": 0.007886,
+      "volatility": -0.297212,
+      "volume": -0.164763,
       "persistence_n": 0.0,
-      "ev_ema_fast": -0.058871,
-      "ev_ema_stack": 0.245261,
-      "ev_supertrend": -0.00797,
-      "ev_macd": 0.167955,
-      "ev_vwap": 0.195376,
-      "ev_poc": 0.009215,
-      "ev_value_area": 0.030051,
-      "ev_rsi": -0.151252,
+      "ev_ema_fast": -0.058829,
+      "ev_ema_stack": 0.244419,
+      "ev_supertrend": -0.007288,
+      "ev_macd": 0.168074,
+      "ev_vwap": 0.195019,
+      "ev_poc": 0.008373,
+      "ev_value_area": 0.029462,
+      "ev_rsi": -0.151146,
       "ev_volume": 0.0,
       "ev_volatility": 0.0,
       "ev_order_flow": 0.0,
       "ev_book_imbalance": 0.0,
       "ev_liq_magnet": 0.0,
-      "ev_ichimoku": 0.023632,
-      "ev_ma_cross": 0.198736,
-      "ev_regime": 0.238784,
-      "ev_mtf_align": -0.113862,
+      "ev_ichimoku": 0.02388,
+      "ev_ma_cross": 0.197894,
+      "ev_regime": 0.238912,
+      "ev_mtf_align": -0.114283,
       "ev_elliott": 0.009301,
-      "ev_liq_struct": -0.010746,
+      "ev_liq_struct": -0.010719,
       "ev_liq_sweep": -0.015474,
-      "ev_altseason": -0.040506,
+      "ev_altseason": -0.041146,
       "ev_analyst": 0.052508,
-      "ev_fusion": 0.03835,
+      "ev_fusion": 0.038045,
       "ob_imbalance": -8.9e-05,
       "funding_z": 0.0,
       "oi_change": -4.8e-05,
-      "liq_change": -0.114524
+      "liq_change": -0.117353
     },
-    "bias": -1.030762
+    "bias": -1.031604
   },
-  "samples_trained": 21291,
+  "samples_trained": 21292,
   "last_trained_scan_ts": 0.0,
   "agent": {
-    "correct": 14115,
-    "total": 21291
+    "correct": 14116,
+    "total": 21292
   },
   "baseline": {
     "correct": 6931,
-    "total": 21291
+    "total": 21292
   },
   "by_direction": {
     "LONG": {
@@ -53,18 +53,13 @@
       "total": 10305
     },
     "SHORT": {
-      "agent": 7218,
+      "agent": 7219,
       "baseline": 3616,
-      "total": 10986
+      "total": 10987
     }
   },
   "first_scan_ts": 1518552000.0,
   "pairs": [
-    [
-      0.35904,
-      1.0,
-      2.099
-    ],
     [
       0.37441,
       0.0,
@@ -15059,6 +15054,11 @@
       0.2406,
       0.0,
       -1.05
+    ],
+    [
+      0.1988,
+      0.0,
+      -1.045
     ]
   ],
   "recent": [
@@ -15066,7 +15066,6 @@
     1,
     1,
     1,
-    1,
     0,
     1,
     0,
@@ -15253,6 +15252,7 @@
     1,
     1,
     0,
+    1,
     1,
     1,
     1,
@@ -15268,7 +15268,6 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     1,
@@ -15455,6 +15454,7 @@
     0,
     0,
     1,
+    0,
     0,
     0,
     0,
@@ -20577,10 +20577,6 @@
   "source": "plans-v6-4h",
   "feature_version": "f8",
   "score_pairs": [
-    [
-      0.45,
-      1.0
-    ],
     [
       0.67,
       0.0
@@ -32576,30 +32572,34 @@
     [
       0.52,
       0.0
+    ],
+    [
+      0.51,
+      0.0
     ]
   ],
-  "last_event_ts": 1796084362.751,
+  "last_event_ts": 1796113242.023,
   "learning_rate": 0.00424,
   "eval_version": "causal-v1",
   "live": {
-    "n": 177,
-    "auc": 0.692,
-    "ci_low": 0.572,
-    "ci_high": 0.821,
-    "avg_r": -0.253
+    "n": 178,
+    "auc": 0.694,
+    "ci_low": 0.575,
+    "ci_high": 0.823,
+    "avg_r": -0.257
   },
-  "status_reason": "treimea de sus a agentului da -0.077R vs -0.066R pe toate - avantaj -0.011R, sub pragul de +0.05R. Filtrul nu adauga destula valoare.",
-  "days_covered": 3212.18,
-  "balanced_agent": 66.31523884705982,
-  "balanced_baseline": 32.541734339139055,
+  "status_reason": "treimea de sus a agentului da -0.077R vs -0.067R pe toate - avantaj -0.010R, sub pragul de +0.05R. Filtrul nu adauga destula valoare.",
+  "days_covered": 3212.51,
+  "balanced_agent": 66.31679970069166,
+  "balanced_baseline": 32.54023644987877,
   "balanced_directions": [
     "LONG",
     "SHORT"
   ],
-  "auc": 0.5991338363819546,
-  "auc_score_baseline": 0.5562559372461658,
+  "auc": 0.5992144640198716,
+  "auc_score_baseline": 0.5565299573946587,
   "agent_superior": true,
-  "majority_baseline": 68.36666666666666,
+  "majority_baseline": 68.4,
   "learning_status": "STALLED",
   "stalled_days": 50,
   "predicted_positive_rate": 6.666666666666667,
@@ -32673,7 +32673,7 @@
       83
     ],
     "ev_elliott": [
-      73,
+      72,
       76
     ],
     "ev_liq_struct": [
