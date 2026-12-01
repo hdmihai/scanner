@@ -1,8 +1,1854 @@
 {
-  "scan_time": "2026-12-01 13:47 UTC",
+  "scan_time": "2026-12-01 14:47 UTC",
   "timeframe": "4h",
   "exchange": "okx",
   "symbols": {
+    "SOL/USDT": {
+      "direction": "LONG",
+      "score": 57,
+      "probability": 70.0,
+      "components": {
+        "trend": 0.05,
+        "momentum": 0.532,
+        "volatility": 0.941,
+        "volume": 0.744
+      },
+      "price": 73.62,
+      "atr": 1.5585714,
+      "persistence": 7,
+      "age_minutes": 387,
+      "indicators": {
+        "emas": {
+          "ema9": 72.44508329763428,
+          "ema20": 71.88818413363143,
+          "ema50": 71.69468268946117,
+          "ema100": 73.75232582038515,
+          "ema200": 81.59082041181395
+        },
+        "vwap": 71.31671850785682,
+        "volume_profile": {
+          "poc": 71.31208333,
+          "vah": 93.50208333,
+          "val": 67.61375,
+          "value_area_pct": 72.0
+        },
+        "supertrend": {
+          "direction": "BULLISH",
+          "level": 69.10982275
+        },
+        "macd": {
+          "macd": 0.48613403,
+          "signal": 0.23507707,
+          "histogram": 0.25105696,
+          "bullish": true
+        },
+        "price": 73.62,
+        "price_vs_value_area": "IN VALUE AREA"
+      },
+      "structure": {
+        "resistance": [
+          98.16,
+          91.6,
+          90.0
+        ],
+        "support": [
+          67.38,
+          65.84,
+          64.84
+        ]
+      },
+      "fibonacci": {
+        "swing_high": 78.5,
+        "swing_low": 64.84,
+        "retracement": {
+          "0.236": 75.27624,
+          "0.382": 73.28188,
+          "0.5": 71.67,
+          "0.618": 70.05812,
+          "0.786": 67.76324
+        },
+        "extension": {
+          "1.272": 82.21552,
+          "1.618": 86.94188,
+          "2.0": 92.16
+        }
+      },
+      "plan": {
+        "entry": 72.840714,
+        "sl": 71.282143,
+        "signal_price": 73.62,
+        "tp1": 90.0,
+        "tp2": 90.779286,
+        "expected_r": 11.51
+      },
+      "forecast": {
+        "solid": [
+          {
+            "idx": 256,
+            "price": 74.09
+          },
+          {
+            "idx": 258,
+            "price": 73.62
+          }
+        ],
+        "path": [
+          {
+            "label": "ACUM",
+            "price": 73.62,
+            "idx": 258,
+            "projected": false
+          },
+          {
+            "label": "(W3)",
+            "price": 76.25367999999999,
+            "idx": 274,
+            "projected": true
+          },
+          {
+            "label": "(W4)",
+            "price": 73.92971424,
+            "idx": 278,
+            "projected": true
+          },
+          {
+            "label": "(W5)",
+            "price": 78.33832847999999,
+            "idx": 282,
+            "projected": true
+          }
+        ],
+        "source": "elliott",
+        "hist": {
+          "n": 4901,
+          "win_rate": 28.6,
+          "median_bars_win": 16,
+          "median_bars_all": 6
+        },
+        "confidence": 0.5462,
+        "next_entry": null,
+        "plan_dir": "LONG"
+      },
+      "sparkline": [
+        69.7,
+        69.33,
+        67.8,
+        67.54,
+        67.72,
+        70.33,
+        70.48,
+        71.04,
+        70.84,
+        70.88,
+        71.06,
+        71.29,
+        71.03,
+        72.75,
+        73.3,
+        73.16,
+        72.16,
+        72.04,
+        71.66,
+        71.73,
+        71.26,
+        70.96,
+        70.69,
+        70.56,
+        70.53,
+        70.35,
+        70.74,
+        70.5,
+        72.08,
+        72.28,
+        71.4,
+        72.0,
+        71.76,
+        71.03,
+        70.72,
+        70.32,
+        72.56,
+        73.93,
+        73.18,
+        73.62
+      ],
+      "candles": [
+        [
+          1794830400000,
+          71.38,
+          72.94,
+          69.9,
+          70.79,
+          287324.67
+        ],
+        [
+          1794844800000,
+          70.78,
+          71.88,
+          70.21,
+          71.55,
+          125933.82
+        ],
+        [
+          1794859200000,
+          71.54,
+          72.26,
+          70.99,
+          71.56,
+          110557.54
+        ],
+        [
+          1794873600000,
+          71.57,
+          72.83,
+          71.3,
+          72.83,
+          177203.36
+        ],
+        [
+          1794888000000,
+          72.82,
+          73.3,
+          72.07,
+          72.93,
+          156204.32
+        ],
+        [
+          1794902400000,
+          72.96,
+          73.54,
+          72.05,
+          73.5,
+          138618.04
+        ],
+        [
+          1794916800000,
+          73.5,
+          74.33,
+          71.05,
+          72.46,
+          333370.27
+        ],
+        [
+          1794931200000,
+          72.45,
+          73.03,
+          71.7,
+          72.83,
+          152774.17
+        ],
+        [
+          1794945600000,
+          72.84,
+          75.78,
+          72.7,
+          75.19,
+          203231.06
+        ],
+        [
+          1794960000000,
+          75.18,
+          75.42,
+          74.05,
+          74.8,
+          141510.38
+        ],
+        [
+          1794974400000,
+          74.8,
+          75.65,
+          74.6,
+          75.18,
+          133055.68
+        ],
+        [
+          1794988800000,
+          75.17,
+          75.23,
+          74.32,
+          74.44,
+          163737.9
+        ],
+        [
+          1795003200000,
+          74.43,
+          75.05,
+          73.15,
+          73.48,
+          212739.41
+        ],
+        [
+          1795017600000,
+          73.48,
+          74.3,
+          72.22,
+          73.11,
+          173334.97
+        ],
+        [
+          1795032000000,
+          73.11,
+          73.98,
+          72.31,
+          73.63,
+          92475.74
+        ],
+        [
+          1795046400000,
+          73.63,
+          74.3,
+          72.89,
+          74.23,
+          89446.43
+        ],
+        [
+          1795060800000,
+          74.23,
+          75.33,
+          74.23,
+          74.95,
+          77238.57
+        ],
+        [
+          1795075200000,
+          74.94,
+          75.09,
+          74.26,
+          74.86,
+          129138.91
+        ],
+        [
+          1795089600000,
+          74.86,
+          75.65,
+          73.5,
+          73.56,
+          183655.5
+        ],
+        [
+          1795104000000,
+          73.55,
+          74.68,
+          72.67,
+          73.57,
+          158152.18
+        ],
+        [
+          1795118400000,
+          73.57,
+          73.58,
+          72.1,
+          73.15,
+          152003.79
+        ],
+        [
+          1795132800000,
+          73.15,
+          73.55,
+          71.58,
+          72.9,
+          226478.85
+        ],
+        [
+          1795147200000,
+          72.91,
+          72.93,
+          71.89,
+          72.66,
+          99240.35
+        ],
+        [
+          1795161600000,
+          72.66,
+          72.85,
+          71.64,
+          71.79,
+          79580.18
+        ],
+        [
+          1795176000000,
+          71.78,
+          71.83,
+          67.91,
+          68.37,
+          382669.07
+        ],
+        [
+          1795190400000,
+          68.36,
+          69.77,
+          67.46,
+          68.22,
+          329341.67
+        ],
+        [
+          1795204800000,
+          68.21,
+          69.62,
+          67.15,
+          68.88,
+          202340.85
+        ],
+        [
+          1795219200000,
+          68.87,
+          69.2,
+          65.76,
+          66.3,
+          367035.17
+        ],
+        [
+          1795233600000,
+          66.29,
+          68.53,
+          64.84,
+          67.41,
+          536523.05
+        ],
+        [
+          1795248000000,
+          67.41,
+          69.43,
+          66.7,
+          68.86,
+          161105.88
+        ],
+        [
+          1795262400000,
+          68.86,
+          71.12,
+          68.74,
+          70.42,
+          322031.24
+        ],
+        [
+          1795276800000,
+          70.41,
+          70.99,
+          70.11,
+          70.64,
+          96485.59
+        ],
+        [
+          1795291200000,
+          70.63,
+          70.72,
+          70.04,
+          70.31,
+          53707.65
+        ],
+        [
+          1795305600000,
+          70.3,
+          70.52,
+          69.21,
+          69.47,
+          107350.7
+        ],
+        [
+          1795320000000,
+          69.49,
+          69.85,
+          68.74,
+          69.21,
+          88030.58
+        ],
+        [
+          1795334400000,
+          69.2,
+          70.94,
+          69.17,
+          70.64,
+          130460.33
+        ],
+        [
+          1795348800000,
+          70.64,
+          71.41,
+          69.78,
+          70.33,
+          104314.88
+        ],
+        [
+          1795363200000,
+          70.32,
+          70.77,
+          70.15,
+          70.32,
+          61576.06
+        ],
+        [
+          1795377600000,
+          70.31,
+          70.8,
+          69.92,
+          70.73,
+          67331.4
+        ],
+        [
+          1795392000000,
+          70.74,
+          71.78,
+          69.89,
+          71.38,
+          139679.02
+        ],
+        [
+          1795406400000,
+          71.39,
+          72.38,
+          71.17,
+          72.06,
+          102197.77
+        ],
+        [
+          1795420800000,
+          72.06,
+          72.84,
+          71.93,
+          72.53,
+          124525.16
+        ],
+        [
+          1795435200000,
+          72.54,
+          78.5,
+          71.83,
+          75.67,
+          748305.36
+        ],
+        [
+          1795449600000,
+          75.67,
+          75.91,
+          72.4,
+          73.07,
+          370038.12
+        ],
+        [
+          1795464000000,
+          73.08,
+          73.43,
+          71.61,
+          72.03,
+          184669.99
+        ],
+        [
+          1795478400000,
+          72.02,
+          72.69,
+          70.12,
+          71.39,
+          234383.83
+        ],
+        [
+          1795492800000,
+          71.4,
+          72.1,
+          71.35,
+          71.5,
+          126007.93
+        ],
+        [
+          1795507200000,
+          71.49,
+          71.69,
+          69.95,
+          70.9,
+          128640.18
+        ],
+        [
+          1795521600000,
+          70.9,
+          70.99,
+          68.58,
+          69.06,
+          240444.46
+        ],
+        [
+          1795536000000,
+          69.06,
+          69.85,
+          68.58,
+          69.02,
+          115901.46
+        ],
+        [
+          1795550400000,
+          69.03,
+          70.13,
+          68.91,
+          69.7,
+          65129.86
+        ],
+        [
+          1795564800000,
+          69.7,
+          69.92,
+          68.49,
+          69.33,
+          143242.18
+        ],
+        [
+          1795579200000,
+          69.33,
+          69.42,
+          67.72,
+          67.8,
+          162706.95
+        ],
+        [
+          1795593600000,
+          67.83,
+          68.5,
+          67.28,
+          67.54,
+          113403.47
+        ],
+        [
+          1795608000000,
+          67.55,
+          68.1,
+          65.84,
+          67.72,
+          325616.51
+        ],
+        [
+          1795622400000,
+          67.71,
+          71.07,
+          67.23,
+          70.33,
+          202675.47
+        ],
+        [
+          1795636800000,
+          70.34,
+          71.0,
+          70.11,
+          70.48,
+          174469.48
+        ],
+        [
+          1795651200000,
+          70.48,
+          71.94,
+          70.4,
+          71.04,
+          138731.61
+        ],
+        [
+          1795665600000,
+          71.04,
+          71.42,
+          70.55,
+          70.84,
+          78292.11
+        ],
+        [
+          1795680000000,
+          70.85,
+          71.37,
+          70.45,
+          70.88,
+          119799.16
+        ],
+        [
+          1795694400000,
+          70.87,
+          71.61,
+          69.79,
+          71.06,
+          150656.06
+        ],
+        [
+          1795708800000,
+          71.06,
+          71.58,
+          70.55,
+          71.29,
+          53836.36
+        ],
+        [
+          1795723200000,
+          71.29,
+          71.84,
+          70.84,
+          71.03,
+          45800.05
+        ],
+        [
+          1795737600000,
+          71.03,
+          73.21,
+          70.92,
+          72.75,
+          142001.28
+        ],
+        [
+          1795752000000,
+          72.74,
+          73.55,
+          72.51,
+          73.3,
+          133931.16
+        ],
+        [
+          1795766400000,
+          73.29,
+          73.93,
+          72.89,
+          73.16,
+          111663.4
+        ],
+        [
+          1795780800000,
+          73.15,
+          73.53,
+          70.13,
+          72.16,
+          311298.86
+        ],
+        [
+          1795795200000,
+          72.15,
+          72.66,
+          71.35,
+          72.04,
+          158665.85
+        ],
+        [
+          1795809600000,
+          72.05,
+          72.16,
+          71.27,
+          71.66,
+          37729.1
+        ],
+        [
+          1795824000000,
+          71.66,
+          72.28,
+          71.52,
+          71.73,
+          58132.06
+        ],
+        [
+          1795838400000,
+          71.73,
+          71.8,
+          70.77,
+          71.26,
+          54739.87
+        ],
+        [
+          1795852800000,
+          71.25,
+          71.3,
+          70.47,
+          70.96,
+          57888.63
+        ],
+        [
+          1795867200000,
+          70.95,
+          71.2,
+          70.13,
+          70.69,
+          61254.37
+        ],
+        [
+          1795881600000,
+          70.68,
+          70.84,
+          70.08,
+          70.56,
+          52479.68
+        ],
+        [
+          1795896000000,
+          70.58,
+          70.75,
+          70.08,
+          70.53,
+          34343.13
+        ],
+        [
+          1795910400000,
+          70.53,
+          70.75,
+          70.14,
+          70.35,
+          43790.87
+        ],
+        [
+          1795924800000,
+          70.36,
+          71.21,
+          70.25,
+          70.74,
+          55788.43
+        ],
+        [
+          1795939200000,
+          70.74,
+          70.9,
+          69.12,
+          70.5,
+          154407.59
+        ],
+        [
+          1795953600000,
+          70.5,
+          72.32,
+          70.16,
+          72.08,
+          110715.89
+        ],
+        [
+          1795968000000,
+          72.09,
+          72.88,
+          71.68,
+          72.28,
+          57240.57
+        ],
+        [
+          1795982400000,
+          72.27,
+          72.38,
+          69.75,
+          71.4,
+          89361.15
+        ],
+        [
+          1795996800000,
+          71.39,
+          72.35,
+          70.76,
+          72.0,
+          82212.09
+        ],
+        [
+          1796011200000,
+          72.01,
+          72.33,
+          71.52,
+          71.76,
+          58623.5
+        ],
+        [
+          1796025600000,
+          71.75,
+          71.95,
+          71.0,
+          71.03,
+          51896.4
+        ],
+        [
+          1796040000000,
+          71.03,
+          71.79,
+          70.17,
+          70.72,
+          181673.45
+        ],
+        [
+          1796054400000,
+          70.72,
+          71.55,
+          70.23,
+          70.32,
+          85196.65
+        ],
+        [
+          1796068800000,
+          70.34,
+          72.87,
+          70.21,
+          72.56,
+          110951.02
+        ],
+        [
+          1796083200000,
+          72.56,
+          74.09,
+          71.96,
+          73.93,
+          146814.99
+        ],
+        [
+          1796097600000,
+          73.93,
+          73.95,
+          72.92,
+          73.18,
+          103041.93
+        ],
+        [
+          1796112000000,
+          73.17,
+          73.96,
+          72.98,
+          73.62,
+          94136.49
+        ]
+      ],
+      "ema20": [
+        73.946731,
+        73.718471,
+        73.512902,
+        73.447864,
+        73.398544,
+        73.408206,
+        73.317901,
+        73.271434,
+        73.454155,
+        73.58233,
+        73.734489,
+        73.801681,
+        73.771045,
+        73.708088,
+        73.700651,
+        73.751065,
+        73.865249,
+        73.959988,
+        73.921894,
+        73.88838,
+        73.818058,
+        73.730624,
+        73.62866,
+        73.453549,
+        72.969402,
+        72.517078,
+        72.170689,
+        71.611576,
+        71.211426,
+        70.987481,
+        70.933435,
+        70.905489,
+        70.848776,
+        70.717464,
+        70.573896,
+        70.580191,
+        70.556364,
+        70.533853,
+        70.552533,
+        70.63134,
+        70.767403,
+        70.935269,
+        71.386196,
+        71.546558,
+        71.5926,
+        71.573305,
+        71.566324,
+        71.502864,
+        71.27021,
+        71.055905,
+        70.926771,
+        70.774697,
+        70.491393,
+        70.210308,
+        69.973136,
+        70.007123,
+        70.052159,
+        70.146239,
+        70.212311,
+        70.275901,
+        70.350577,
+        70.440046,
+        70.496232,
+        70.710876,
+        70.95746,
+        71.167225,
+        71.261775,
+        71.335892,
+        71.366759,
+        71.401354,
+        71.387891,
+        71.34714,
+        71.284555,
+        71.21555,
+        71.150259,
+        71.074044,
+        71.042231,
+        70.99059,
+        71.094343,
+        71.207263,
+        71.225619,
+        71.299369,
+        71.343239,
+        71.313407,
+        71.256892,
+        71.167664,
+        71.300267,
+        71.550718,
+        71.705888,
+        71.888184
+      ],
+      "ema50": [
+        79.213056,
+        78.912544,
+        78.624209,
+        78.396985,
+        78.182593,
+        77.998962,
+        77.781748,
+        77.587562,
+        77.49354,
+        77.387911,
+        77.301326,
+        77.189117,
+        77.043662,
+        76.8894,
+        76.761581,
+        76.662303,
+        76.595154,
+        76.527109,
+        76.410751,
+        76.299349,
+        76.175845,
+        76.047381,
+        75.914542,
+        75.752796,
+        75.463274,
+        75.179224,
+        74.932196,
+        74.593678,
+        74.311966,
+        74.098163,
+        73.953921,
+        73.823964,
+        73.686161,
+        73.520821,
+        73.35177,
+        73.245426,
+        73.131095,
+        73.020856,
+        72.931019,
+        72.870195,
+        72.838422,
+        72.826327,
+        72.937844,
+        72.943026,
+        72.907221,
+        72.847723,
+        72.794871,
+        72.720562,
+        72.577011,
+        72.43752,
+        72.330166,
+        72.212513,
+        72.039473,
+        71.863023,
+        71.700552,
+        71.646804,
+        71.601047,
+        71.579046,
+        71.550063,
+        71.523786,
+        71.505599,
+        71.497144,
+        71.478824,
+        71.528674,
+        71.598138,
+        71.659388,
+        71.67902,
+        71.693176,
+        71.691875,
+        71.69337,
+        71.676375,
+        71.648282,
+        71.610702,
+        71.569498,
+        71.528733,
+        71.482509,
+        71.453391,
+        71.416003,
+        71.442042,
+        71.474903,
+        71.471966,
+        71.492673,
+        71.503156,
+        71.484601,
+        71.454617,
+        71.410122,
+        71.455215,
+        71.552266,
+        71.616098,
+        71.694683
+      ],
+      "liq_structure": {
+        "levels": [
+          {
+            "price": 70.014,
+            "side": "SELL",
+            "kind": "EQUAL LOWS",
+            "role": "TARGET",
+            "touches": 5,
+            "swept": false,
+            "distance_pct": -4.9,
+            "label": "STRUCT SELL-SIDE LIQ - 4h - EQUAL LOWS - TARGET",
+            "strength": 0.8419
+          },
+          {
+            "price": 75.715,
+            "side": "BUY",
+            "kind": "EQUAL HIGHS",
+            "role": "ENTRY",
+            "touches": 2,
+            "swept": true,
+            "distance_pct": 2.85,
+            "label": "STRUCT BUY-SIDE LIQ - 4h - EQUAL HIGHS - ENTRY",
+            "strength": 0.4249
+          },
+          {
+            "price": 73.93,
+            "side": "BUY",
+            "kind": "MAJOR SWING HIGH",
+            "role": "ENTRY",
+            "touches": 1,
+            "swept": true,
+            "distance_pct": 0.42,
+            "label": "STRUCT BUY-SIDE LIQ - 4h - MAJOR SWING HIGH - ENTRY",
+            "strength": 0.3074
+          },
+          {
+            "price": 68.93,
+            "side": "SELL",
+            "kind": "EQUAL LOWS",
+            "role": "TARGET",
+            "touches": 2,
+            "swept": false,
+            "distance_pct": -6.37,
+            "label": "STRUCT SELL-SIDE LIQ - 4h - EQUAL LOWS - TARGET",
+            "strength": 0.2932
+          },
+          {
+            "price": 72.22,
+            "side": "SELL",
+            "kind": "MAJOR SWING LOW",
+            "role": "ENTRY",
+            "touches": 1,
+            "swept": true,
+            "distance_pct": -1.9,
+            "label": "STRUCT SELL-SIDE LIQ - 4h - MAJOR SWING LOW - ENTRY",
+            "strength": 0.2415
+          },
+          {
+            "price": 71.05,
+            "side": "SELL",
+            "kind": "MAJOR SWING LOW",
+            "role": "ENTRY",
+            "touches": 1,
+            "swept": true,
+            "distance_pct": -3.49,
+            "label": "STRUCT SELL-SIDE LIQ - 4h - MAJOR SWING LOW - ENTRY",
+            "strength": 0.1963
+          },
+          {
+            "price": 78.5,
+            "side": "BUY",
+            "kind": "MAJOR SWING HIGH",
+            "role": "TARGET",
+            "touches": 1,
+            "swept": false,
+            "distance_pct": 6.63,
+            "label": "STRUCT BUY-SIDE LIQ - 4h - MAJOR SWING HIGH - TARGET",
+            "strength": 0.1433
+          },
+          {
+            "price": 67.38,
+            "side": "SELL",
+            "kind": "MAJOR SWING LOW",
+            "role": "ENTRY",
+            "touches": 1,
+            "swept": true,
+            "distance_pct": -8.48,
+            "label": "STRUCT SELL-SIDE LIQ - 4h - MAJOR SWING LOW - ENTRY",
+            "strength": 0.1237
+          }
+        ],
+        "two_sided_sweep": true,
+        "swept_buy": true,
+        "swept_sell": true,
+        "above": {
+          "price": 73.93,
+          "side": "BUY",
+          "kind": "MAJOR SWING HIGH",
+          "role": "ENTRY",
+          "touches": 1,
+          "swept": true,
+          "distance_pct": 0.42,
+          "label": "STRUCT BUY-SIDE LIQ - 4h - MAJOR SWING HIGH - ENTRY",
+          "strength": 0.3074
+        },
+        "below": {
+          "price": 72.22,
+          "side": "SELL",
+          "kind": "MAJOR SWING LOW",
+          "role": "ENTRY",
+          "touches": 1,
+          "swept": true,
+          "distance_pct": -1.9,
+          "label": "STRUCT SELL-SIDE LIQ - 4h - MAJOR SWING LOW - ENTRY",
+          "strength": 0.2415
+        }
+      },
+      "liq_mtf": {
+        "levels": [
+          {
+            "price": 73.93,
+            "side": "BUY",
+            "tf": "1d",
+            "kind": "SWING HIGH",
+            "role": "TARGET",
+            "swept": false,
+            "touches": 1,
+            "distance_pct": 0.42,
+            "strength": 0.3074
+          },
+          {
+            "price": 75.46333333333334,
+            "side": "BUY",
+            "tf": "1d",
+            "kind": "EQ HIGHS",
+            "role": "TARGET",
+            "swept": true,
+            "touches": 3,
+            "distance_pct": 2.5,
+            "strength": 0.6663
+          },
+          {
+            "price": 78.35799999999999,
+            "side": "BUY",
+            "tf": "1d",
+            "kind": "EQ HIGHS",
+            "role": "TARGET",
+            "swept": false,
+            "touches": 5,
+            "distance_pct": 6.44,
+            "strength": 0.7287
+          },
+          {
+            "price": 83.98,
+            "side": "BUY",
+            "tf": "1w",
+            "kind": "SWING HIGH",
+            "role": "TARGET",
+            "swept": true,
+            "touches": 1,
+            "distance_pct": 14.07,
+            "strength": 0.0874
+          },
+          {
+            "price": 98.025,
+            "side": "BUY",
+            "tf": "1w",
+            "kind": "EQ HIGHS",
+            "role": "TARGET",
+            "swept": true,
+            "touches": 2,
+            "distance_pct": 33.15,
+            "strength": 0.0874
+          },
+          {
+            "price": 124.96,
+            "side": "BUY",
+            "tf": "1w",
+            "kind": "SWING HIGH",
+            "role": "TARGET",
+            "swept": false,
+            "touches": 1,
+            "distance_pct": 69.74,
+            "strength": 0.0223
+          },
+          {
+            "price": 60.11,
+            "side": "SELL",
+            "tf": "1w",
+            "kind": "SWING LOW",
+            "role": "ENTRY/OBST",
+            "swept": false,
+            "touches": 1,
+            "distance_pct": -18.35,
+            "strength": 0.0714
+          },
+          {
+            "price": 64.91,
+            "side": "SELL",
+            "tf": "1d",
+            "kind": "EQ LOWS",
+            "role": "ENTRY/OBST",
+            "swept": false,
+            "touches": 3,
+            "distance_pct": -11.83,
+            "strength": 0.2971
+          },
+          {
+            "price": 67.65,
+            "side": "SELL",
+            "tf": "1d",
+            "kind": "EQ LOWS",
+            "role": "ENTRY/OBST",
+            "swept": true,
+            "touches": 2,
+            "distance_pct": -8.11,
+            "strength": 0.2543
+          },
+          {
+            "price": 70.58,
+            "side": "SELL",
+            "tf": "1d+1w",
+            "kind": "SWING LOW",
+            "role": "ENTRY/OBST",
+            "swept": true,
+            "touches": 1,
+            "distance_pct": -4.13,
+            "strength": 0.1826
+          }
+        ],
+        "sweep": {
+          "1d": true,
+          "1w": true
+        }
+      },
+      "elliott": {
+        "counts": [
+          {
+            "pattern": "IMPULS IN DEZVOLTARE",
+            "direction": "LONG",
+            "confidence": 0.5462,
+            "stage": "W3",
+            "invalidation": 70.17,
+            "points": [
+              {
+                "label": "MAJOR START",
+                "price": 69.12,
+                "idx": 246,
+                "confirmed": true,
+                "display": "MAJOR START"
+              },
+              {
+                "label": "W1",
+                "price": 72.88,
+                "idx": 248,
+                "confirmed": true,
+                "display": "W1 CONFIRMED"
+              },
+              {
+                "label": "W2",
+                "price": 70.17,
+                "idx": 253,
+                "confirmed": true,
+                "display": "W2 CONFIRMED"
+              },
+              {
+                "label": "W3",
+                "price": 74.09,
+                "idx": 256,
+                "confirmed": false,
+                "display": "W3 FORMING"
+              }
+            ],
+            "targets": {
+              "tp1": 76.25367999999999,
+              "tp2": 80.01367999999998,
+              "tp3": 86.09735999999997
+            },
+            "len1": 3.759999999999991,
+            "start_idx": 246,
+            "end_idx": 256,
+            "invalidated": false,
+            "rank": "Primary",
+            "headline": "Primary Developing Motive W3 FORMING BULLISH 55%",
+            "extreme": 74.09,
+            "targets_hit": {
+              "tp1": false,
+              "tp2": false,
+              "tp3": false
+            },
+            "expected": "LONG",
+            "expected_weight": 1.0,
+            "stage_text": "unda 3 in formare - faza cea mai puternica a trendului",
+            "projection": {
+              "path": [
+                {
+                  "label": "W3",
+                  "price": 74.09,
+                  "idx": 256,
+                  "projected": false
+                },
+                {
+                  "label": "(W3)",
+                  "price": 76.25367999999999,
+                  "idx": 262,
+                  "projected": true
+                },
+                {
+                  "label": "(W4)",
+                  "price": 73.92971424,
+                  "idx": 266,
+                  "projected": true
+                },
+                {
+                  "label": "(W5)",
+                  "price": 78.33832847999999,
+                  "idx": 270,
+                  "projected": true
+                }
+              ],
+              "step_bars": 4,
+              "invalidation": 70.17,
+              "confidence": 0.5462
+            }
+          },
+          {
+            "pattern": "ARMONICA AB=CD",
+            "direction": "SHORT",
+            "confidence": 0.7223,
+            "invalidation": 69.12,
+            "prz": {
+              "low": 73.92999999999999,
+              "high": 74.95271999999999
+            },
+            "points": [
+              {
+                "label": "A",
+                "price": 69.12,
+                "idx": 246,
+                "confirmed": true,
+                "display": "A CONFIRMED"
+              },
+              {
+                "label": "B",
+                "price": 72.88,
+                "idx": 248,
+                "confirmed": true,
+                "display": "B CONFIRMED"
+              },
+              {
+                "label": "C",
+                "price": 70.17,
+                "idx": 253,
+                "confirmed": true,
+                "display": "C CONFIRMED"
+              },
+              {
+                "label": "D",
+                "price": 74.09,
+                "idx": 256,
+                "confirmed": false,
+                "display": "D FORMING"
+              }
+            ],
+            "targets": {
+              "tp1": 70.17,
+              "tp2": 69.12
+            },
+            "start_idx": 246,
+            "end_idx": 256,
+            "invalidated": true,
+            "rank": "Invalidat",
+            "headline": "Invalidat Developing Harmonic D FORMING BEARISH 72%",
+            "extreme": 71.96,
+            "targets_hit": {
+              "tp1": false,
+              "tp2": false
+            },
+            "expected": "LONG",
+            "expected_weight": 0.4,
+            "stage_text": "D inca nu a ajuns in zona PRZ"
+          },
+          {
+            "pattern": "CORECTIE A-B-C",
+            "direction": "LONG",
+            "confidence": 0.6202,
+            "invalidation": 73.93,
+            "points": [
+              {
+                "label": "MAJOR START",
+                "price": 73.93,
+                "idx": 234,
+                "confirmed": true,
+                "display": "MAJOR START"
+              },
+              {
+                "label": "A",
+                "price": 69.12,
+                "idx": 246,
+                "confirmed": true,
+                "display": "A CONFIRMED"
+              },
+              {
+                "label": "B",
+                "price": 72.88,
+                "idx": 248,
+                "confirmed": true,
+                "display": "B CONFIRMED"
+              },
+              {
+                "label": "C",
+                "price": 70.17,
+                "idx": 253,
+                "confirmed": true,
+                "display": "C CONFIRMED"
+              }
+            ],
+            "targets": {
+              "tp1": 73.14258000000001,
+              "tp2": 74.98
+            },
+            "start_idx": 234,
+            "end_idx": 253,
+            "invalidated": true,
+            "rank": "Invalidat",
+            "headline": "Invalidat Zigzag C BULLISH 62%",
+            "extreme": 74.09,
+            "targets_hit": {
+              "tp1": true,
+              "tp2": false
+            },
+            "expected": "LONG",
+            "expected_weight": 0.8,
+            "stage_text": "corectia e aproape incheiata - trendul e asteptat sa reia"
+          },
+          {
+            "pattern": "CORECTIE A-B-C",
+            "direction": "SHORT",
+            "confidence": 0.6145,
+            "invalidation": 69.12,
+            "points": [
+              {
+                "label": "MAJOR START",
+                "price": 69.12,
+                "idx": 246,
+                "confirmed": true,
+                "display": "MAJOR START"
+              },
+              {
+                "label": "A",
+                "price": 72.88,
+                "idx": 248,
+                "confirmed": true,
+                "display": "A CONFIRMED"
+              },
+              {
+                "label": "B",
+                "price": 70.17,
+                "idx": 253,
+                "confirmed": true,
+                "display": "B CONFIRMED"
+              },
+              {
+                "label": "C",
+                "price": 74.09,
+                "idx": 256,
+                "confirmed": false,
+                "display": "C FORMING"
+              }
+            ],
+            "targets": {
+              "tp1": 71.76632000000001,
+              "tp2": 70.33000000000001
+            },
+            "start_idx": 246,
+            "end_idx": 256,
+            "invalidated": true,
+            "rank": "Invalidat",
+            "headline": "Invalidat Developing Zigzag C FORMING BEARISH 61%",
+            "extreme": 71.96,
+            "targets_hit": {
+              "tp1": false,
+              "tp2": false
+            },
+            "expected": "LONG",
+            "expected_weight": 0.5,
+            "stage_text": "unda C inca in desfasurare, contra trendului"
+          }
+        ],
+        "primary": {
+          "pattern": "IMPULS IN DEZVOLTARE",
+          "direction": "LONG",
+          "confidence": 0.5462,
+          "stage": "W3",
+          "invalidation": 70.17,
+          "points": [
+            {
+              "label": "MAJOR START",
+              "price": 69.12,
+              "idx": 246,
+              "confirmed": true,
+              "display": "MAJOR START"
+            },
+            {
+              "label": "W1",
+              "price": 72.88,
+              "idx": 248,
+              "confirmed": true,
+              "display": "W1 CONFIRMED"
+            },
+            {
+              "label": "W2",
+              "price": 70.17,
+              "idx": 253,
+              "confirmed": true,
+              "display": "W2 CONFIRMED"
+            },
+            {
+              "label": "W3",
+              "price": 74.09,
+              "idx": 256,
+              "confirmed": false,
+              "display": "W3 FORMING"
+            }
+          ],
+          "targets": {
+            "tp1": 76.25367999999999,
+            "tp2": 80.01367999999998,
+            "tp3": 86.09735999999997
+          },
+          "len1": 3.759999999999991,
+          "start_idx": 246,
+          "end_idx": 256,
+          "invalidated": false,
+          "rank": "Primary",
+          "headline": "Primary Developing Motive W3 FORMING BULLISH 55%",
+          "extreme": 74.09,
+          "targets_hit": {
+            "tp1": false,
+            "tp2": false,
+            "tp3": false
+          },
+          "expected": "LONG",
+          "expected_weight": 1.0,
+          "stage_text": "unda 3 in formare - faza cea mai puternica a trendului",
+          "projection": {
+            "path": [
+              {
+                "label": "W3",
+                "price": 74.09,
+                "idx": 256,
+                "projected": false
+              },
+              {
+                "label": "(W3)",
+                "price": 76.25367999999999,
+                "idx": 262,
+                "projected": true
+              },
+              {
+                "label": "(W4)",
+                "price": 73.92971424,
+                "idx": 266,
+                "projected": true
+              },
+              {
+                "label": "(W5)",
+                "price": 78.33832847999999,
+                "idx": 270,
+                "projected": true
+              }
+            ],
+            "step_bars": 4,
+            "invalidation": 70.17,
+            "confidence": 0.5462
+          }
+        },
+        "alive": 1,
+        "total": 5,
+        "offset": 169
+      },
+      "structure_panel": {
+        "regime": {
+          "label": "TREND SLAB SUS",
+          "strength": 37,
+          "vote": 0.4,
+          "atr_pct": 2.12
+        },
+        "cross": {
+          "type": "DEATH CROSS",
+          "fast": 71.69468268946117,
+          "slow": 81.59082041181395,
+          "bullish": false,
+          "strength": 1.0
+        },
+        "ichimoku": {
+          "position": "PESTE NOR",
+          "vote": 1.0,
+          "tenkan": 72.13,
+          "kijun": 71.605,
+          "span_a": 71.8675,
+          "span_b": 72.17,
+          "strength": 1.0
+        }
+      },
+      "liquidation": {
+        "above": {
+          "price": 73.98926999999999,
+          "density": 0.122369,
+          "side": "SHORT",
+          "distance_pct": 0.5,
+          "intensity": 1.0
+        },
+        "below": {
+          "price": 68.94188333333332,
+          "density": 0.114685,
+          "side": "LONG",
+          "distance_pct": -6.35,
+          "intensity": 0.9372
+        },
+        "bias": 0.3754,
+        "oi_scaled": false
+      },
+      "zones": {
+        "tf": "4h",
+        "frame": [
+          {
+            "side": "S",
+            "lo": 72.09,
+            "hi": 72.88,
+            "kind": "flip",
+            "t0": 1795968000000,
+            "touches": 0,
+            "fresh": true,
+            "strength": 62,
+            "sources": [
+              "LICHIDITATE MAJOR SWING LOW"
+            ],
+            "dist_pct": -1.01,
+            "dep_atr": 1.71,
+            "tf": "4h"
+          },
+          {
+            "side": "S",
+            "lo": 64.84,
+            "hi": 69.6744,
+            "kind": "cerere",
+            "t0": 1795219200000,
+            "touches": 1,
+            "fresh": false,
+            "strength": 44,
+            "sources": [],
+            "dist_pct": -5.36,
+            "dep_atr": 1.83,
+            "tf": "1d",
+            "confirmed": true
+          },
+          {
+            "side": "R",
+            "lo": 73.5394,
+            "hi": 78.5,
+            "kind": "flip",
+            "t0": 1786838400000,
+            "touches": 2,
+            "fresh": false,
+            "strength": 50,
+            "sources": [],
+            "dist_pct": 0.0,
+            "dep_atr": 13.08,
+            "tf": "1d",
+            "confirmed": true
+          },
+          {
+            "side": "R",
+            "lo": 80.517,
+            "hi": 83.0016,
+            "kind": "flip",
+            "t0": 1794312000000,
+            "touches": 1,
+            "fresh": false,
+            "strength": 63,
+            "sources": [
+              "EMA200"
+            ],
+            "dist_pct": 9.37,
+            "dep_atr": 3.93,
+            "tf": "4h"
+          }
+        ],
+        "scan": {
+          "atr": 1.4596,
+          "price": 73.62,
+          "bars": 259,
+          "pivot": 5,
+          "zones": 6
+        },
+        "d1": {
+          "zones": [
+            {
+              "side": "S",
+              "lo": 64.84,
+              "hi": 69.6744,
+              "kind": "cerere",
+              "t0": 1795219200000,
+              "touches": 1,
+              "fresh": false,
+              "strength": 44,
+              "sources": [],
+              "dist_pct": -5.36,
+              "dep_atr": 1.83
+            },
+            {
+              "side": "S",
+              "lo": 60.11,
+              "hi": 64.84,
+              "kind": "cerere",
+              "t0": 1780704000000,
+              "touches": 3,
+              "fresh": false,
+              "strength": 38,
+              "sources": [],
+              "dist_pct": -11.93,
+              "dep_atr": 2.65,
+              "clipped": true
+            },
+            {
+              "side": "R",
+              "lo": 73.5394,
+              "hi": 78.5,
+              "kind": "flip",
+              "t0": 1786838400000,
+              "touches": 2,
+              "fresh": false,
+              "strength": 50,
+              "sources": [],
+              "dist_pct": 0.0,
+              "dep_atr": 13.08
+            }
+          ],
+          "support": {
+            "side": "S",
+            "lo": 64.84,
+            "hi": 69.6744,
+            "kind": "cerere",
+            "t0": 1795219200000,
+            "touches": 1,
+            "fresh": false,
+            "strength": 44,
+            "sources": [],
+            "dist_pct": -5.36,
+            "dep_atr": 1.83
+          },
+          "resistance": {
+            "side": "R",
+            "lo": 73.5394,
+            "hi": 78.5,
+            "kind": "flip",
+            "t0": 1786838400000,
+            "touches": 2,
+            "fresh": false,
+            "strength": 50,
+            "sources": [],
+            "dist_pct": 0.0,
+            "dep_atr": 13.08
+          },
+          "atr": 4.3082,
+          "price": 73.62,
+          "pivot": 5,
+          "bars": 299
+        }
+      }
+    },
     "ZEC/USDT": {
       "direction": "LONG",
       "score": 35,
@@ -15,8 +1861,8 @@
       },
       "price": 842.55,
       "atr": 34.523571,
-      "persistence": 1,
-      "age_minutes": 60,
+      "persistence": 2,
+      "age_minutes": 121,
       "indicators": {
         "emas": {
           "ema9": 808.7248652620372,
@@ -1853,1852 +3699,6 @@
         }
       }
     },
-    "SOL/USDT": {
-      "direction": "LONG",
-      "score": 57,
-      "probability": 70.0,
-      "components": {
-        "trend": 0.05,
-        "momentum": 0.532,
-        "volatility": 0.941,
-        "volume": 0.744
-      },
-      "price": 73.62,
-      "atr": 1.5585714,
-      "persistence": 6,
-      "age_minutes": 327,
-      "indicators": {
-        "emas": {
-          "ema9": 72.44508329763428,
-          "ema20": 71.88818413363143,
-          "ema50": 71.69468268946117,
-          "ema100": 73.75232582038515,
-          "ema200": 81.59082041181395
-        },
-        "vwap": 71.31671850785682,
-        "volume_profile": {
-          "poc": 71.31208333,
-          "vah": 93.50208333,
-          "val": 67.61375,
-          "value_area_pct": 72.0
-        },
-        "supertrend": {
-          "direction": "BULLISH",
-          "level": 69.10982275
-        },
-        "macd": {
-          "macd": 0.48613403,
-          "signal": 0.23507707,
-          "histogram": 0.25105696,
-          "bullish": true
-        },
-        "price": 73.62,
-        "price_vs_value_area": "IN VALUE AREA"
-      },
-      "structure": {
-        "resistance": [
-          98.16,
-          91.6,
-          90.0
-        ],
-        "support": [
-          67.38,
-          65.84,
-          64.84
-        ]
-      },
-      "fibonacci": {
-        "swing_high": 78.5,
-        "swing_low": 64.84,
-        "retracement": {
-          "0.236": 75.27624,
-          "0.382": 73.28188,
-          "0.5": 71.67,
-          "0.618": 70.05812,
-          "0.786": 67.76324
-        },
-        "extension": {
-          "1.272": 82.21552,
-          "1.618": 86.94188,
-          "2.0": 92.16
-        }
-      },
-      "plan": {
-        "entry": 72.840714,
-        "sl": 71.282143,
-        "signal_price": 73.62,
-        "tp1": 90.0,
-        "tp2": 90.779286,
-        "expected_r": 11.51
-      },
-      "forecast": {
-        "solid": [
-          {
-            "idx": 256,
-            "price": 74.09
-          },
-          {
-            "idx": 258,
-            "price": 73.62
-          }
-        ],
-        "path": [
-          {
-            "label": "ACUM",
-            "price": 73.62,
-            "idx": 258,
-            "projected": false
-          },
-          {
-            "label": "(W3)",
-            "price": 76.25367999999999,
-            "idx": 274,
-            "projected": true
-          },
-          {
-            "label": "(W4)",
-            "price": 73.92971424,
-            "idx": 278,
-            "projected": true
-          },
-          {
-            "label": "(W5)",
-            "price": 78.33832847999999,
-            "idx": 282,
-            "projected": true
-          }
-        ],
-        "source": "elliott",
-        "hist": {
-          "n": 4901,
-          "win_rate": 28.6,
-          "median_bars_win": 16,
-          "median_bars_all": 6
-        },
-        "confidence": 0.5462,
-        "next_entry": null,
-        "plan_dir": "LONG"
-      },
-      "sparkline": [
-        69.7,
-        69.33,
-        67.8,
-        67.54,
-        67.72,
-        70.33,
-        70.48,
-        71.04,
-        70.84,
-        70.88,
-        71.06,
-        71.29,
-        71.03,
-        72.75,
-        73.3,
-        73.16,
-        72.16,
-        72.04,
-        71.66,
-        71.73,
-        71.26,
-        70.96,
-        70.69,
-        70.56,
-        70.53,
-        70.35,
-        70.74,
-        70.5,
-        72.08,
-        72.28,
-        71.4,
-        72.0,
-        71.76,
-        71.03,
-        70.72,
-        70.32,
-        72.56,
-        73.93,
-        73.18,
-        73.62
-      ],
-      "candles": [
-        [
-          1794830400000,
-          71.38,
-          72.94,
-          69.9,
-          70.79,
-          287324.67
-        ],
-        [
-          1794844800000,
-          70.78,
-          71.88,
-          70.21,
-          71.55,
-          125933.82
-        ],
-        [
-          1794859200000,
-          71.54,
-          72.26,
-          70.99,
-          71.56,
-          110557.54
-        ],
-        [
-          1794873600000,
-          71.57,
-          72.83,
-          71.3,
-          72.83,
-          177203.36
-        ],
-        [
-          1794888000000,
-          72.82,
-          73.3,
-          72.07,
-          72.93,
-          156204.32
-        ],
-        [
-          1794902400000,
-          72.96,
-          73.54,
-          72.05,
-          73.5,
-          138618.04
-        ],
-        [
-          1794916800000,
-          73.5,
-          74.33,
-          71.05,
-          72.46,
-          333370.27
-        ],
-        [
-          1794931200000,
-          72.45,
-          73.03,
-          71.7,
-          72.83,
-          152774.17
-        ],
-        [
-          1794945600000,
-          72.84,
-          75.78,
-          72.7,
-          75.19,
-          203231.06
-        ],
-        [
-          1794960000000,
-          75.18,
-          75.42,
-          74.05,
-          74.8,
-          141510.38
-        ],
-        [
-          1794974400000,
-          74.8,
-          75.65,
-          74.6,
-          75.18,
-          133055.68
-        ],
-        [
-          1794988800000,
-          75.17,
-          75.23,
-          74.32,
-          74.44,
-          163737.9
-        ],
-        [
-          1795003200000,
-          74.43,
-          75.05,
-          73.15,
-          73.48,
-          212739.41
-        ],
-        [
-          1795017600000,
-          73.48,
-          74.3,
-          72.22,
-          73.11,
-          173334.97
-        ],
-        [
-          1795032000000,
-          73.11,
-          73.98,
-          72.31,
-          73.63,
-          92475.74
-        ],
-        [
-          1795046400000,
-          73.63,
-          74.3,
-          72.89,
-          74.23,
-          89446.43
-        ],
-        [
-          1795060800000,
-          74.23,
-          75.33,
-          74.23,
-          74.95,
-          77238.57
-        ],
-        [
-          1795075200000,
-          74.94,
-          75.09,
-          74.26,
-          74.86,
-          129138.91
-        ],
-        [
-          1795089600000,
-          74.86,
-          75.65,
-          73.5,
-          73.56,
-          183655.5
-        ],
-        [
-          1795104000000,
-          73.55,
-          74.68,
-          72.67,
-          73.57,
-          158152.18
-        ],
-        [
-          1795118400000,
-          73.57,
-          73.58,
-          72.1,
-          73.15,
-          152003.79
-        ],
-        [
-          1795132800000,
-          73.15,
-          73.55,
-          71.58,
-          72.9,
-          226478.85
-        ],
-        [
-          1795147200000,
-          72.91,
-          72.93,
-          71.89,
-          72.66,
-          99240.35
-        ],
-        [
-          1795161600000,
-          72.66,
-          72.85,
-          71.64,
-          71.79,
-          79580.18
-        ],
-        [
-          1795176000000,
-          71.78,
-          71.83,
-          67.91,
-          68.37,
-          382669.07
-        ],
-        [
-          1795190400000,
-          68.36,
-          69.77,
-          67.46,
-          68.22,
-          329341.67
-        ],
-        [
-          1795204800000,
-          68.21,
-          69.62,
-          67.15,
-          68.88,
-          202340.85
-        ],
-        [
-          1795219200000,
-          68.87,
-          69.2,
-          65.76,
-          66.3,
-          367035.17
-        ],
-        [
-          1795233600000,
-          66.29,
-          68.53,
-          64.84,
-          67.41,
-          536523.05
-        ],
-        [
-          1795248000000,
-          67.41,
-          69.43,
-          66.7,
-          68.86,
-          161105.88
-        ],
-        [
-          1795262400000,
-          68.86,
-          71.12,
-          68.74,
-          70.42,
-          322031.24
-        ],
-        [
-          1795276800000,
-          70.41,
-          70.99,
-          70.11,
-          70.64,
-          96485.59
-        ],
-        [
-          1795291200000,
-          70.63,
-          70.72,
-          70.04,
-          70.31,
-          53707.65
-        ],
-        [
-          1795305600000,
-          70.3,
-          70.52,
-          69.21,
-          69.47,
-          107350.7
-        ],
-        [
-          1795320000000,
-          69.49,
-          69.85,
-          68.74,
-          69.21,
-          88030.58
-        ],
-        [
-          1795334400000,
-          69.2,
-          70.94,
-          69.17,
-          70.64,
-          130460.33
-        ],
-        [
-          1795348800000,
-          70.64,
-          71.41,
-          69.78,
-          70.33,
-          104314.88
-        ],
-        [
-          1795363200000,
-          70.32,
-          70.77,
-          70.15,
-          70.32,
-          61576.06
-        ],
-        [
-          1795377600000,
-          70.31,
-          70.8,
-          69.92,
-          70.73,
-          67331.4
-        ],
-        [
-          1795392000000,
-          70.74,
-          71.78,
-          69.89,
-          71.38,
-          139679.02
-        ],
-        [
-          1795406400000,
-          71.39,
-          72.38,
-          71.17,
-          72.06,
-          102197.77
-        ],
-        [
-          1795420800000,
-          72.06,
-          72.84,
-          71.93,
-          72.53,
-          124525.16
-        ],
-        [
-          1795435200000,
-          72.54,
-          78.5,
-          71.83,
-          75.67,
-          748305.36
-        ],
-        [
-          1795449600000,
-          75.67,
-          75.91,
-          72.4,
-          73.07,
-          370038.12
-        ],
-        [
-          1795464000000,
-          73.08,
-          73.43,
-          71.61,
-          72.03,
-          184669.99
-        ],
-        [
-          1795478400000,
-          72.02,
-          72.69,
-          70.12,
-          71.39,
-          234383.83
-        ],
-        [
-          1795492800000,
-          71.4,
-          72.1,
-          71.35,
-          71.5,
-          126007.93
-        ],
-        [
-          1795507200000,
-          71.49,
-          71.69,
-          69.95,
-          70.9,
-          128640.18
-        ],
-        [
-          1795521600000,
-          70.9,
-          70.99,
-          68.58,
-          69.06,
-          240444.46
-        ],
-        [
-          1795536000000,
-          69.06,
-          69.85,
-          68.58,
-          69.02,
-          115901.46
-        ],
-        [
-          1795550400000,
-          69.03,
-          70.13,
-          68.91,
-          69.7,
-          65129.86
-        ],
-        [
-          1795564800000,
-          69.7,
-          69.92,
-          68.49,
-          69.33,
-          143242.18
-        ],
-        [
-          1795579200000,
-          69.33,
-          69.42,
-          67.72,
-          67.8,
-          162706.95
-        ],
-        [
-          1795593600000,
-          67.83,
-          68.5,
-          67.28,
-          67.54,
-          113403.47
-        ],
-        [
-          1795608000000,
-          67.55,
-          68.1,
-          65.84,
-          67.72,
-          325616.51
-        ],
-        [
-          1795622400000,
-          67.71,
-          71.07,
-          67.23,
-          70.33,
-          202675.47
-        ],
-        [
-          1795636800000,
-          70.34,
-          71.0,
-          70.11,
-          70.48,
-          174469.48
-        ],
-        [
-          1795651200000,
-          70.48,
-          71.94,
-          70.4,
-          71.04,
-          138731.61
-        ],
-        [
-          1795665600000,
-          71.04,
-          71.42,
-          70.55,
-          70.84,
-          78292.11
-        ],
-        [
-          1795680000000,
-          70.85,
-          71.37,
-          70.45,
-          70.88,
-          119799.16
-        ],
-        [
-          1795694400000,
-          70.87,
-          71.61,
-          69.79,
-          71.06,
-          150656.06
-        ],
-        [
-          1795708800000,
-          71.06,
-          71.58,
-          70.55,
-          71.29,
-          53836.36
-        ],
-        [
-          1795723200000,
-          71.29,
-          71.84,
-          70.84,
-          71.03,
-          45800.05
-        ],
-        [
-          1795737600000,
-          71.03,
-          73.21,
-          70.92,
-          72.75,
-          142001.28
-        ],
-        [
-          1795752000000,
-          72.74,
-          73.55,
-          72.51,
-          73.3,
-          133931.16
-        ],
-        [
-          1795766400000,
-          73.29,
-          73.93,
-          72.89,
-          73.16,
-          111663.4
-        ],
-        [
-          1795780800000,
-          73.15,
-          73.53,
-          70.13,
-          72.16,
-          311298.86
-        ],
-        [
-          1795795200000,
-          72.15,
-          72.66,
-          71.35,
-          72.04,
-          158665.85
-        ],
-        [
-          1795809600000,
-          72.05,
-          72.16,
-          71.27,
-          71.66,
-          37729.1
-        ],
-        [
-          1795824000000,
-          71.66,
-          72.28,
-          71.52,
-          71.73,
-          58132.06
-        ],
-        [
-          1795838400000,
-          71.73,
-          71.8,
-          70.77,
-          71.26,
-          54739.87
-        ],
-        [
-          1795852800000,
-          71.25,
-          71.3,
-          70.47,
-          70.96,
-          57888.63
-        ],
-        [
-          1795867200000,
-          70.95,
-          71.2,
-          70.13,
-          70.69,
-          61254.37
-        ],
-        [
-          1795881600000,
-          70.68,
-          70.84,
-          70.08,
-          70.56,
-          52479.68
-        ],
-        [
-          1795896000000,
-          70.58,
-          70.75,
-          70.08,
-          70.53,
-          34343.13
-        ],
-        [
-          1795910400000,
-          70.53,
-          70.75,
-          70.14,
-          70.35,
-          43790.87
-        ],
-        [
-          1795924800000,
-          70.36,
-          71.21,
-          70.25,
-          70.74,
-          55788.43
-        ],
-        [
-          1795939200000,
-          70.74,
-          70.9,
-          69.12,
-          70.5,
-          154407.59
-        ],
-        [
-          1795953600000,
-          70.5,
-          72.32,
-          70.16,
-          72.08,
-          110715.89
-        ],
-        [
-          1795968000000,
-          72.09,
-          72.88,
-          71.68,
-          72.28,
-          57240.57
-        ],
-        [
-          1795982400000,
-          72.27,
-          72.38,
-          69.75,
-          71.4,
-          89361.15
-        ],
-        [
-          1795996800000,
-          71.39,
-          72.35,
-          70.76,
-          72.0,
-          82212.09
-        ],
-        [
-          1796011200000,
-          72.01,
-          72.33,
-          71.52,
-          71.76,
-          58623.5
-        ],
-        [
-          1796025600000,
-          71.75,
-          71.95,
-          71.0,
-          71.03,
-          51896.4
-        ],
-        [
-          1796040000000,
-          71.03,
-          71.79,
-          70.17,
-          70.72,
-          181673.45
-        ],
-        [
-          1796054400000,
-          70.72,
-          71.55,
-          70.23,
-          70.32,
-          85196.65
-        ],
-        [
-          1796068800000,
-          70.34,
-          72.87,
-          70.21,
-          72.56,
-          110951.02
-        ],
-        [
-          1796083200000,
-          72.56,
-          74.09,
-          71.96,
-          73.93,
-          146814.99
-        ],
-        [
-          1796097600000,
-          73.93,
-          73.95,
-          72.92,
-          73.18,
-          103041.93
-        ],
-        [
-          1796112000000,
-          73.17,
-          73.96,
-          72.98,
-          73.62,
-          94136.49
-        ]
-      ],
-      "ema20": [
-        73.946731,
-        73.718471,
-        73.512902,
-        73.447864,
-        73.398544,
-        73.408206,
-        73.317901,
-        73.271434,
-        73.454155,
-        73.58233,
-        73.734489,
-        73.801681,
-        73.771045,
-        73.708088,
-        73.700651,
-        73.751065,
-        73.865249,
-        73.959988,
-        73.921894,
-        73.88838,
-        73.818058,
-        73.730624,
-        73.62866,
-        73.453549,
-        72.969402,
-        72.517078,
-        72.170689,
-        71.611576,
-        71.211426,
-        70.987481,
-        70.933435,
-        70.905489,
-        70.848776,
-        70.717464,
-        70.573896,
-        70.580191,
-        70.556364,
-        70.533853,
-        70.552533,
-        70.63134,
-        70.767403,
-        70.935269,
-        71.386196,
-        71.546558,
-        71.5926,
-        71.573305,
-        71.566324,
-        71.502864,
-        71.27021,
-        71.055905,
-        70.926771,
-        70.774697,
-        70.491393,
-        70.210308,
-        69.973136,
-        70.007123,
-        70.052159,
-        70.146239,
-        70.212311,
-        70.275901,
-        70.350577,
-        70.440046,
-        70.496232,
-        70.710876,
-        70.95746,
-        71.167225,
-        71.261775,
-        71.335892,
-        71.366759,
-        71.401354,
-        71.387891,
-        71.34714,
-        71.284555,
-        71.21555,
-        71.150259,
-        71.074044,
-        71.042231,
-        70.99059,
-        71.094343,
-        71.207263,
-        71.225619,
-        71.299369,
-        71.343239,
-        71.313407,
-        71.256892,
-        71.167664,
-        71.300267,
-        71.550718,
-        71.705888,
-        71.888184
-      ],
-      "ema50": [
-        79.213056,
-        78.912544,
-        78.624209,
-        78.396985,
-        78.182593,
-        77.998962,
-        77.781748,
-        77.587562,
-        77.49354,
-        77.387911,
-        77.301326,
-        77.189117,
-        77.043662,
-        76.8894,
-        76.761581,
-        76.662303,
-        76.595154,
-        76.527109,
-        76.410751,
-        76.299349,
-        76.175845,
-        76.047381,
-        75.914542,
-        75.752796,
-        75.463274,
-        75.179224,
-        74.932196,
-        74.593678,
-        74.311966,
-        74.098163,
-        73.953921,
-        73.823964,
-        73.686161,
-        73.520821,
-        73.35177,
-        73.245426,
-        73.131095,
-        73.020856,
-        72.931019,
-        72.870195,
-        72.838422,
-        72.826327,
-        72.937844,
-        72.943026,
-        72.907221,
-        72.847723,
-        72.794871,
-        72.720562,
-        72.577011,
-        72.43752,
-        72.330166,
-        72.212513,
-        72.039473,
-        71.863023,
-        71.700552,
-        71.646804,
-        71.601047,
-        71.579046,
-        71.550063,
-        71.523786,
-        71.505599,
-        71.497144,
-        71.478824,
-        71.528674,
-        71.598138,
-        71.659388,
-        71.67902,
-        71.693176,
-        71.691875,
-        71.69337,
-        71.676375,
-        71.648282,
-        71.610702,
-        71.569498,
-        71.528733,
-        71.482509,
-        71.453391,
-        71.416003,
-        71.442042,
-        71.474903,
-        71.471966,
-        71.492673,
-        71.503156,
-        71.484601,
-        71.454617,
-        71.410122,
-        71.455215,
-        71.552266,
-        71.616098,
-        71.694683
-      ],
-      "liq_structure": {
-        "levels": [
-          {
-            "price": 70.014,
-            "side": "SELL",
-            "kind": "EQUAL LOWS",
-            "role": "TARGET",
-            "touches": 5,
-            "swept": false,
-            "distance_pct": -4.9,
-            "label": "STRUCT SELL-SIDE LIQ - 4h - EQUAL LOWS - TARGET",
-            "strength": 0.8419
-          },
-          {
-            "price": 75.715,
-            "side": "BUY",
-            "kind": "EQUAL HIGHS",
-            "role": "ENTRY",
-            "touches": 2,
-            "swept": true,
-            "distance_pct": 2.85,
-            "label": "STRUCT BUY-SIDE LIQ - 4h - EQUAL HIGHS - ENTRY",
-            "strength": 0.4249
-          },
-          {
-            "price": 73.93,
-            "side": "BUY",
-            "kind": "MAJOR SWING HIGH",
-            "role": "ENTRY",
-            "touches": 1,
-            "swept": true,
-            "distance_pct": 0.42,
-            "label": "STRUCT BUY-SIDE LIQ - 4h - MAJOR SWING HIGH - ENTRY",
-            "strength": 0.3074
-          },
-          {
-            "price": 68.93,
-            "side": "SELL",
-            "kind": "EQUAL LOWS",
-            "role": "TARGET",
-            "touches": 2,
-            "swept": false,
-            "distance_pct": -6.37,
-            "label": "STRUCT SELL-SIDE LIQ - 4h - EQUAL LOWS - TARGET",
-            "strength": 0.2932
-          },
-          {
-            "price": 72.22,
-            "side": "SELL",
-            "kind": "MAJOR SWING LOW",
-            "role": "ENTRY",
-            "touches": 1,
-            "swept": true,
-            "distance_pct": -1.9,
-            "label": "STRUCT SELL-SIDE LIQ - 4h - MAJOR SWING LOW - ENTRY",
-            "strength": 0.2415
-          },
-          {
-            "price": 71.05,
-            "side": "SELL",
-            "kind": "MAJOR SWING LOW",
-            "role": "ENTRY",
-            "touches": 1,
-            "swept": true,
-            "distance_pct": -3.49,
-            "label": "STRUCT SELL-SIDE LIQ - 4h - MAJOR SWING LOW - ENTRY",
-            "strength": 0.1963
-          },
-          {
-            "price": 78.5,
-            "side": "BUY",
-            "kind": "MAJOR SWING HIGH",
-            "role": "TARGET",
-            "touches": 1,
-            "swept": false,
-            "distance_pct": 6.63,
-            "label": "STRUCT BUY-SIDE LIQ - 4h - MAJOR SWING HIGH - TARGET",
-            "strength": 0.1433
-          },
-          {
-            "price": 67.38,
-            "side": "SELL",
-            "kind": "MAJOR SWING LOW",
-            "role": "ENTRY",
-            "touches": 1,
-            "swept": true,
-            "distance_pct": -8.48,
-            "label": "STRUCT SELL-SIDE LIQ - 4h - MAJOR SWING LOW - ENTRY",
-            "strength": 0.1237
-          }
-        ],
-        "two_sided_sweep": true,
-        "swept_buy": true,
-        "swept_sell": true,
-        "above": {
-          "price": 73.93,
-          "side": "BUY",
-          "kind": "MAJOR SWING HIGH",
-          "role": "ENTRY",
-          "touches": 1,
-          "swept": true,
-          "distance_pct": 0.42,
-          "label": "STRUCT BUY-SIDE LIQ - 4h - MAJOR SWING HIGH - ENTRY",
-          "strength": 0.3074
-        },
-        "below": {
-          "price": 72.22,
-          "side": "SELL",
-          "kind": "MAJOR SWING LOW",
-          "role": "ENTRY",
-          "touches": 1,
-          "swept": true,
-          "distance_pct": -1.9,
-          "label": "STRUCT SELL-SIDE LIQ - 4h - MAJOR SWING LOW - ENTRY",
-          "strength": 0.2415
-        }
-      },
-      "liq_mtf": {
-        "levels": [
-          {
-            "price": 73.93,
-            "side": "BUY",
-            "tf": "1d",
-            "kind": "SWING HIGH",
-            "role": "TARGET",
-            "swept": false,
-            "touches": 1,
-            "distance_pct": 0.42,
-            "strength": 0.3074
-          },
-          {
-            "price": 75.46333333333334,
-            "side": "BUY",
-            "tf": "1d",
-            "kind": "EQ HIGHS",
-            "role": "TARGET",
-            "swept": true,
-            "touches": 3,
-            "distance_pct": 2.5,
-            "strength": 0.6663
-          },
-          {
-            "price": 78.35799999999999,
-            "side": "BUY",
-            "tf": "1d",
-            "kind": "EQ HIGHS",
-            "role": "TARGET",
-            "swept": false,
-            "touches": 5,
-            "distance_pct": 6.44,
-            "strength": 0.7287
-          },
-          {
-            "price": 83.98,
-            "side": "BUY",
-            "tf": "1w",
-            "kind": "SWING HIGH",
-            "role": "TARGET",
-            "swept": true,
-            "touches": 1,
-            "distance_pct": 14.07,
-            "strength": 0.0874
-          },
-          {
-            "price": 98.025,
-            "side": "BUY",
-            "tf": "1w",
-            "kind": "EQ HIGHS",
-            "role": "TARGET",
-            "swept": true,
-            "touches": 2,
-            "distance_pct": 33.15,
-            "strength": 0.0874
-          },
-          {
-            "price": 124.96,
-            "side": "BUY",
-            "tf": "1w",
-            "kind": "SWING HIGH",
-            "role": "TARGET",
-            "swept": false,
-            "touches": 1,
-            "distance_pct": 69.74,
-            "strength": 0.0223
-          },
-          {
-            "price": 60.11,
-            "side": "SELL",
-            "tf": "1w",
-            "kind": "SWING LOW",
-            "role": "ENTRY/OBST",
-            "swept": false,
-            "touches": 1,
-            "distance_pct": -18.35,
-            "strength": 0.0714
-          },
-          {
-            "price": 64.91,
-            "side": "SELL",
-            "tf": "1d",
-            "kind": "EQ LOWS",
-            "role": "ENTRY/OBST",
-            "swept": false,
-            "touches": 3,
-            "distance_pct": -11.83,
-            "strength": 0.2971
-          },
-          {
-            "price": 67.65,
-            "side": "SELL",
-            "tf": "1d",
-            "kind": "EQ LOWS",
-            "role": "ENTRY/OBST",
-            "swept": true,
-            "touches": 2,
-            "distance_pct": -8.11,
-            "strength": 0.2543
-          },
-          {
-            "price": 70.58,
-            "side": "SELL",
-            "tf": "1d+1w",
-            "kind": "SWING LOW",
-            "role": "ENTRY/OBST",
-            "swept": true,
-            "touches": 1,
-            "distance_pct": -4.13,
-            "strength": 0.1826
-          }
-        ],
-        "sweep": {
-          "1d": true,
-          "1w": true
-        }
-      },
-      "elliott": {
-        "counts": [
-          {
-            "pattern": "IMPULS IN DEZVOLTARE",
-            "direction": "LONG",
-            "confidence": 0.5462,
-            "stage": "W3",
-            "invalidation": 70.17,
-            "points": [
-              {
-                "label": "MAJOR START",
-                "price": 69.12,
-                "idx": 246,
-                "confirmed": true,
-                "display": "MAJOR START"
-              },
-              {
-                "label": "W1",
-                "price": 72.88,
-                "idx": 248,
-                "confirmed": true,
-                "display": "W1 CONFIRMED"
-              },
-              {
-                "label": "W2",
-                "price": 70.17,
-                "idx": 253,
-                "confirmed": true,
-                "display": "W2 CONFIRMED"
-              },
-              {
-                "label": "W3",
-                "price": 74.09,
-                "idx": 256,
-                "confirmed": false,
-                "display": "W3 FORMING"
-              }
-            ],
-            "targets": {
-              "tp1": 76.25367999999999,
-              "tp2": 80.01367999999998,
-              "tp3": 86.09735999999997
-            },
-            "len1": 3.759999999999991,
-            "start_idx": 246,
-            "end_idx": 256,
-            "invalidated": false,
-            "rank": "Primary",
-            "headline": "Primary Developing Motive W3 FORMING BULLISH 55%",
-            "extreme": 74.09,
-            "targets_hit": {
-              "tp1": false,
-              "tp2": false,
-              "tp3": false
-            },
-            "expected": "LONG",
-            "expected_weight": 1.0,
-            "stage_text": "unda 3 in formare - faza cea mai puternica a trendului",
-            "projection": {
-              "path": [
-                {
-                  "label": "W3",
-                  "price": 74.09,
-                  "idx": 256,
-                  "projected": false
-                },
-                {
-                  "label": "(W3)",
-                  "price": 76.25367999999999,
-                  "idx": 262,
-                  "projected": true
-                },
-                {
-                  "label": "(W4)",
-                  "price": 73.92971424,
-                  "idx": 266,
-                  "projected": true
-                },
-                {
-                  "label": "(W5)",
-                  "price": 78.33832847999999,
-                  "idx": 270,
-                  "projected": true
-                }
-              ],
-              "step_bars": 4,
-              "invalidation": 70.17,
-              "confidence": 0.5462
-            }
-          },
-          {
-            "pattern": "ARMONICA AB=CD",
-            "direction": "SHORT",
-            "confidence": 0.7223,
-            "invalidation": 69.12,
-            "prz": {
-              "low": 73.92999999999999,
-              "high": 74.95271999999999
-            },
-            "points": [
-              {
-                "label": "A",
-                "price": 69.12,
-                "idx": 246,
-                "confirmed": true,
-                "display": "A CONFIRMED"
-              },
-              {
-                "label": "B",
-                "price": 72.88,
-                "idx": 248,
-                "confirmed": true,
-                "display": "B CONFIRMED"
-              },
-              {
-                "label": "C",
-                "price": 70.17,
-                "idx": 253,
-                "confirmed": true,
-                "display": "C CONFIRMED"
-              },
-              {
-                "label": "D",
-                "price": 74.09,
-                "idx": 256,
-                "confirmed": false,
-                "display": "D FORMING"
-              }
-            ],
-            "targets": {
-              "tp1": 70.17,
-              "tp2": 69.12
-            },
-            "start_idx": 246,
-            "end_idx": 256,
-            "invalidated": true,
-            "rank": "Invalidat",
-            "headline": "Invalidat Developing Harmonic D FORMING BEARISH 72%",
-            "extreme": 71.96,
-            "targets_hit": {
-              "tp1": false,
-              "tp2": false
-            },
-            "expected": "LONG",
-            "expected_weight": 0.4,
-            "stage_text": "D inca nu a ajuns in zona PRZ"
-          },
-          {
-            "pattern": "CORECTIE A-B-C",
-            "direction": "LONG",
-            "confidence": 0.6202,
-            "invalidation": 73.93,
-            "points": [
-              {
-                "label": "MAJOR START",
-                "price": 73.93,
-                "idx": 234,
-                "confirmed": true,
-                "display": "MAJOR START"
-              },
-              {
-                "label": "A",
-                "price": 69.12,
-                "idx": 246,
-                "confirmed": true,
-                "display": "A CONFIRMED"
-              },
-              {
-                "label": "B",
-                "price": 72.88,
-                "idx": 248,
-                "confirmed": true,
-                "display": "B CONFIRMED"
-              },
-              {
-                "label": "C",
-                "price": 70.17,
-                "idx": 253,
-                "confirmed": true,
-                "display": "C CONFIRMED"
-              }
-            ],
-            "targets": {
-              "tp1": 73.14258000000001,
-              "tp2": 74.98
-            },
-            "start_idx": 234,
-            "end_idx": 253,
-            "invalidated": true,
-            "rank": "Invalidat",
-            "headline": "Invalidat Zigzag C BULLISH 62%",
-            "extreme": 74.09,
-            "targets_hit": {
-              "tp1": true,
-              "tp2": false
-            },
-            "expected": "LONG",
-            "expected_weight": 0.8,
-            "stage_text": "corectia e aproape incheiata - trendul e asteptat sa reia"
-          },
-          {
-            "pattern": "CORECTIE A-B-C",
-            "direction": "SHORT",
-            "confidence": 0.6145,
-            "invalidation": 69.12,
-            "points": [
-              {
-                "label": "MAJOR START",
-                "price": 69.12,
-                "idx": 246,
-                "confirmed": true,
-                "display": "MAJOR START"
-              },
-              {
-                "label": "A",
-                "price": 72.88,
-                "idx": 248,
-                "confirmed": true,
-                "display": "A CONFIRMED"
-              },
-              {
-                "label": "B",
-                "price": 70.17,
-                "idx": 253,
-                "confirmed": true,
-                "display": "B CONFIRMED"
-              },
-              {
-                "label": "C",
-                "price": 74.09,
-                "idx": 256,
-                "confirmed": false,
-                "display": "C FORMING"
-              }
-            ],
-            "targets": {
-              "tp1": 71.76632000000001,
-              "tp2": 70.33000000000001
-            },
-            "start_idx": 246,
-            "end_idx": 256,
-            "invalidated": true,
-            "rank": "Invalidat",
-            "headline": "Invalidat Developing Zigzag C FORMING BEARISH 61%",
-            "extreme": 71.96,
-            "targets_hit": {
-              "tp1": false,
-              "tp2": false
-            },
-            "expected": "LONG",
-            "expected_weight": 0.5,
-            "stage_text": "unda C inca in desfasurare, contra trendului"
-          }
-        ],
-        "primary": {
-          "pattern": "IMPULS IN DEZVOLTARE",
-          "direction": "LONG",
-          "confidence": 0.5462,
-          "stage": "W3",
-          "invalidation": 70.17,
-          "points": [
-            {
-              "label": "MAJOR START",
-              "price": 69.12,
-              "idx": 246,
-              "confirmed": true,
-              "display": "MAJOR START"
-            },
-            {
-              "label": "W1",
-              "price": 72.88,
-              "idx": 248,
-              "confirmed": true,
-              "display": "W1 CONFIRMED"
-            },
-            {
-              "label": "W2",
-              "price": 70.17,
-              "idx": 253,
-              "confirmed": true,
-              "display": "W2 CONFIRMED"
-            },
-            {
-              "label": "W3",
-              "price": 74.09,
-              "idx": 256,
-              "confirmed": false,
-              "display": "W3 FORMING"
-            }
-          ],
-          "targets": {
-            "tp1": 76.25367999999999,
-            "tp2": 80.01367999999998,
-            "tp3": 86.09735999999997
-          },
-          "len1": 3.759999999999991,
-          "start_idx": 246,
-          "end_idx": 256,
-          "invalidated": false,
-          "rank": "Primary",
-          "headline": "Primary Developing Motive W3 FORMING BULLISH 55%",
-          "extreme": 74.09,
-          "targets_hit": {
-            "tp1": false,
-            "tp2": false,
-            "tp3": false
-          },
-          "expected": "LONG",
-          "expected_weight": 1.0,
-          "stage_text": "unda 3 in formare - faza cea mai puternica a trendului",
-          "projection": {
-            "path": [
-              {
-                "label": "W3",
-                "price": 74.09,
-                "idx": 256,
-                "projected": false
-              },
-              {
-                "label": "(W3)",
-                "price": 76.25367999999999,
-                "idx": 262,
-                "projected": true
-              },
-              {
-                "label": "(W4)",
-                "price": 73.92971424,
-                "idx": 266,
-                "projected": true
-              },
-              {
-                "label": "(W5)",
-                "price": 78.33832847999999,
-                "idx": 270,
-                "projected": true
-              }
-            ],
-            "step_bars": 4,
-            "invalidation": 70.17,
-            "confidence": 0.5462
-          }
-        },
-        "alive": 1,
-        "total": 5,
-        "offset": 169
-      },
-      "structure_panel": {
-        "regime": {
-          "label": "TREND SLAB SUS",
-          "strength": 37,
-          "vote": 0.4,
-          "atr_pct": 2.12
-        },
-        "cross": {
-          "type": "DEATH CROSS",
-          "fast": 71.69468268946117,
-          "slow": 81.59082041181395,
-          "bullish": false,
-          "strength": 1.0
-        },
-        "ichimoku": {
-          "position": "PESTE NOR",
-          "vote": 1.0,
-          "tenkan": 72.13,
-          "kijun": 71.605,
-          "span_a": 71.8675,
-          "span_b": 72.17,
-          "strength": 1.0
-        }
-      },
-      "liquidation": {
-        "above": {
-          "price": 73.98926999999999,
-          "density": 0.122369,
-          "side": "SHORT",
-          "distance_pct": 0.5,
-          "intensity": 1.0
-        },
-        "below": {
-          "price": 68.94188333333332,
-          "density": 0.114685,
-          "side": "LONG",
-          "distance_pct": -6.35,
-          "intensity": 0.9372
-        },
-        "bias": 0.3754,
-        "oi_scaled": false
-      },
-      "zones": {
-        "tf": "4h",
-        "frame": [
-          {
-            "side": "S",
-            "lo": 72.09,
-            "hi": 72.88,
-            "kind": "flip",
-            "t0": 1795968000000,
-            "touches": 0,
-            "fresh": true,
-            "strength": 62,
-            "sources": [
-              "LICHIDITATE MAJOR SWING LOW"
-            ],
-            "dist_pct": -1.01,
-            "dep_atr": 1.71,
-            "tf": "4h"
-          },
-          {
-            "side": "S",
-            "lo": 64.84,
-            "hi": 69.6744,
-            "kind": "cerere",
-            "t0": 1795219200000,
-            "touches": 1,
-            "fresh": false,
-            "strength": 44,
-            "sources": [],
-            "dist_pct": -5.36,
-            "dep_atr": 1.83,
-            "tf": "1d",
-            "confirmed": true
-          },
-          {
-            "side": "R",
-            "lo": 73.5394,
-            "hi": 78.5,
-            "kind": "flip",
-            "t0": 1786838400000,
-            "touches": 2,
-            "fresh": false,
-            "strength": 50,
-            "sources": [],
-            "dist_pct": 0.0,
-            "dep_atr": 13.08,
-            "tf": "1d",
-            "confirmed": true
-          },
-          {
-            "side": "R",
-            "lo": 80.517,
-            "hi": 83.0016,
-            "kind": "flip",
-            "t0": 1794312000000,
-            "touches": 1,
-            "fresh": false,
-            "strength": 63,
-            "sources": [
-              "EMA200"
-            ],
-            "dist_pct": 9.37,
-            "dep_atr": 3.93,
-            "tf": "4h"
-          }
-        ],
-        "scan": {
-          "atr": 1.4596,
-          "price": 73.62,
-          "bars": 259,
-          "pivot": 5,
-          "zones": 6
-        },
-        "d1": {
-          "zones": [
-            {
-              "side": "S",
-              "lo": 64.84,
-              "hi": 69.6744,
-              "kind": "cerere",
-              "t0": 1795219200000,
-              "touches": 1,
-              "fresh": false,
-              "strength": 44,
-              "sources": [],
-              "dist_pct": -5.36,
-              "dep_atr": 1.83
-            },
-            {
-              "side": "S",
-              "lo": 60.11,
-              "hi": 64.84,
-              "kind": "cerere",
-              "t0": 1780704000000,
-              "touches": 3,
-              "fresh": false,
-              "strength": 38,
-              "sources": [],
-              "dist_pct": -11.93,
-              "dep_atr": 2.65,
-              "clipped": true
-            },
-            {
-              "side": "R",
-              "lo": 73.5394,
-              "hi": 78.5,
-              "kind": "flip",
-              "t0": 1786838400000,
-              "touches": 2,
-              "fresh": false,
-              "strength": 50,
-              "sources": [],
-              "dist_pct": 0.0,
-              "dep_atr": 13.08
-            }
-          ],
-          "support": {
-            "side": "S",
-            "lo": 64.84,
-            "hi": 69.6744,
-            "kind": "cerere",
-            "t0": 1795219200000,
-            "touches": 1,
-            "fresh": false,
-            "strength": 44,
-            "sources": [],
-            "dist_pct": -5.36,
-            "dep_atr": 1.83
-          },
-          "resistance": {
-            "side": "R",
-            "lo": 73.5394,
-            "hi": 78.5,
-            "kind": "flip",
-            "t0": 1786838400000,
-            "touches": 2,
-            "fresh": false,
-            "strength": 50,
-            "sources": [],
-            "dist_pct": 0.0,
-            "dep_atr": 13.08
-          },
-          "atr": 4.3082,
-          "price": 73.62,
-          "pivot": 5,
-          "bars": 299
-        }
-      }
-    },
     "DOGE/USDT": {
       "direction": "LONG",
       "score": 54,
@@ -3711,8 +3711,8 @@
       },
       "price": 0.05935,
       "atr": 0.0013485714,
-      "persistence": 35,
-      "age_minutes": 2024,
+      "persistence": 36,
+      "age_minutes": 2085,
       "indicators": {
         "emas": {
           "ema9": 0.058732894781023455,
@@ -5532,8 +5532,8 @@
       },
       "price": 3.271,
       "atr": 0.108,
-      "persistence": 10,
-      "age_minutes": 568,
+      "persistence": 11,
+      "age_minutes": 628,
       "indicators": {
         "emas": {
           "ema9": 3.1384097323399565,
@@ -7376,8 +7376,8 @@
       },
       "price": 0.29166,
       "atr": 0.0027271429,
-      "persistence": 6,
-      "age_minutes": 327,
+      "persistence": 7,
+      "age_minutes": 387,
       "indicators": {
         "emas": {
           "ema9": 0.29360972448798744,
@@ -9248,6 +9248,1699 @@
         }
       }
     },
+    "LINK/USDT": {
+      "direction": "LONG",
+      "score": 42,
+      "probability": 64.7,
+      "components": {
+        "trend": 0.096,
+        "momentum": 0.299,
+        "volatility": 0.881,
+        "volume": 0.397
+      },
+      "price": 9.272,
+      "atr": 0.2075,
+      "persistence": 15,
+      "age_minutes": 869,
+      "indicators": {
+        "emas": {
+          "ema9": 9.22737055826503,
+          "ema20": 9.197094523387712,
+          "ema50": 9.151649583143547,
+          "ema100": 9.30025091008751,
+          "ema200": 10.004662940499092
+        },
+        "vwap": 8.98459819626609,
+        "volume_profile": {
+          "poc": 9.07770833,
+          "vah": 11.09354167,
+          "val": 8.47295833,
+          "value_area_pct": 72.6
+        },
+        "supertrend": {
+          "direction": "BULLISH",
+          "level": 8.95353168
+        },
+        "macd": {
+          "macd": 0.03070385,
+          "signal": 0.01750631,
+          "histogram": 0.01319754,
+          "bullish": true
+        },
+        "price": 9.272,
+        "price_vs_value_area": "IN VALUE AREA"
+      },
+      "structure": {
+        "resistance": [
+          11.8,
+          11.041,
+          10.83
+        ],
+        "support": [
+          8.574,
+          8.464,
+          7.969
+        ]
+      },
+      "fibonacci": {
+        "swing_high": 9.719,
+        "swing_low": 7.969,
+        "retracement": {
+          "0.236": 9.306,
+          "0.382": 9.0505,
+          "0.5": 8.844,
+          "0.618": 8.6375,
+          "0.786": 8.3435
+        },
+        "extension": {
+          "1.272": 10.195,
+          "1.618": 10.8005,
+          "2.0": 11.469
+        }
+      },
+      "plan": {
+        "entry": 9.16825,
+        "sl": 8.96075,
+        "signal_price": 9.272,
+        "tp1": 10.83,
+        "tp2": 10.93375,
+        "expected_r": 8.51
+      },
+      "forecast": {
+        "solid": [],
+        "path": [
+          {
+            "label": "ACUM",
+            "price": 9.272,
+            "idx": 258,
+            "projected": false
+          },
+          {
+            "label": "(ENTRY)",
+            "price": 9.16825,
+            "idx": 260,
+            "projected": true
+          },
+          {
+            "label": "(TP1)",
+            "price": 10.83,
+            "idx": 266,
+            "projected": true
+          },
+          {
+            "label": "(TP2)",
+            "price": 10.93375,
+            "idx": 274,
+            "projected": true
+          }
+        ],
+        "source": "plan",
+        "hist": {
+          "n": 4901,
+          "win_rate": 28.6,
+          "median_bars_win": 16,
+          "median_bars_all": 6
+        },
+        "confidence": null,
+        "next_entry": null,
+        "plan_dir": "LONG"
+      },
+      "sparkline": [
+        8.852,
+        8.81,
+        8.711,
+        8.603,
+        8.648,
+        9.082,
+        9.054,
+        9.198,
+        9.16,
+        9.232,
+        9.189,
+        9.27,
+        9.281,
+        9.501,
+        9.6,
+        9.532,
+        9.327,
+        9.377,
+        9.376,
+        9.246,
+        9.187,
+        9.147,
+        9.151,
+        9.036,
+        9.046,
+        9.135,
+        9.259,
+        9.155,
+        9.249,
+        9.279,
+        9.159,
+        9.189,
+        9.108,
+        9.064,
+        9.002,
+        8.997,
+        9.212,
+        9.406,
+        9.365,
+        9.272
+      ],
+      "candles": [
+        [
+          1794830400000,
+          9.155,
+          9.362,
+          9.009,
+          9.131,
+          134571.44
+        ],
+        [
+          1794844800000,
+          9.125,
+          9.254,
+          9.094,
+          9.201,
+          56538.33
+        ],
+        [
+          1794859200000,
+          9.205,
+          9.226,
+          9.075,
+          9.142,
+          59337.83
+        ],
+        [
+          1794873600000,
+          9.142,
+          9.226,
+          9.066,
+          9.202,
+          70198.98
+        ],
+        [
+          1794888000000,
+          9.205,
+          9.239,
+          9.11,
+          9.178,
+          60799.5
+        ],
+        [
+          1794902400000,
+          9.178,
+          9.264,
+          9.082,
+          9.263,
+          78742.63
+        ],
+        [
+          1794916800000,
+          9.265,
+          9.379,
+          8.937,
+          9.104,
+          246467.04
+        ],
+        [
+          1794931200000,
+          9.103,
+          9.191,
+          9.049,
+          9.119,
+          119720.3
+        ],
+        [
+          1794945600000,
+          9.117,
+          9.412,
+          9.083,
+          9.323,
+          80963.01
+        ],
+        [
+          1794960000000,
+          9.328,
+          9.328,
+          9.142,
+          9.221,
+          41453.24
+        ],
+        [
+          1794974400000,
+          9.22,
+          9.305,
+          9.181,
+          9.293,
+          42649.37
+        ],
+        [
+          1794988800000,
+          9.286,
+          9.287,
+          9.127,
+          9.16,
+          36622.57
+        ],
+        [
+          1795003200000,
+          9.156,
+          9.18,
+          8.986,
+          9.015,
+          90540.35
+        ],
+        [
+          1795017600000,
+          9.012,
+          9.17,
+          8.888,
+          9.035,
+          90705.33
+        ],
+        [
+          1795032000000,
+          9.033,
+          9.13,
+          8.916,
+          9.084,
+          77131.96
+        ],
+        [
+          1795046400000,
+          9.083,
+          9.13,
+          8.971,
+          9.115,
+          43196.9
+        ],
+        [
+          1795060800000,
+          9.12,
+          9.19,
+          9.103,
+          9.173,
+          30944.28
+        ],
+        [
+          1795075200000,
+          9.173,
+          9.248,
+          9.148,
+          9.2,
+          34066.39
+        ],
+        [
+          1795089600000,
+          9.2,
+          9.282,
+          8.974,
+          9.03,
+          167617.0
+        ],
+        [
+          1795104000000,
+          9.027,
+          9.143,
+          8.921,
+          9.036,
+          142694.69
+        ],
+        [
+          1795118400000,
+          9.031,
+          9.051,
+          8.861,
+          9.004,
+          130512.87
+        ],
+        [
+          1795132800000,
+          9.004,
+          9.081,
+          8.789,
+          8.894,
+          109629.17
+        ],
+        [
+          1795147200000,
+          8.895,
+          8.912,
+          8.755,
+          8.879,
+          82534.54
+        ],
+        [
+          1795161600000,
+          8.877,
+          8.928,
+          8.785,
+          8.788,
+          53773.21
+        ],
+        [
+          1795176000000,
+          8.787,
+          8.844,
+          8.306,
+          8.342,
+          212500.39
+        ],
+        [
+          1795190400000,
+          8.342,
+          8.497,
+          8.243,
+          8.365,
+          134790.93
+        ],
+        [
+          1795204800000,
+          8.363,
+          8.624,
+          8.276,
+          8.546,
+          114813.0
+        ],
+        [
+          1795219200000,
+          8.543,
+          8.59,
+          8.112,
+          8.19,
+          147351.41
+        ],
+        [
+          1795233600000,
+          8.187,
+          8.452,
+          7.969,
+          8.332,
+          284308.58
+        ],
+        [
+          1795248000000,
+          8.333,
+          8.544,
+          8.249,
+          8.456,
+          82871.13
+        ],
+        [
+          1795262400000,
+          8.458,
+          8.714,
+          8.442,
+          8.597,
+          112839.38
+        ],
+        [
+          1795276800000,
+          8.598,
+          8.662,
+          8.558,
+          8.653,
+          26890.6
+        ],
+        [
+          1795291200000,
+          8.648,
+          8.662,
+          8.569,
+          8.614,
+          33326.8
+        ],
+        [
+          1795305600000,
+          8.613,
+          8.622,
+          8.505,
+          8.544,
+          49164.9
+        ],
+        [
+          1795320000000,
+          8.541,
+          8.593,
+          8.497,
+          8.565,
+          60253.83
+        ],
+        [
+          1795334400000,
+          8.563,
+          8.855,
+          8.556,
+          8.802,
+          51006.81
+        ],
+        [
+          1795348800000,
+          8.801,
+          8.91,
+          8.737,
+          8.816,
+          37067.0
+        ],
+        [
+          1795363200000,
+          8.815,
+          8.858,
+          8.795,
+          8.802,
+          36368.05
+        ],
+        [
+          1795377600000,
+          8.803,
+          8.841,
+          8.75,
+          8.824,
+          42045.24
+        ],
+        [
+          1795392000000,
+          8.827,
+          8.932,
+          8.718,
+          8.877,
+          58056.94
+        ],
+        [
+          1795406400000,
+          8.879,
+          8.982,
+          8.866,
+          8.932,
+          51659.33
+        ],
+        [
+          1795420800000,
+          8.936,
+          8.991,
+          8.898,
+          8.958,
+          41287.11
+        ],
+        [
+          1795435200000,
+          8.956,
+          9.559,
+          8.864,
+          9.268,
+          257206.82
+        ],
+        [
+          1795449600000,
+          9.268,
+          9.283,
+          8.928,
+          9.008,
+          78180.63
+        ],
+        [
+          1795464000000,
+          9.01,
+          9.031,
+          8.929,
+          9.018,
+          83276.8
+        ],
+        [
+          1795478400000,
+          9.013,
+          9.159,
+          8.895,
+          9.04,
+          58898.69
+        ],
+        [
+          1795492800000,
+          9.038,
+          9.148,
+          9.022,
+          9.058,
+          68673.56
+        ],
+        [
+          1795507200000,
+          9.055,
+          9.134,
+          8.903,
+          9.013,
+          109435.14
+        ],
+        [
+          1795521600000,
+          9.014,
+          9.024,
+          8.739,
+          8.758,
+          346553.71
+        ],
+        [
+          1795536000000,
+          8.756,
+          8.936,
+          8.735,
+          8.822,
+          47678.74
+        ],
+        [
+          1795550400000,
+          8.823,
+          8.886,
+          8.796,
+          8.852,
+          32349.15
+        ],
+        [
+          1795564800000,
+          8.853,
+          8.855,
+          8.711,
+          8.81,
+          37692.75
+        ],
+        [
+          1795579200000,
+          8.809,
+          8.827,
+          8.665,
+          8.711,
+          35050.86
+        ],
+        [
+          1795593600000,
+          8.709,
+          8.795,
+          8.581,
+          8.603,
+          38865.13
+        ],
+        [
+          1795608000000,
+          8.602,
+          8.753,
+          8.464,
+          8.648,
+          189053.73
+        ],
+        [
+          1795622400000,
+          8.643,
+          9.132,
+          8.61,
+          9.082,
+          150157.66
+        ],
+        [
+          1795636800000,
+          9.082,
+          9.139,
+          8.997,
+          9.054,
+          61678.62
+        ],
+        [
+          1795651200000,
+          9.054,
+          9.249,
+          9.051,
+          9.198,
+          75121.67
+        ],
+        [
+          1795665600000,
+          9.202,
+          9.264,
+          9.144,
+          9.16,
+          43973.7
+        ],
+        [
+          1795680000000,
+          9.161,
+          9.275,
+          9.143,
+          9.232,
+          39715.8
+        ],
+        [
+          1795694400000,
+          9.229,
+          9.29,
+          9.039,
+          9.189,
+          86779.49
+        ],
+        [
+          1795708800000,
+          9.19,
+          9.312,
+          9.15,
+          9.27,
+          30331.93
+        ],
+        [
+          1795723200000,
+          9.269,
+          9.421,
+          9.249,
+          9.281,
+          68956.71
+        ],
+        [
+          1795737600000,
+          9.275,
+          9.57,
+          9.275,
+          9.501,
+          50680.56
+        ],
+        [
+          1795752000000,
+          9.501,
+          9.719,
+          9.477,
+          9.6,
+          67755.72
+        ],
+        [
+          1795766400000,
+          9.597,
+          9.655,
+          9.51,
+          9.532,
+          70493.55
+        ],
+        [
+          1795780800000,
+          9.529,
+          9.55,
+          9.101,
+          9.327,
+          224049.8
+        ],
+        [
+          1795795200000,
+          9.325,
+          9.43,
+          9.286,
+          9.377,
+          77648.06
+        ],
+        [
+          1795809600000,
+          9.376,
+          9.402,
+          9.248,
+          9.376,
+          55810.07
+        ],
+        [
+          1795824000000,
+          9.374,
+          9.422,
+          9.22,
+          9.246,
+          46376.79
+        ],
+        [
+          1795838400000,
+          9.24,
+          9.256,
+          9.081,
+          9.187,
+          46880.41
+        ],
+        [
+          1795852800000,
+          9.181,
+          9.205,
+          9.129,
+          9.147,
+          40687.74
+        ],
+        [
+          1795867200000,
+          9.144,
+          9.186,
+          9.095,
+          9.151,
+          18976.61
+        ],
+        [
+          1795881600000,
+          9.148,
+          9.155,
+          9.008,
+          9.036,
+          36701.0
+        ],
+        [
+          1795896000000,
+          9.039,
+          9.075,
+          9.0,
+          9.046,
+          28284.65
+        ],
+        [
+          1795910400000,
+          9.046,
+          9.135,
+          8.993,
+          9.135,
+          41294.23
+        ],
+        [
+          1795924800000,
+          9.134,
+          9.315,
+          9.112,
+          9.259,
+          97695.3
+        ],
+        [
+          1795939200000,
+          9.265,
+          9.281,
+          9.018,
+          9.155,
+          142787.64
+        ],
+        [
+          1795953600000,
+          9.155,
+          9.369,
+          9.113,
+          9.249,
+          94351.95
+        ],
+        [
+          1795968000000,
+          9.252,
+          9.368,
+          9.203,
+          9.279,
+          55304.14
+        ],
+        [
+          1795982400000,
+          9.279,
+          9.289,
+          8.963,
+          9.159,
+          99981.95
+        ],
+        [
+          1795996800000,
+          9.154,
+          9.242,
+          9.049,
+          9.189,
+          75784.11
+        ],
+        [
+          1796011200000,
+          9.188,
+          9.215,
+          9.057,
+          9.108,
+          43028.19
+        ],
+        [
+          1796025600000,
+          9.101,
+          9.129,
+          8.999,
+          9.064,
+          48693.49
+        ],
+        [
+          1796040000000,
+          9.062,
+          9.138,
+          8.969,
+          9.002,
+          38352.19
+        ],
+        [
+          1796054400000,
+          9.0,
+          9.164,
+          8.985,
+          8.997,
+          43415.86
+        ],
+        [
+          1796068800000,
+          8.999,
+          9.289,
+          8.997,
+          9.212,
+          64593.88
+        ],
+        [
+          1796083200000,
+          9.213,
+          9.458,
+          9.135,
+          9.406,
+          53015.12
+        ],
+        [
+          1796097600000,
+          9.409,
+          9.417,
+          9.314,
+          9.365,
+          27851.75
+        ],
+        [
+          1796112000000,
+          9.362,
+          9.417,
+          9.272,
+          9.272,
+          33696.26
+        ]
+      ],
+      "ema20": [
+        9.3894486,
+        9.3715011,
+        9.3496438,
+        9.3355825,
+        9.3205747,
+        9.3150914,
+        9.2949874,
+        9.2782267,
+        9.2824908,
+        9.2766346,
+        9.2781932,
+        9.2669367,
+        9.2429427,
+        9.2231386,
+        9.2098873,
+        9.2008505,
+        9.198198,
+        9.1983696,
+        9.1823344,
+        9.1683978,
+        9.1527409,
+        9.1280989,
+        9.1043752,
+        9.0742442,
+        9.0045067,
+        8.9436013,
+        8.9057345,
+        8.8375693,
+        8.7894198,
+        8.7576656,
+        8.7423641,
+        8.7338532,
+        8.7224386,
+        8.7054445,
+        8.6920688,
+        8.7025385,
+        8.7133443,
+        8.7217877,
+        8.7315222,
+        8.7453772,
+        8.7631508,
+        8.7817079,
+        8.8280214,
+        8.8451623,
+        8.861623,
+        8.8786113,
+        8.8956959,
+        8.9068677,
+        8.8926899,
+        8.8859575,
+        8.8827234,
+        8.8757974,
+        8.8601024,
+        8.8356165,
+        8.8177482,
+        8.8429151,
+        8.8630184,
+        8.8949214,
+        8.920167,
+        8.9498654,
+        8.9726401,
+        9.0009601,
+        9.0276306,
+        9.0727134,
+        9.1229311,
+        9.1618901,
+        9.1776148,
+        9.1966039,
+        9.2136892,
+        9.2167665,
+        9.2139316,
+        9.2075571,
+        9.2021707,
+        9.1863449,
+        9.1729788,
+        9.1693617,
+        9.1778987,
+        9.1757179,
+        9.1826971,
+        9.1918688,
+        9.1887385,
+        9.1887634,
+        9.1810716,
+        9.1699219,
+        9.1539294,
+        9.1389837,
+        9.1459377,
+        9.1707055,
+        9.1892097,
+        9.1970945
+      ],
+      "ema50": [
+        9.8694367,
+        9.8432235,
+        9.8157245,
+        9.7916569,
+        9.7675919,
+        9.747804,
+        9.7225568,
+        9.6988879,
+        9.6841472,
+        9.6659846,
+        9.6513577,
+        9.6320888,
+        9.6078892,
+        9.585423,
+        9.5657593,
+        9.5480825,
+        9.5333734,
+        9.5202999,
+        9.5010725,
+        9.4828343,
+        9.4640565,
+        9.4417014,
+        9.4196346,
+        9.3948647,
+        9.3535758,
+        9.3148082,
+        9.2846588,
+        9.241731,
+        9.2060553,
+        9.1766414,
+        9.1539103,
+        9.1342668,
+        9.1138642,
+        9.0915166,
+        9.0708688,
+        9.060325,
+        9.0507436,
+        9.040989,
+        9.0324796,
+        9.0263823,
+        9.0226811,
+        9.0201446,
+        9.0298644,
+        9.029007,
+        9.0285753,
+        9.0290233,
+        9.0301597,
+        9.0294867,
+        9.0188402,
+        9.011121,
+        9.0048809,
+        8.9972386,
+        8.9860135,
+        8.9709934,
+        8.958327,
+        8.9631769,
+        8.9667386,
+        8.9758077,
+        8.9830309,
+        8.9927944,
+        9.0004887,
+        9.0110578,
+        9.0216438,
+        9.040442,
+        9.0623855,
+        9.0808017,
+        9.0904566,
+        9.1016936,
+        9.1124507,
+        9.1176879,
+        9.120406,
+        9.1214489,
+        9.1226078,
+        9.1192114,
+        9.1163404,
+        9.1170721,
+        9.1226379,
+        9.123907,
+        9.1288126,
+        9.1347023,
+        9.1356552,
+        9.1377471,
+        9.1365806,
+        9.1337343,
+        9.1285682,
+        9.1234087,
+        9.1268829,
+        9.1378286,
+        9.1467373,
+        9.1516496
+      ],
+      "liq_structure": {
+        "levels": [
+          {
+            "price": 9.38075,
+            "side": "BUY",
+            "kind": "EQUAL HIGHS",
+            "role": "ENTRY",
+            "touches": 4,
+            "swept": true,
+            "distance_pct": 1.17,
+            "label": "STRUCT BUY-SIDE LIQ - 4h - EQUAL HIGHS - ENTRY",
+            "strength": 1.0
+          },
+          {
+            "price": 8.971142857142857,
+            "side": "SELL",
+            "kind": "EQUAL LOWS",
+            "role": "TARGET",
+            "touches": 7,
+            "swept": false,
+            "distance_pct": -3.24,
+            "label": "STRUCT SELL-SIDE LIQ - 4h - EQUAL LOWS - TARGET",
+            "strength": 1.0
+          },
+          {
+            "price": 9.282,
+            "side": "BUY",
+            "kind": "MAJOR SWING HIGH",
+            "role": "ENTRY",
+            "touches": 1,
+            "swept": true,
+            "distance_pct": 0.11,
+            "label": "STRUCT BUY-SIDE LIQ - 4h - MAJOR SWING HIGH - ENTRY",
+            "strength": 0.3263
+          },
+          {
+            "price": 8.4805,
+            "side": "SELL",
+            "kind": "EQUAL LOWS",
+            "role": "TARGET",
+            "touches": 2,
+            "swept": false,
+            "distance_pct": -8.54,
+            "label": "STRUCT SELL-SIDE LIQ - 4h - EQUAL LOWS - TARGET",
+            "strength": 0.2462
+          },
+          {
+            "price": 9.101,
+            "side": "SELL",
+            "kind": "MAJOR SWING LOW",
+            "role": "ENTRY",
+            "touches": 1,
+            "swept": true,
+            "distance_pct": -1.84,
+            "label": "STRUCT SELL-SIDE LIQ - 4h - MAJOR SWING LOW - ENTRY",
+            "strength": 0.2435
+          },
+          {
+            "price": 9.559,
+            "side": "BUY",
+            "kind": "MAJOR SWING HIGH",
+            "role": "ENTRY",
+            "touches": 1,
+            "swept": true,
+            "distance_pct": 3.1,
+            "label": "STRUCT BUY-SIDE LIQ - 4h - MAJOR SWING HIGH - ENTRY",
+            "strength": 0.2059
+          },
+          {
+            "price": 9.719,
+            "side": "BUY",
+            "kind": "MAJOR SWING HIGH",
+            "role": "TARGET",
+            "touches": 1,
+            "swept": false,
+            "distance_pct": 4.82,
+            "label": "STRUCT BUY-SIDE LIQ - 4h - MAJOR SWING HIGH - TARGET",
+            "strength": 0.1697
+          },
+          {
+            "price": 8.718,
+            "side": "SELL",
+            "kind": "MAJOR SWING LOW",
+            "role": "ENTRY",
+            "touches": 1,
+            "swept": true,
+            "distance_pct": -5.97,
+            "label": "STRUCT SELL-SIDE LIQ - 4h - MAJOR SWING LOW - ENTRY",
+            "strength": 0.1519
+          }
+        ],
+        "two_sided_sweep": true,
+        "swept_buy": true,
+        "swept_sell": true,
+        "above": {
+          "price": 9.282,
+          "side": "BUY",
+          "kind": "MAJOR SWING HIGH",
+          "role": "ENTRY",
+          "touches": 1,
+          "swept": true,
+          "distance_pct": 0.11,
+          "label": "STRUCT BUY-SIDE LIQ - 4h - MAJOR SWING HIGH - ENTRY",
+          "strength": 0.3263
+        },
+        "below": {
+          "price": 9.101,
+          "side": "SELL",
+          "kind": "MAJOR SWING LOW",
+          "role": "ENTRY",
+          "touches": 1,
+          "swept": true,
+          "distance_pct": -1.84,
+          "label": "STRUCT SELL-SIDE LIQ - 4h - MAJOR SWING LOW - ENTRY",
+          "strength": 0.2435
+        }
+      },
+      "liq_mtf": {
+        "levels": [
+          {
+            "price": 9.6176,
+            "side": "BUY",
+            "tf": "1d",
+            "kind": "EQ HIGHS",
+            "role": "TARGET",
+            "swept": false,
+            "touches": 10,
+            "distance_pct": 3.73,
+            "strength": 1.0
+          },
+          {
+            "price": 10.058,
+            "side": "BUY",
+            "tf": "1d",
+            "kind": "EQ HIGHS",
+            "role": "TARGET",
+            "swept": true,
+            "touches": 2,
+            "distance_pct": 8.48,
+            "strength": 0.2473
+          },
+          {
+            "price": 10.08,
+            "side": "BUY",
+            "tf": "1w",
+            "kind": "SWING HIGH",
+            "role": "TARGET",
+            "swept": true,
+            "touches": 1,
+            "distance_pct": 8.71,
+            "strength": 0.1215
+          },
+          {
+            "price": 10.872,
+            "side": "BUY",
+            "tf": "1d+1w",
+            "kind": "SWING HIGH",
+            "role": "TARGET",
+            "swept": true,
+            "touches": 1,
+            "distance_pct": 17.26,
+            "strength": 0.0749
+          },
+          {
+            "price": 15.773,
+            "side": "BUY",
+            "tf": "1w",
+            "kind": "SWING HIGH",
+            "role": "TARGET",
+            "swept": false,
+            "touches": 1,
+            "distance_pct": 70.11,
+            "strength": 0.0222
+          },
+          {
+            "price": 6.995,
+            "side": "SELL",
+            "tf": "1w",
+            "kind": "SWING LOW",
+            "role": "ENTRY/OBST",
+            "swept": false,
+            "touches": 1,
+            "distance_pct": -24.56,
+            "strength": 0.0564
+          },
+          {
+            "price": 8.048666666666668,
+            "side": "SELL",
+            "tf": "1d",
+            "kind": "EQ LOWS",
+            "role": "ENTRY/OBST",
+            "swept": false,
+            "touches": 6,
+            "distance_pct": -13.19,
+            "strength": 0.5496
+          },
+          {
+            "price": 8.195,
+            "side": "SELL",
+            "tf": "1w",
+            "kind": "SWING LOW",
+            "role": "ENTRY/OBST",
+            "swept": true,
+            "touches": 1,
+            "distance_pct": -11.62,
+            "strength": 0.1003
+          },
+          {
+            "price": 8.54257142857143,
+            "side": "SELL",
+            "tf": "1d",
+            "kind": "EQ LOWS",
+            "role": "ENTRY/OBST",
+            "swept": false,
+            "touches": 7,
+            "distance_pct": -7.87,
+            "strength": 0.9067
+          },
+          {
+            "price": 8.989333333333335,
+            "side": "SELL",
+            "tf": "1d",
+            "kind": "EQ LOWS",
+            "role": "ENTRY/OBST",
+            "swept": true,
+            "touches": 3,
+            "distance_pct": -3.05,
+            "strength": 0.6212
+          }
+        ],
+        "sweep": {
+          "1d": true,
+          "1w": true
+        }
+      },
+      "elliott": {
+        "counts": [
+          {
+            "pattern": "ARMONICA AB=CD",
+            "direction": "SHORT",
+            "confidence": 0.7451,
+            "invalidation": 8.993,
+            "prz": {
+              "low": 9.338999999999999,
+              "high": 9.441271999999998
+            },
+            "points": [
+              {
+                "label": "A",
+                "price": 8.993,
+                "idx": 244,
+                "confirmed": true,
+                "display": "A CONFIRMED"
+              },
+              {
+                "label": "B",
+                "price": 9.369,
+                "idx": 247,
+                "confirmed": true,
+                "display": "B CONFIRMED"
+              },
+              {
+                "label": "C",
+                "price": 8.963,
+                "idx": 249,
+                "confirmed": true,
+                "display": "C CONFIRMED"
+              },
+              {
+                "label": "D",
+                "price": 9.458,
+                "idx": 256,
+                "confirmed": false,
+                "display": "D FORMING"
+              }
+            ],
+            "targets": {
+              "tp1": 8.963,
+              "tp2": 8.993
+            },
+            "start_idx": 244,
+            "end_idx": 256,
+            "invalidated": true,
+            "rank": "Invalidat",
+            "headline": "Invalidat Developing Harmonic D FORMING BEARISH 75%",
+            "extreme": 9.135,
+            "targets_hit": {
+              "tp1": false,
+              "tp2": false
+            },
+            "expected": "LONG",
+            "expected_weight": 0.4,
+            "stage_text": "D inca nu a ajuns in zona PRZ"
+          },
+          {
+            "pattern": "CORECTIE A-B-C",
+            "direction": "LONG",
+            "confidence": 0.5561,
+            "invalidation": 9.719,
+            "points": [
+              {
+                "label": "MAJOR START",
+                "price": 9.719,
+                "idx": 233,
+                "confirmed": true,
+                "display": "MAJOR START"
+              },
+              {
+                "label": "A",
+                "price": 8.993,
+                "idx": 244,
+                "confirmed": true,
+                "display": "A CONFIRMED"
+              },
+              {
+                "label": "B",
+                "price": 9.369,
+                "idx": 247,
+                "confirmed": true,
+                "display": "B CONFIRMED"
+              },
+              {
+                "label": "C",
+                "price": 8.963,
+                "idx": 249,
+                "confirmed": true,
+                "display": "C CONFIRMED"
+              }
+            ],
+            "targets": {
+              "tp1": 9.411667999999999,
+              "tp2": 9.688999999999998
+            },
+            "start_idx": 233,
+            "end_idx": 249,
+            "invalidated": true,
+            "rank": "Invalidat",
+            "headline": "Invalidat Zigzag C BULLISH 56%",
+            "extreme": 9.458,
+            "targets_hit": {
+              "tp1": true,
+              "tp2": false
+            },
+            "expected": "LONG",
+            "expected_weight": 0.8,
+            "stage_text": "corectia e aproape incheiata - trendul e asteptat sa reia"
+          },
+          {
+            "pattern": "CORECTIE A-B-C",
+            "direction": "SHORT",
+            "confidence": 0.4243,
+            "invalidation": 8.464,
+            "points": [
+              {
+                "label": "MAJOR START",
+                "price": 8.464,
+                "idx": 223,
+                "confirmed": true,
+                "display": "MAJOR START"
+              },
+              {
+                "label": "A",
+                "price": 9.719,
+                "idx": 233,
+                "confirmed": true,
+                "display": "A CONFIRMED"
+              },
+              {
+                "label": "B",
+                "price": 8.993,
+                "idx": 244,
+                "confirmed": true,
+                "display": "B CONFIRMED"
+              },
+              {
+                "label": "C",
+                "price": 9.369,
+                "idx": 247,
+                "confirmed": false,
+                "display": "C FORMING"
+              }
+            ],
+            "targets": {
+              "tp1": 8.59341,
+              "tp2": 8.114
+            },
+            "start_idx": 223,
+            "end_idx": 247,
+            "invalidated": true,
+            "rank": "Invalidat",
+            "headline": "Invalidat Developing Zigzag C FORMING BEARISH 42%",
+            "extreme": 8.963,
+            "targets_hit": {
+              "tp1": false,
+              "tp2": false
+            },
+            "expected": "LONG",
+            "expected_weight": 0.5,
+            "stage_text": "unda C inca in desfasurare, contra trendului"
+          }
+        ],
+        "primary": null,
+        "alive": 0,
+        "total": 3,
+        "offset": 169
+      },
+      "structure_panel": {
+        "regime": {
+          "label": "TREND SLAB SUS",
+          "strength": 51,
+          "vote": 0.4,
+          "atr_pct": 2.24
+        },
+        "cross": {
+          "type": "DEATH CROSS",
+          "fast": 9.151649583143547,
+          "slow": 10.004662940499092,
+          "bullish": false,
+          "strength": 1.0
+        },
+        "ichimoku": {
+          "position": "IN NOR",
+          "vote": 0.0,
+          "tenkan": 9.2135,
+          "kijun": 9.341,
+          "span_a": 9.277249999999999,
+          "span_b": 9.0915,
+          "strength": 0.0
+        }
+      },
+      "liquidation": {
+        "above": {
+          "price": 9.465287333333332,
+          "density": 0.117365,
+          "side": "SHORT",
+          "distance_pct": 2.08,
+          "intensity": 0.8963
+        },
+        "below": {
+          "price": 8.893442,
+          "density": 0.130942,
+          "side": "LONG",
+          "distance_pct": -4.08,
+          "intensity": 1.0
+        },
+        "bias": 0.0696,
+        "oi_scaled": false
+      },
+      "zones": {
+        "tf": "4h",
+        "frame": [
+          {
+            "side": "S",
+            "lo": 9.1756,
+            "hi": 9.369,
+            "kind": "flip",
+            "t0": 1795953600000,
+            "touches": 0,
+            "fresh": true,
+            "strength": 71,
+            "sources": [
+              "EMA50",
+              "LICHIDITATE EQUAL HIGHS",
+              "LICHIDITATE MAJOR SWING HIGH"
+            ],
+            "dist_pct": 0.0,
+            "dep_atr": 1.1,
+            "tf": "4h"
+          },
+          {
+            "side": "S",
+            "lo": 8.963,
+            "hi": 9.164,
+            "kind": "cerere",
+            "t0": 1795982400000,
+            "touches": 0,
+            "fresh": true,
+            "strength": 70,
+            "sources": [
+              "EMA50",
+              "LICHIDITATE EQUAL LOWS",
+              "LICHIDITATE MAJOR SWING LOW",
+              "POC",
+              "VWAP"
+            ],
+            "dist_pct": -1.17,
+            "dep_atr": 0.62,
+            "tf": "4h"
+          },
+          {
+            "side": "R",
+            "lo": 9.5013,
+            "hi": 9.8587,
+            "kind": "flip",
+            "t0": 1794528000000,
+            "touches": 1,
+            "fresh": false,
+            "strength": 61,
+            "sources": [
+              "LICHIDARI",
+              "LICHIDITATE MAJOR SWING HIGH"
+            ],
+            "dist_pct": 2.47,
+            "dep_atr": 1.93,
+            "tf": "4h"
+          },
+          {
+            "side": "R",
+            "lo": 10.256,
+            "hi": 10.9845,
+            "kind": "flip",
+            "t0": 1793318400000,
+            "touches": 0,
+            "fresh": true,
+            "strength": 65,
+            "sources": [
+              "MA50 1D",
+              "VAL 1D"
+            ],
+            "dist_pct": 10.61,
+            "dep_atr": 1.32,
+            "tf": "1d",
+            "confirmed": true
+          }
+        ],
+        "scan": {
+          "atr": 0.195055,
+          "price": 9.272,
+          "bars": 259,
+          "pivot": 5,
+          "zones": 6
+        },
+        "d1": {
+          "zones": [
+            {
+              "side": "S",
+              "lo": 7.52,
+              "hi": 8.614,
+              "kind": "flip",
+              "t0": 1783123200000,
+              "touches": 4,
+              "fresh": false,
+              "strength": 35,
+              "sources": [],
+              "dist_pct": -7.1,
+              "dep_atr": 1.7
+            },
+            {
+              "side": "S",
+              "lo": 6.995,
+              "hi": 7.427,
+              "kind": "cerere",
+              "t0": 1780704000000,
+              "touches": 1,
+              "fresh": false,
+              "strength": 32,
+              "sources": [],
+              "dist_pct": -19.9,
+              "dep_atr": 1.5
+            },
+            {
+              "side": "R",
+              "lo": 10.256,
+              "hi": 10.9845,
+              "kind": "flip",
+              "t0": 1793318400000,
+              "touches": 0,
+              "fresh": true,
+              "strength": 65,
+              "sources": [
+                "MA50 1D",
+                "VAL 1D"
+              ],
+              "dist_pct": 10.61,
+              "dep_atr": 1.32
+            },
+            {
+              "side": "R",
+              "lo": 11.3306,
+              "hi": 12.04,
+              "kind": "flip",
+              "t0": 1792281600000,
+              "touches": 2,
+              "fresh": false,
+              "strength": 46,
+              "sources": [
+                "POC 1D"
+              ],
+              "dist_pct": 22.2,
+              "dep_atr": 1.55
+            }
+          ],
+          "support": {
+            "side": "S",
+            "lo": 7.52,
+            "hi": 8.614,
+            "kind": "flip",
+            "t0": 1783123200000,
+            "touches": 4,
+            "fresh": false,
+            "strength": 35,
+            "sources": [],
+            "dist_pct": -7.1,
+            "dep_atr": 1.7
+          },
+          "resistance": {
+            "side": "R",
+            "lo": 10.256,
+            "hi": 10.9845,
+            "kind": "flip",
+            "t0": 1793318400000,
+            "touches": 0,
+            "fresh": true,
+            "strength": 65,
+            "sources": [
+              "MA50 1D",
+              "VAL 1D"
+            ],
+            "dist_pct": 10.61,
+            "dep_atr": 1.32
+          },
+          "atr": 0.570649,
+          "price": 9.272,
+          "pivot": 5,
+          "bars": 299
+        }
+      }
+    },
     "FIL/USDT": {
       "direction": "SHORT",
       "score": 35,
@@ -9260,8 +10953,8 @@
       },
       "price": 0.5315,
       "atr": 0.013971429,
-      "persistence": 6,
-      "age_minutes": 327,
+      "persistence": 7,
+      "age_minutes": 387,
       "indicators": {
         "emas": {
           "ema9": 0.5238682768979261,
@@ -11110,1699 +12803,6 @@
         }
       }
     },
-    "LINK/USDT": {
-      "direction": "LONG",
-      "score": 42,
-      "probability": 64.7,
-      "components": {
-        "trend": 0.096,
-        "momentum": 0.299,
-        "volatility": 0.881,
-        "volume": 0.397
-      },
-      "price": 9.272,
-      "atr": 0.2075,
-      "persistence": 14,
-      "age_minutes": 809,
-      "indicators": {
-        "emas": {
-          "ema9": 9.22737055826503,
-          "ema20": 9.197094523387712,
-          "ema50": 9.151649583143547,
-          "ema100": 9.30025091008751,
-          "ema200": 10.004662940499092
-        },
-        "vwap": 8.98459819626609,
-        "volume_profile": {
-          "poc": 9.07770833,
-          "vah": 11.09354167,
-          "val": 8.47295833,
-          "value_area_pct": 72.6
-        },
-        "supertrend": {
-          "direction": "BULLISH",
-          "level": 8.95353168
-        },
-        "macd": {
-          "macd": 0.03070385,
-          "signal": 0.01750631,
-          "histogram": 0.01319754,
-          "bullish": true
-        },
-        "price": 9.272,
-        "price_vs_value_area": "IN VALUE AREA"
-      },
-      "structure": {
-        "resistance": [
-          11.8,
-          11.041,
-          10.83
-        ],
-        "support": [
-          8.574,
-          8.464,
-          7.969
-        ]
-      },
-      "fibonacci": {
-        "swing_high": 9.719,
-        "swing_low": 7.969,
-        "retracement": {
-          "0.236": 9.306,
-          "0.382": 9.0505,
-          "0.5": 8.844,
-          "0.618": 8.6375,
-          "0.786": 8.3435
-        },
-        "extension": {
-          "1.272": 10.195,
-          "1.618": 10.8005,
-          "2.0": 11.469
-        }
-      },
-      "plan": {
-        "entry": 9.16825,
-        "sl": 8.96075,
-        "signal_price": 9.272,
-        "tp1": 10.83,
-        "tp2": 10.93375,
-        "expected_r": 8.51
-      },
-      "forecast": {
-        "solid": [],
-        "path": [
-          {
-            "label": "ACUM",
-            "price": 9.272,
-            "idx": 258,
-            "projected": false
-          },
-          {
-            "label": "(ENTRY)",
-            "price": 9.16825,
-            "idx": 260,
-            "projected": true
-          },
-          {
-            "label": "(TP1)",
-            "price": 10.83,
-            "idx": 266,
-            "projected": true
-          },
-          {
-            "label": "(TP2)",
-            "price": 10.93375,
-            "idx": 274,
-            "projected": true
-          }
-        ],
-        "source": "plan",
-        "hist": {
-          "n": 4901,
-          "win_rate": 28.6,
-          "median_bars_win": 16,
-          "median_bars_all": 6
-        },
-        "confidence": null,
-        "next_entry": null,
-        "plan_dir": "LONG"
-      },
-      "sparkline": [
-        8.852,
-        8.81,
-        8.711,
-        8.603,
-        8.648,
-        9.082,
-        9.054,
-        9.198,
-        9.16,
-        9.232,
-        9.189,
-        9.27,
-        9.281,
-        9.501,
-        9.6,
-        9.532,
-        9.327,
-        9.377,
-        9.376,
-        9.246,
-        9.187,
-        9.147,
-        9.151,
-        9.036,
-        9.046,
-        9.135,
-        9.259,
-        9.155,
-        9.249,
-        9.279,
-        9.159,
-        9.189,
-        9.108,
-        9.064,
-        9.002,
-        8.997,
-        9.212,
-        9.406,
-        9.365,
-        9.272
-      ],
-      "candles": [
-        [
-          1794830400000,
-          9.155,
-          9.362,
-          9.009,
-          9.131,
-          134571.44
-        ],
-        [
-          1794844800000,
-          9.125,
-          9.254,
-          9.094,
-          9.201,
-          56538.33
-        ],
-        [
-          1794859200000,
-          9.205,
-          9.226,
-          9.075,
-          9.142,
-          59337.83
-        ],
-        [
-          1794873600000,
-          9.142,
-          9.226,
-          9.066,
-          9.202,
-          70198.98
-        ],
-        [
-          1794888000000,
-          9.205,
-          9.239,
-          9.11,
-          9.178,
-          60799.5
-        ],
-        [
-          1794902400000,
-          9.178,
-          9.264,
-          9.082,
-          9.263,
-          78742.63
-        ],
-        [
-          1794916800000,
-          9.265,
-          9.379,
-          8.937,
-          9.104,
-          246467.04
-        ],
-        [
-          1794931200000,
-          9.103,
-          9.191,
-          9.049,
-          9.119,
-          119720.3
-        ],
-        [
-          1794945600000,
-          9.117,
-          9.412,
-          9.083,
-          9.323,
-          80963.01
-        ],
-        [
-          1794960000000,
-          9.328,
-          9.328,
-          9.142,
-          9.221,
-          41453.24
-        ],
-        [
-          1794974400000,
-          9.22,
-          9.305,
-          9.181,
-          9.293,
-          42649.37
-        ],
-        [
-          1794988800000,
-          9.286,
-          9.287,
-          9.127,
-          9.16,
-          36622.57
-        ],
-        [
-          1795003200000,
-          9.156,
-          9.18,
-          8.986,
-          9.015,
-          90540.35
-        ],
-        [
-          1795017600000,
-          9.012,
-          9.17,
-          8.888,
-          9.035,
-          90705.33
-        ],
-        [
-          1795032000000,
-          9.033,
-          9.13,
-          8.916,
-          9.084,
-          77131.96
-        ],
-        [
-          1795046400000,
-          9.083,
-          9.13,
-          8.971,
-          9.115,
-          43196.9
-        ],
-        [
-          1795060800000,
-          9.12,
-          9.19,
-          9.103,
-          9.173,
-          30944.28
-        ],
-        [
-          1795075200000,
-          9.173,
-          9.248,
-          9.148,
-          9.2,
-          34066.39
-        ],
-        [
-          1795089600000,
-          9.2,
-          9.282,
-          8.974,
-          9.03,
-          167617.0
-        ],
-        [
-          1795104000000,
-          9.027,
-          9.143,
-          8.921,
-          9.036,
-          142694.69
-        ],
-        [
-          1795118400000,
-          9.031,
-          9.051,
-          8.861,
-          9.004,
-          130512.87
-        ],
-        [
-          1795132800000,
-          9.004,
-          9.081,
-          8.789,
-          8.894,
-          109629.17
-        ],
-        [
-          1795147200000,
-          8.895,
-          8.912,
-          8.755,
-          8.879,
-          82534.54
-        ],
-        [
-          1795161600000,
-          8.877,
-          8.928,
-          8.785,
-          8.788,
-          53773.21
-        ],
-        [
-          1795176000000,
-          8.787,
-          8.844,
-          8.306,
-          8.342,
-          212500.39
-        ],
-        [
-          1795190400000,
-          8.342,
-          8.497,
-          8.243,
-          8.365,
-          134790.93
-        ],
-        [
-          1795204800000,
-          8.363,
-          8.624,
-          8.276,
-          8.546,
-          114813.0
-        ],
-        [
-          1795219200000,
-          8.543,
-          8.59,
-          8.112,
-          8.19,
-          147351.41
-        ],
-        [
-          1795233600000,
-          8.187,
-          8.452,
-          7.969,
-          8.332,
-          284308.58
-        ],
-        [
-          1795248000000,
-          8.333,
-          8.544,
-          8.249,
-          8.456,
-          82871.13
-        ],
-        [
-          1795262400000,
-          8.458,
-          8.714,
-          8.442,
-          8.597,
-          112839.38
-        ],
-        [
-          1795276800000,
-          8.598,
-          8.662,
-          8.558,
-          8.653,
-          26890.6
-        ],
-        [
-          1795291200000,
-          8.648,
-          8.662,
-          8.569,
-          8.614,
-          33326.8
-        ],
-        [
-          1795305600000,
-          8.613,
-          8.622,
-          8.505,
-          8.544,
-          49164.9
-        ],
-        [
-          1795320000000,
-          8.541,
-          8.593,
-          8.497,
-          8.565,
-          60253.83
-        ],
-        [
-          1795334400000,
-          8.563,
-          8.855,
-          8.556,
-          8.802,
-          51006.81
-        ],
-        [
-          1795348800000,
-          8.801,
-          8.91,
-          8.737,
-          8.816,
-          37067.0
-        ],
-        [
-          1795363200000,
-          8.815,
-          8.858,
-          8.795,
-          8.802,
-          36368.05
-        ],
-        [
-          1795377600000,
-          8.803,
-          8.841,
-          8.75,
-          8.824,
-          42045.24
-        ],
-        [
-          1795392000000,
-          8.827,
-          8.932,
-          8.718,
-          8.877,
-          58056.94
-        ],
-        [
-          1795406400000,
-          8.879,
-          8.982,
-          8.866,
-          8.932,
-          51659.33
-        ],
-        [
-          1795420800000,
-          8.936,
-          8.991,
-          8.898,
-          8.958,
-          41287.11
-        ],
-        [
-          1795435200000,
-          8.956,
-          9.559,
-          8.864,
-          9.268,
-          257206.82
-        ],
-        [
-          1795449600000,
-          9.268,
-          9.283,
-          8.928,
-          9.008,
-          78180.63
-        ],
-        [
-          1795464000000,
-          9.01,
-          9.031,
-          8.929,
-          9.018,
-          83276.8
-        ],
-        [
-          1795478400000,
-          9.013,
-          9.159,
-          8.895,
-          9.04,
-          58898.69
-        ],
-        [
-          1795492800000,
-          9.038,
-          9.148,
-          9.022,
-          9.058,
-          68673.56
-        ],
-        [
-          1795507200000,
-          9.055,
-          9.134,
-          8.903,
-          9.013,
-          109435.14
-        ],
-        [
-          1795521600000,
-          9.014,
-          9.024,
-          8.739,
-          8.758,
-          346553.71
-        ],
-        [
-          1795536000000,
-          8.756,
-          8.936,
-          8.735,
-          8.822,
-          47678.74
-        ],
-        [
-          1795550400000,
-          8.823,
-          8.886,
-          8.796,
-          8.852,
-          32349.15
-        ],
-        [
-          1795564800000,
-          8.853,
-          8.855,
-          8.711,
-          8.81,
-          37692.75
-        ],
-        [
-          1795579200000,
-          8.809,
-          8.827,
-          8.665,
-          8.711,
-          35050.86
-        ],
-        [
-          1795593600000,
-          8.709,
-          8.795,
-          8.581,
-          8.603,
-          38865.13
-        ],
-        [
-          1795608000000,
-          8.602,
-          8.753,
-          8.464,
-          8.648,
-          189053.73
-        ],
-        [
-          1795622400000,
-          8.643,
-          9.132,
-          8.61,
-          9.082,
-          150157.66
-        ],
-        [
-          1795636800000,
-          9.082,
-          9.139,
-          8.997,
-          9.054,
-          61678.62
-        ],
-        [
-          1795651200000,
-          9.054,
-          9.249,
-          9.051,
-          9.198,
-          75121.67
-        ],
-        [
-          1795665600000,
-          9.202,
-          9.264,
-          9.144,
-          9.16,
-          43973.7
-        ],
-        [
-          1795680000000,
-          9.161,
-          9.275,
-          9.143,
-          9.232,
-          39715.8
-        ],
-        [
-          1795694400000,
-          9.229,
-          9.29,
-          9.039,
-          9.189,
-          86779.49
-        ],
-        [
-          1795708800000,
-          9.19,
-          9.312,
-          9.15,
-          9.27,
-          30331.93
-        ],
-        [
-          1795723200000,
-          9.269,
-          9.421,
-          9.249,
-          9.281,
-          68956.71
-        ],
-        [
-          1795737600000,
-          9.275,
-          9.57,
-          9.275,
-          9.501,
-          50680.56
-        ],
-        [
-          1795752000000,
-          9.501,
-          9.719,
-          9.477,
-          9.6,
-          67755.72
-        ],
-        [
-          1795766400000,
-          9.597,
-          9.655,
-          9.51,
-          9.532,
-          70493.55
-        ],
-        [
-          1795780800000,
-          9.529,
-          9.55,
-          9.101,
-          9.327,
-          224049.8
-        ],
-        [
-          1795795200000,
-          9.325,
-          9.43,
-          9.286,
-          9.377,
-          77648.06
-        ],
-        [
-          1795809600000,
-          9.376,
-          9.402,
-          9.248,
-          9.376,
-          55810.07
-        ],
-        [
-          1795824000000,
-          9.374,
-          9.422,
-          9.22,
-          9.246,
-          46376.79
-        ],
-        [
-          1795838400000,
-          9.24,
-          9.256,
-          9.081,
-          9.187,
-          46880.41
-        ],
-        [
-          1795852800000,
-          9.181,
-          9.205,
-          9.129,
-          9.147,
-          40687.74
-        ],
-        [
-          1795867200000,
-          9.144,
-          9.186,
-          9.095,
-          9.151,
-          18976.61
-        ],
-        [
-          1795881600000,
-          9.148,
-          9.155,
-          9.008,
-          9.036,
-          36701.0
-        ],
-        [
-          1795896000000,
-          9.039,
-          9.075,
-          9.0,
-          9.046,
-          28284.65
-        ],
-        [
-          1795910400000,
-          9.046,
-          9.135,
-          8.993,
-          9.135,
-          41294.23
-        ],
-        [
-          1795924800000,
-          9.134,
-          9.315,
-          9.112,
-          9.259,
-          97695.3
-        ],
-        [
-          1795939200000,
-          9.265,
-          9.281,
-          9.018,
-          9.155,
-          142787.64
-        ],
-        [
-          1795953600000,
-          9.155,
-          9.369,
-          9.113,
-          9.249,
-          94351.95
-        ],
-        [
-          1795968000000,
-          9.252,
-          9.368,
-          9.203,
-          9.279,
-          55304.14
-        ],
-        [
-          1795982400000,
-          9.279,
-          9.289,
-          8.963,
-          9.159,
-          99981.95
-        ],
-        [
-          1795996800000,
-          9.154,
-          9.242,
-          9.049,
-          9.189,
-          75784.11
-        ],
-        [
-          1796011200000,
-          9.188,
-          9.215,
-          9.057,
-          9.108,
-          43028.19
-        ],
-        [
-          1796025600000,
-          9.101,
-          9.129,
-          8.999,
-          9.064,
-          48693.49
-        ],
-        [
-          1796040000000,
-          9.062,
-          9.138,
-          8.969,
-          9.002,
-          38352.19
-        ],
-        [
-          1796054400000,
-          9.0,
-          9.164,
-          8.985,
-          8.997,
-          43415.86
-        ],
-        [
-          1796068800000,
-          8.999,
-          9.289,
-          8.997,
-          9.212,
-          64593.88
-        ],
-        [
-          1796083200000,
-          9.213,
-          9.458,
-          9.135,
-          9.406,
-          53015.12
-        ],
-        [
-          1796097600000,
-          9.409,
-          9.417,
-          9.314,
-          9.365,
-          27851.75
-        ],
-        [
-          1796112000000,
-          9.362,
-          9.417,
-          9.272,
-          9.272,
-          33696.26
-        ]
-      ],
-      "ema20": [
-        9.3894486,
-        9.3715011,
-        9.3496438,
-        9.3355825,
-        9.3205747,
-        9.3150914,
-        9.2949874,
-        9.2782267,
-        9.2824908,
-        9.2766346,
-        9.2781932,
-        9.2669367,
-        9.2429427,
-        9.2231386,
-        9.2098873,
-        9.2008505,
-        9.198198,
-        9.1983696,
-        9.1823344,
-        9.1683978,
-        9.1527409,
-        9.1280989,
-        9.1043752,
-        9.0742442,
-        9.0045067,
-        8.9436013,
-        8.9057345,
-        8.8375693,
-        8.7894198,
-        8.7576656,
-        8.7423641,
-        8.7338532,
-        8.7224386,
-        8.7054445,
-        8.6920688,
-        8.7025385,
-        8.7133443,
-        8.7217877,
-        8.7315222,
-        8.7453772,
-        8.7631508,
-        8.7817079,
-        8.8280214,
-        8.8451623,
-        8.861623,
-        8.8786113,
-        8.8956959,
-        8.9068677,
-        8.8926899,
-        8.8859575,
-        8.8827234,
-        8.8757974,
-        8.8601024,
-        8.8356165,
-        8.8177482,
-        8.8429151,
-        8.8630184,
-        8.8949214,
-        8.920167,
-        8.9498654,
-        8.9726401,
-        9.0009601,
-        9.0276306,
-        9.0727134,
-        9.1229311,
-        9.1618901,
-        9.1776148,
-        9.1966039,
-        9.2136892,
-        9.2167665,
-        9.2139316,
-        9.2075571,
-        9.2021707,
-        9.1863449,
-        9.1729788,
-        9.1693617,
-        9.1778987,
-        9.1757179,
-        9.1826971,
-        9.1918688,
-        9.1887385,
-        9.1887634,
-        9.1810716,
-        9.1699219,
-        9.1539294,
-        9.1389837,
-        9.1459377,
-        9.1707055,
-        9.1892097,
-        9.1970945
-      ],
-      "ema50": [
-        9.8694367,
-        9.8432235,
-        9.8157245,
-        9.7916569,
-        9.7675919,
-        9.747804,
-        9.7225568,
-        9.6988879,
-        9.6841472,
-        9.6659846,
-        9.6513577,
-        9.6320888,
-        9.6078892,
-        9.585423,
-        9.5657593,
-        9.5480825,
-        9.5333734,
-        9.5202999,
-        9.5010725,
-        9.4828343,
-        9.4640565,
-        9.4417014,
-        9.4196346,
-        9.3948647,
-        9.3535758,
-        9.3148082,
-        9.2846588,
-        9.241731,
-        9.2060553,
-        9.1766414,
-        9.1539103,
-        9.1342668,
-        9.1138642,
-        9.0915166,
-        9.0708688,
-        9.060325,
-        9.0507436,
-        9.040989,
-        9.0324796,
-        9.0263823,
-        9.0226811,
-        9.0201446,
-        9.0298644,
-        9.029007,
-        9.0285753,
-        9.0290233,
-        9.0301597,
-        9.0294867,
-        9.0188402,
-        9.011121,
-        9.0048809,
-        8.9972386,
-        8.9860135,
-        8.9709934,
-        8.958327,
-        8.9631769,
-        8.9667386,
-        8.9758077,
-        8.9830309,
-        8.9927944,
-        9.0004887,
-        9.0110578,
-        9.0216438,
-        9.040442,
-        9.0623855,
-        9.0808017,
-        9.0904566,
-        9.1016936,
-        9.1124507,
-        9.1176879,
-        9.120406,
-        9.1214489,
-        9.1226078,
-        9.1192114,
-        9.1163404,
-        9.1170721,
-        9.1226379,
-        9.123907,
-        9.1288126,
-        9.1347023,
-        9.1356552,
-        9.1377471,
-        9.1365806,
-        9.1337343,
-        9.1285682,
-        9.1234087,
-        9.1268829,
-        9.1378286,
-        9.1467373,
-        9.1516496
-      ],
-      "liq_structure": {
-        "levels": [
-          {
-            "price": 9.38075,
-            "side": "BUY",
-            "kind": "EQUAL HIGHS",
-            "role": "ENTRY",
-            "touches": 4,
-            "swept": true,
-            "distance_pct": 1.17,
-            "label": "STRUCT BUY-SIDE LIQ - 4h - EQUAL HIGHS - ENTRY",
-            "strength": 1.0
-          },
-          {
-            "price": 8.971142857142857,
-            "side": "SELL",
-            "kind": "EQUAL LOWS",
-            "role": "TARGET",
-            "touches": 7,
-            "swept": false,
-            "distance_pct": -3.24,
-            "label": "STRUCT SELL-SIDE LIQ - 4h - EQUAL LOWS - TARGET",
-            "strength": 1.0
-          },
-          {
-            "price": 9.282,
-            "side": "BUY",
-            "kind": "MAJOR SWING HIGH",
-            "role": "ENTRY",
-            "touches": 1,
-            "swept": true,
-            "distance_pct": 0.11,
-            "label": "STRUCT BUY-SIDE LIQ - 4h - MAJOR SWING HIGH - ENTRY",
-            "strength": 0.3263
-          },
-          {
-            "price": 8.4805,
-            "side": "SELL",
-            "kind": "EQUAL LOWS",
-            "role": "TARGET",
-            "touches": 2,
-            "swept": false,
-            "distance_pct": -8.54,
-            "label": "STRUCT SELL-SIDE LIQ - 4h - EQUAL LOWS - TARGET",
-            "strength": 0.2462
-          },
-          {
-            "price": 9.101,
-            "side": "SELL",
-            "kind": "MAJOR SWING LOW",
-            "role": "ENTRY",
-            "touches": 1,
-            "swept": true,
-            "distance_pct": -1.84,
-            "label": "STRUCT SELL-SIDE LIQ - 4h - MAJOR SWING LOW - ENTRY",
-            "strength": 0.2435
-          },
-          {
-            "price": 9.559,
-            "side": "BUY",
-            "kind": "MAJOR SWING HIGH",
-            "role": "ENTRY",
-            "touches": 1,
-            "swept": true,
-            "distance_pct": 3.1,
-            "label": "STRUCT BUY-SIDE LIQ - 4h - MAJOR SWING HIGH - ENTRY",
-            "strength": 0.2059
-          },
-          {
-            "price": 9.719,
-            "side": "BUY",
-            "kind": "MAJOR SWING HIGH",
-            "role": "TARGET",
-            "touches": 1,
-            "swept": false,
-            "distance_pct": 4.82,
-            "label": "STRUCT BUY-SIDE LIQ - 4h - MAJOR SWING HIGH - TARGET",
-            "strength": 0.1697
-          },
-          {
-            "price": 8.718,
-            "side": "SELL",
-            "kind": "MAJOR SWING LOW",
-            "role": "ENTRY",
-            "touches": 1,
-            "swept": true,
-            "distance_pct": -5.97,
-            "label": "STRUCT SELL-SIDE LIQ - 4h - MAJOR SWING LOW - ENTRY",
-            "strength": 0.1519
-          }
-        ],
-        "two_sided_sweep": true,
-        "swept_buy": true,
-        "swept_sell": true,
-        "above": {
-          "price": 9.282,
-          "side": "BUY",
-          "kind": "MAJOR SWING HIGH",
-          "role": "ENTRY",
-          "touches": 1,
-          "swept": true,
-          "distance_pct": 0.11,
-          "label": "STRUCT BUY-SIDE LIQ - 4h - MAJOR SWING HIGH - ENTRY",
-          "strength": 0.3263
-        },
-        "below": {
-          "price": 9.101,
-          "side": "SELL",
-          "kind": "MAJOR SWING LOW",
-          "role": "ENTRY",
-          "touches": 1,
-          "swept": true,
-          "distance_pct": -1.84,
-          "label": "STRUCT SELL-SIDE LIQ - 4h - MAJOR SWING LOW - ENTRY",
-          "strength": 0.2435
-        }
-      },
-      "liq_mtf": {
-        "levels": [
-          {
-            "price": 9.6176,
-            "side": "BUY",
-            "tf": "1d",
-            "kind": "EQ HIGHS",
-            "role": "TARGET",
-            "swept": false,
-            "touches": 10,
-            "distance_pct": 3.73,
-            "strength": 1.0
-          },
-          {
-            "price": 10.058,
-            "side": "BUY",
-            "tf": "1d",
-            "kind": "EQ HIGHS",
-            "role": "TARGET",
-            "swept": true,
-            "touches": 2,
-            "distance_pct": 8.48,
-            "strength": 0.2473
-          },
-          {
-            "price": 10.08,
-            "side": "BUY",
-            "tf": "1w",
-            "kind": "SWING HIGH",
-            "role": "TARGET",
-            "swept": true,
-            "touches": 1,
-            "distance_pct": 8.71,
-            "strength": 0.1215
-          },
-          {
-            "price": 10.872,
-            "side": "BUY",
-            "tf": "1d+1w",
-            "kind": "SWING HIGH",
-            "role": "TARGET",
-            "swept": true,
-            "touches": 1,
-            "distance_pct": 17.26,
-            "strength": 0.0749
-          },
-          {
-            "price": 15.773,
-            "side": "BUY",
-            "tf": "1w",
-            "kind": "SWING HIGH",
-            "role": "TARGET",
-            "swept": false,
-            "touches": 1,
-            "distance_pct": 70.11,
-            "strength": 0.0222
-          },
-          {
-            "price": 6.995,
-            "side": "SELL",
-            "tf": "1w",
-            "kind": "SWING LOW",
-            "role": "ENTRY/OBST",
-            "swept": false,
-            "touches": 1,
-            "distance_pct": -24.56,
-            "strength": 0.0564
-          },
-          {
-            "price": 8.048666666666668,
-            "side": "SELL",
-            "tf": "1d",
-            "kind": "EQ LOWS",
-            "role": "ENTRY/OBST",
-            "swept": false,
-            "touches": 6,
-            "distance_pct": -13.19,
-            "strength": 0.5496
-          },
-          {
-            "price": 8.195,
-            "side": "SELL",
-            "tf": "1w",
-            "kind": "SWING LOW",
-            "role": "ENTRY/OBST",
-            "swept": true,
-            "touches": 1,
-            "distance_pct": -11.62,
-            "strength": 0.1003
-          },
-          {
-            "price": 8.54257142857143,
-            "side": "SELL",
-            "tf": "1d",
-            "kind": "EQ LOWS",
-            "role": "ENTRY/OBST",
-            "swept": false,
-            "touches": 7,
-            "distance_pct": -7.87,
-            "strength": 0.9067
-          },
-          {
-            "price": 8.989333333333335,
-            "side": "SELL",
-            "tf": "1d",
-            "kind": "EQ LOWS",
-            "role": "ENTRY/OBST",
-            "swept": true,
-            "touches": 3,
-            "distance_pct": -3.05,
-            "strength": 0.6212
-          }
-        ],
-        "sweep": {
-          "1d": true,
-          "1w": true
-        }
-      },
-      "elliott": {
-        "counts": [
-          {
-            "pattern": "ARMONICA AB=CD",
-            "direction": "SHORT",
-            "confidence": 0.7451,
-            "invalidation": 8.993,
-            "prz": {
-              "low": 9.338999999999999,
-              "high": 9.441271999999998
-            },
-            "points": [
-              {
-                "label": "A",
-                "price": 8.993,
-                "idx": 244,
-                "confirmed": true,
-                "display": "A CONFIRMED"
-              },
-              {
-                "label": "B",
-                "price": 9.369,
-                "idx": 247,
-                "confirmed": true,
-                "display": "B CONFIRMED"
-              },
-              {
-                "label": "C",
-                "price": 8.963,
-                "idx": 249,
-                "confirmed": true,
-                "display": "C CONFIRMED"
-              },
-              {
-                "label": "D",
-                "price": 9.458,
-                "idx": 256,
-                "confirmed": false,
-                "display": "D FORMING"
-              }
-            ],
-            "targets": {
-              "tp1": 8.963,
-              "tp2": 8.993
-            },
-            "start_idx": 244,
-            "end_idx": 256,
-            "invalidated": true,
-            "rank": "Invalidat",
-            "headline": "Invalidat Developing Harmonic D FORMING BEARISH 75%",
-            "extreme": 9.135,
-            "targets_hit": {
-              "tp1": false,
-              "tp2": false
-            },
-            "expected": "LONG",
-            "expected_weight": 0.4,
-            "stage_text": "D inca nu a ajuns in zona PRZ"
-          },
-          {
-            "pattern": "CORECTIE A-B-C",
-            "direction": "LONG",
-            "confidence": 0.5561,
-            "invalidation": 9.719,
-            "points": [
-              {
-                "label": "MAJOR START",
-                "price": 9.719,
-                "idx": 233,
-                "confirmed": true,
-                "display": "MAJOR START"
-              },
-              {
-                "label": "A",
-                "price": 8.993,
-                "idx": 244,
-                "confirmed": true,
-                "display": "A CONFIRMED"
-              },
-              {
-                "label": "B",
-                "price": 9.369,
-                "idx": 247,
-                "confirmed": true,
-                "display": "B CONFIRMED"
-              },
-              {
-                "label": "C",
-                "price": 8.963,
-                "idx": 249,
-                "confirmed": true,
-                "display": "C CONFIRMED"
-              }
-            ],
-            "targets": {
-              "tp1": 9.411667999999999,
-              "tp2": 9.688999999999998
-            },
-            "start_idx": 233,
-            "end_idx": 249,
-            "invalidated": true,
-            "rank": "Invalidat",
-            "headline": "Invalidat Zigzag C BULLISH 56%",
-            "extreme": 9.458,
-            "targets_hit": {
-              "tp1": true,
-              "tp2": false
-            },
-            "expected": "LONG",
-            "expected_weight": 0.8,
-            "stage_text": "corectia e aproape incheiata - trendul e asteptat sa reia"
-          },
-          {
-            "pattern": "CORECTIE A-B-C",
-            "direction": "SHORT",
-            "confidence": 0.4243,
-            "invalidation": 8.464,
-            "points": [
-              {
-                "label": "MAJOR START",
-                "price": 8.464,
-                "idx": 223,
-                "confirmed": true,
-                "display": "MAJOR START"
-              },
-              {
-                "label": "A",
-                "price": 9.719,
-                "idx": 233,
-                "confirmed": true,
-                "display": "A CONFIRMED"
-              },
-              {
-                "label": "B",
-                "price": 8.993,
-                "idx": 244,
-                "confirmed": true,
-                "display": "B CONFIRMED"
-              },
-              {
-                "label": "C",
-                "price": 9.369,
-                "idx": 247,
-                "confirmed": false,
-                "display": "C FORMING"
-              }
-            ],
-            "targets": {
-              "tp1": 8.59341,
-              "tp2": 8.114
-            },
-            "start_idx": 223,
-            "end_idx": 247,
-            "invalidated": true,
-            "rank": "Invalidat",
-            "headline": "Invalidat Developing Zigzag C FORMING BEARISH 42%",
-            "extreme": 8.963,
-            "targets_hit": {
-              "tp1": false,
-              "tp2": false
-            },
-            "expected": "LONG",
-            "expected_weight": 0.5,
-            "stage_text": "unda C inca in desfasurare, contra trendului"
-          }
-        ],
-        "primary": null,
-        "alive": 0,
-        "total": 3,
-        "offset": 169
-      },
-      "structure_panel": {
-        "regime": {
-          "label": "TREND SLAB SUS",
-          "strength": 51,
-          "vote": 0.4,
-          "atr_pct": 2.24
-        },
-        "cross": {
-          "type": "DEATH CROSS",
-          "fast": 9.151649583143547,
-          "slow": 10.004662940499092,
-          "bullish": false,
-          "strength": 1.0
-        },
-        "ichimoku": {
-          "position": "IN NOR",
-          "vote": 0.0,
-          "tenkan": 9.2135,
-          "kijun": 9.341,
-          "span_a": 9.277249999999999,
-          "span_b": 9.0915,
-          "strength": 0.0
-        }
-      },
-      "liquidation": {
-        "above": {
-          "price": 9.465287333333332,
-          "density": 0.117365,
-          "side": "SHORT",
-          "distance_pct": 2.08,
-          "intensity": 0.8963
-        },
-        "below": {
-          "price": 8.893442,
-          "density": 0.130942,
-          "side": "LONG",
-          "distance_pct": -4.08,
-          "intensity": 1.0
-        },
-        "bias": 0.0696,
-        "oi_scaled": false
-      },
-      "zones": {
-        "tf": "4h",
-        "frame": [
-          {
-            "side": "S",
-            "lo": 9.1756,
-            "hi": 9.369,
-            "kind": "flip",
-            "t0": 1795953600000,
-            "touches": 0,
-            "fresh": true,
-            "strength": 71,
-            "sources": [
-              "EMA50",
-              "LICHIDITATE EQUAL HIGHS",
-              "LICHIDITATE MAJOR SWING HIGH"
-            ],
-            "dist_pct": 0.0,
-            "dep_atr": 1.1,
-            "tf": "4h"
-          },
-          {
-            "side": "S",
-            "lo": 8.963,
-            "hi": 9.164,
-            "kind": "cerere",
-            "t0": 1795982400000,
-            "touches": 0,
-            "fresh": true,
-            "strength": 70,
-            "sources": [
-              "EMA50",
-              "LICHIDITATE EQUAL LOWS",
-              "LICHIDITATE MAJOR SWING LOW",
-              "POC",
-              "VWAP"
-            ],
-            "dist_pct": -1.17,
-            "dep_atr": 0.62,
-            "tf": "4h"
-          },
-          {
-            "side": "R",
-            "lo": 9.5013,
-            "hi": 9.8587,
-            "kind": "flip",
-            "t0": 1794528000000,
-            "touches": 1,
-            "fresh": false,
-            "strength": 61,
-            "sources": [
-              "LICHIDARI",
-              "LICHIDITATE MAJOR SWING HIGH"
-            ],
-            "dist_pct": 2.47,
-            "dep_atr": 1.93,
-            "tf": "4h"
-          },
-          {
-            "side": "R",
-            "lo": 10.256,
-            "hi": 10.9845,
-            "kind": "flip",
-            "t0": 1793318400000,
-            "touches": 0,
-            "fresh": true,
-            "strength": 65,
-            "sources": [
-              "MA50 1D",
-              "VAL 1D"
-            ],
-            "dist_pct": 10.61,
-            "dep_atr": 1.32,
-            "tf": "1d",
-            "confirmed": true
-          }
-        ],
-        "scan": {
-          "atr": 0.195055,
-          "price": 9.272,
-          "bars": 259,
-          "pivot": 5,
-          "zones": 6
-        },
-        "d1": {
-          "zones": [
-            {
-              "side": "S",
-              "lo": 7.52,
-              "hi": 8.614,
-              "kind": "flip",
-              "t0": 1783123200000,
-              "touches": 4,
-              "fresh": false,
-              "strength": 35,
-              "sources": [],
-              "dist_pct": -7.1,
-              "dep_atr": 1.7
-            },
-            {
-              "side": "S",
-              "lo": 6.995,
-              "hi": 7.427,
-              "kind": "cerere",
-              "t0": 1780704000000,
-              "touches": 1,
-              "fresh": false,
-              "strength": 32,
-              "sources": [],
-              "dist_pct": -19.9,
-              "dep_atr": 1.5
-            },
-            {
-              "side": "R",
-              "lo": 10.256,
-              "hi": 10.9845,
-              "kind": "flip",
-              "t0": 1793318400000,
-              "touches": 0,
-              "fresh": true,
-              "strength": 65,
-              "sources": [
-                "MA50 1D",
-                "VAL 1D"
-              ],
-              "dist_pct": 10.61,
-              "dep_atr": 1.32
-            },
-            {
-              "side": "R",
-              "lo": 11.3306,
-              "hi": 12.04,
-              "kind": "flip",
-              "t0": 1792281600000,
-              "touches": 2,
-              "fresh": false,
-              "strength": 46,
-              "sources": [
-                "POC 1D"
-              ],
-              "dist_pct": 22.2,
-              "dep_atr": 1.55
-            }
-          ],
-          "support": {
-            "side": "S",
-            "lo": 7.52,
-            "hi": 8.614,
-            "kind": "flip",
-            "t0": 1783123200000,
-            "touches": 4,
-            "fresh": false,
-            "strength": 35,
-            "sources": [],
-            "dist_pct": -7.1,
-            "dep_atr": 1.7
-          },
-          "resistance": {
-            "side": "R",
-            "lo": 10.256,
-            "hi": 10.9845,
-            "kind": "flip",
-            "t0": 1793318400000,
-            "touches": 0,
-            "fresh": true,
-            "strength": 65,
-            "sources": [
-              "MA50 1D",
-              "VAL 1D"
-            ],
-            "dist_pct": 10.61,
-            "dep_atr": 1.32
-          },
-          "atr": 0.570649,
-          "price": 9.272,
-          "pivot": 5,
-          "bars": 299
-        }
-      }
-    },
     "FET/USDT": {
       "direction": "LONG",
       "score": 43,
@@ -12815,8 +12815,8 @@
       },
       "price": 0.1245,
       "atr": 0.0042285714,
-      "persistence": 14,
-      "age_minutes": 809,
+      "persistence": 15,
+      "age_minutes": 869,
       "indicators": {
         "emas": {
           "ema9": 0.12296074655653443,
@@ -14497,8 +14497,8 @@
       },
       "price": 1.196,
       "atr": 0.028214286,
-      "persistence": 172,
-      "age_minutes": 9887,
+      "persistence": 173,
+      "age_minutes": 9947,
       "indicators": {
         "emas": {
           "ema9": 1.187096553847714,
@@ -16326,8 +16326,8 @@
       },
       "price": 0.08116,
       "atr": 0.0018671429,
-      "persistence": 1,
-      "age_minutes": 60,
+      "persistence": 2,
+      "age_minutes": 121,
       "indicators": {
         "emas": {
           "ema9": 0.0795228316082507,
@@ -18195,8 +18195,8 @@
       },
       "price": 0.07595,
       "atr": 0.0013228571,
-      "persistence": 85,
-      "age_minutes": 4850,
+      "persistence": 86,
+      "age_minutes": 4910,
       "indicators": {
         "emas": {
           "ema9": 0.0756707201544536,
@@ -19899,8 +19899,8 @@
       },
       "price": 36.51,
       "atr": 0.79928571,
-      "persistence": 1,
-      "age_minutes": 60,
+      "persistence": 2,
+      "age_minutes": 121,
       "indicators": {
         "emas": {
           "ema9": 36.17506983421812,
@@ -21699,8 +21699,8 @@
       },
       "price": 0.03755,
       "atr": 0.0011021429,
-      "persistence": 14,
-      "age_minutes": 809,
+      "persistence": 15,
+      "age_minutes": 869,
       "indicators": {
         "emas": {
           "ema9": 0.037045055884075216,
@@ -23567,8 +23567,8 @@
       },
       "price": 0.1356,
       "atr": 0.0027214286,
-      "persistence": 48,
-      "age_minutes": 2717,
+      "persistence": 49,
+      "age_minutes": 2777,
       "indicators": {
         "emas": {
           "ema9": 0.13326668424390267,
