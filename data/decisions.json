@@ -1,13 +1,49 @@
 {
-  "scan_time": "2026-12-01 19:49 UTC",
+  "scan_time": "2026-12-01 20:49 UTC",
   "decisions": {
+    "ADA/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 29.6,
+      "agent_prob": 0.1665,
+      "elliott_bias": 1.0,
+      "next_entry": null
+    },
+    "ZEC/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 29.6,
+      "agent_prob": 0.256,
+      "elliott_bias": 0.6238,
+      "next_entry": null
+    },
     "FIL/USDT": {
       "action": "SKIP",
       "mode": "ASTEAPTA_CORECTIA",
       "reason": "Elliott contrazice planul SHORT (Primary Developing Harmonic D FORMING BULLISH 72%: D inca nu a ajuns in zona PRZ). Filtrul ramane activ prin histerezis - efectul nu e distinct de zero (auto-diagnostic, ultimele 3000 planuri (2824 backtest, 176 live): contra Elliott -0.096R, fara conflict -0.050R, diferenta +0.046R (IC95 pe blocuri de timp -0.147..+0.228)).",
       "calibrated_prob": 29.6,
-      "agent_prob": 0.2829,
-      "elliott_bias": -0.3895,
+      "agent_prob": 0.2823,
+      "elliott_bias": -0.2275,
+      "next_entry": null
+    },
+    "GRAM/USDT": {
+      "action": "SKIP",
+      "mode": "ASTEAPTA_CORECTIA",
+      "reason": "Elliott contrazice planul SHORT (Primary Harmonic D BULLISH 57%: scenariul s-a realizat - toate tintele atinse; potential ramas redus). Filtrul ramane activ prin histerezis - efectul nu e distinct de zero (auto-diagnostic, ultimele 3000 planuri (2824 backtest, 176 live): contra Elliott -0.096R, fara conflict -0.050R, diferenta +0.046R (IC95 pe blocuri de timp -0.147..+0.228)). Nivel urmarit pentru intrare: ~1.0132.",
+      "calibrated_prob": 29.6,
+      "agent_prob": 0.2375,
+      "elliott_bias": -0.2,
+      "next_entry": 1.0132
+    },
+    "MANA/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 29.6,
+      "agent_prob": 0.2282,
+      "elliott_bias": null,
       "next_entry": null
     }
   }
