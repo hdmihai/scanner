@@ -1,41 +1,14 @@
 {
-  "scan_time": "2026-12-02 20:56 UTC",
+  "scan_time": "2026-12-02 21:56 UTC",
   "decisions": {
-    "ADA/USDT": {
-      "action": "ISSUE",
-      "mode": "POARTA_DEZACTIVATA",
-      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
-      "calibrated_prob": 28.8,
-      "agent_prob": 0.1508,
-      "elliott_bias": null,
-      "next_entry": null
-    },
     "ICP/USDT": {
       "action": "SKIP",
       "mode": "ASTEAPTA_CORECTIA",
-      "reason": "Elliott contrazice planul SHORT (Primary Motive W4 BULLISH 59%: unda 4 corectiva - continuarea (W5) e asteptata dupa ea). Filtrul ramane activ prin histerezis - efectul nu e distinct de zero (auto-diagnostic, ultimele 3000 planuri (2822 backtest, 178 live): contra Elliott -0.115R, fara conflict -0.054R, diferenta +0.061R (IC95 pe blocuri de timp -0.132..+0.246)). Nivel urmarit pentru intrare: ~2.06922.",
+      "reason": "Elliott contrazice planul SHORT (Primary Motive W4 BULLISH 59%: unda 4 corectiva - continuarea (W5) e asteptata dupa ea). Filtrul ramane activ prin histerezis - efectul nu e distinct de zero (auto-diagnostic, ultimele 3000 planuri (2823 backtest, 177 live): contra Elliott -0.112R, fara conflict -0.054R, diferenta +0.058R (IC95 pe blocuri de timp -0.135..+0.244)). Nivel urmarit pentru intrare: ~2.06922.",
       "calibrated_prob": 29.6,
-      "agent_prob": 0.2471,
+      "agent_prob": 0.2501,
       "elliott_bias": -0.5461,
       "next_entry": 2.069216
-    },
-    "GRAM/USDT": {
-      "action": "ISSUE",
-      "mode": "POARTA_DEZACTIVATA",
-      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
-      "calibrated_prob": 29.6,
-      "agent_prob": 0.295,
-      "elliott_bias": 0.2,
-      "next_entry": null
-    },
-    "FLOW/USDT": {
-      "action": "ISSUE",
-      "mode": "POARTA_DEZACTIVATA",
-      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
-      "calibrated_prob": 29.6,
-      "agent_prob": 0.3553,
-      "elliott_bias": 0.0381,
-      "next_entry": null
     }
   }
 }
