@@ -24,18 +24,20 @@
     }
   },
   "rebuild_removed_live": [],
-  "when": "2026-12-02 18:58 UTC",
-  "ts": 1796237897.7744124,
+  "when": "2026-12-02 19:58 UTC",
+  "ts": 1796241528.265371,
   "checked": 28138,
-  "reevaluated": 261,
-  "live_flagged": 0,
-  "removed_now": 0,
+  "reevaluated": 263,
+  "live_flagged": 4,
+  "removed_now": 4,
   "blocked": null,
   "backtest_flagged": 0,
   "backtest_examples": [],
-  "by_reason": {},
+  "by_reason": {
+    "rezultat contrazis de lumanarile reale": 4
+  },
   "pending_live": [],
-  "retrained": false,
+  "retrained": true,
   "epoch": 2,
   "removed": [
     {
@@ -3649,6 +3651,54 @@
       "created_ts": 1794819559.0666513,
       "reason": "rezultat contrazis de lumanarile reale: TP2_HIT 3.379R in memorie, NO_ENTRY 0.0R la reevaluare",
       "removed": "2026-12-02 16:57 UTC"
+    },
+    {
+      "id": 370925,
+      "symbol": "ATOM/USDT",
+      "direction": "SHORT",
+      "source": "live",
+      "geometry": "v6-4h-obf",
+      "state": "TP2_HIT",
+      "realized_r": 2.784,
+      "created_ts": 1795003920.1243684,
+      "reason": "rezultat contrazis de lumanarile reale: TP2_HIT 2.784R in memorie, SL_HIT 0.534R la reevaluare",
+      "removed": "2026-12-02 19:58 UTC"
+    },
+    {
+      "id": 370929,
+      "symbol": "FLOW/USDT",
+      "direction": "SHORT",
+      "source": "live",
+      "geometry": "v6-4h-obf",
+      "state": "NO_ENTRY",
+      "realized_r": 0.0,
+      "created_ts": 1795061787.36204,
+      "reason": "rezultat contrazis de lumanarile reale: NO_ENTRY 0.0R in memorie, SL_HIT -1.039R la reevaluare",
+      "removed": "2026-12-02 19:58 UTC"
+    },
+    {
+      "id": 370957,
+      "symbol": "AXS/USDT",
+      "direction": "SHORT",
+      "source": "live",
+      "geometry": "v6-4h-obf",
+      "state": "SL_HIT",
+      "realized_r": -1.03,
+      "created_ts": 1795279304.7767453,
+      "reason": "rezultat contrazis de lumanarile reale: SL_HIT -1.03R in memorie, NO_ENTRY 0.0R la reevaluare",
+      "removed": "2026-12-02 19:58 UTC"
+    },
+    {
+      "id": 370972,
+      "symbol": "POL/USDT",
+      "direction": "SHORT",
+      "source": "live",
+      "geometry": "v6-4h-obf",
+      "state": "SL_HIT",
+      "realized_r": 0.619,
+      "created_ts": 1795464306.5561244,
+      "reason": "rezultat contrazis de lumanarile reale: SL_HIT 0.619R in memorie, NO_ENTRY 0.0R la reevaluare",
+      "removed": "2026-12-02 19:58 UTC"
     }
   ]
 }
