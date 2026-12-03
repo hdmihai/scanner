@@ -24,18 +24,20 @@
     }
   },
   "rebuild_removed_live": [],
-  "when": "2026-12-02 23:59 UTC",
-  "ts": 1796255978.2122955,
-  "checked": 28133,
-  "reevaluated": 271,
-  "live_flagged": 0,
-  "removed_now": 0,
+  "when": "2026-12-03 00:59 UTC",
+  "ts": 1796259583.7542963,
+  "checked": 28137,
+  "reevaluated": 259,
+  "live_flagged": 3,
+  "removed_now": 3,
   "blocked": null,
   "backtest_flagged": 0,
   "backtest_examples": [],
-  "by_reason": {},
+  "by_reason": {
+    "rezultat contrazis de lumanarile reale": 3
+  },
   "pending_live": [],
-  "retrained": false,
+  "retrained": true,
   "epoch": 2,
   "removed": [
     {
@@ -3745,6 +3747,42 @@
       "created_ts": 1795667422.0931685,
       "reason": "rezultat contrazis de lumanarile reale: SL_HIT -1.038R in memorie, TP1_HIT NoneR la reevaluare",
       "removed": "2026-12-02 20:58 UTC"
+    },
+    {
+      "id": 370869,
+      "symbol": "ZEC/USDT",
+      "direction": "SHORT",
+      "source": "live",
+      "geometry": "v6-4h-obf",
+      "state": "SL_HIT",
+      "realized_r": 0.479,
+      "created_ts": 1794559930.5466726,
+      "reason": "rezultat contrazis de lumanarile reale: SL_HIT 0.479R in memorie, TP2_HIT 2.729R la reevaluare",
+      "removed": "2026-12-03 00:59 UTC"
+    },
+    {
+      "id": 370917,
+      "symbol": "AVAX/USDT",
+      "direction": "SHORT",
+      "source": "live",
+      "geometry": "v6-4h-obf",
+      "state": "TP2_HIT",
+      "realized_r": 3.36,
+      "created_ts": 1794860535.2505682,
+      "reason": "rezultat contrazis de lumanarile reale: TP2_HIT 3.36R in memorie, NO_ENTRY 0.0R la reevaluare",
+      "removed": "2026-12-03 00:59 UTC"
+    },
+    {
+      "id": 370919,
+      "symbol": "EGLD/USDT",
+      "direction": "SHORT",
+      "source": "live",
+      "geometry": "v6-4h-obf",
+      "state": "TP2_HIT",
+      "realized_r": 3.616,
+      "created_ts": 1794919574.4827487,
+      "reason": "rezultat contrazis de lumanarile reale: TP2_HIT 3.616R in memorie, NO_ENTRY 0.0R la reevaluare",
+      "removed": "2026-12-03 00:59 UTC"
     }
   ]
 }
