@@ -24,18 +24,20 @@
     }
   },
   "rebuild_removed_live": [],
-  "when": "2026-12-04 15:55 UTC",
-  "ts": 1796399732.6217377,
-  "checked": 28150,
-  "reevaluated": 300,
-  "live_flagged": 0,
-  "removed_now": 0,
+  "when": "2026-12-04 16:56 UTC",
+  "ts": 1796403360.3357847,
+  "checked": 28153,
+  "reevaluated": 294,
+  "live_flagged": 2,
+  "removed_now": 2,
   "blocked": null,
   "backtest_flagged": 0,
   "backtest_examples": [],
-  "by_reason": {},
+  "by_reason": {
+    "rezultat contrazis de lumanarile reale": 2
+  },
   "pending_live": [],
-  "retrained": false,
+  "retrained": true,
   "epoch": 2,
   "removed": [
     {
@@ -3853,6 +3855,30 @@
       "created_ts": 1795035266.4687963,
       "reason": "rezultat contrazis de lumanarile reale: SL_HIT 0.467R in memorie, TP2_HIT 2.717R la reevaluare",
       "removed": "2026-12-04 12:54 UTC"
+    },
+    {
+      "id": 370892,
+      "symbol": "ZEC/USDT",
+      "direction": "SHORT",
+      "source": "live",
+      "geometry": "v6-4h-obf",
+      "state": "SL_HIT",
+      "realized_r": -1.02,
+      "created_ts": 1794702428.8760383,
+      "reason": "rezultat contrazis de lumanarile reale: SL_HIT -1.02R in memorie, TP2_HIT 2.73R la reevaluare",
+      "removed": "2026-12-04 16:56 UTC"
+    },
+    {
+      "id": 370926,
+      "symbol": "BTC/USDT",
+      "direction": "SHORT",
+      "source": "live",
+      "geometry": "v6-4h-obf",
+      "state": "TP2_HIT",
+      "realized_r": 2.956,
+      "created_ts": 1795020793.65612,
+      "reason": "rezultat contrazis de lumanarile reale: TP2_HIT 2.956R in memorie, NO_ENTRY 0.0R la reevaluare",
+      "removed": "2026-12-04 16:56 UTC"
     }
   ]
 }
