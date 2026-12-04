@@ -1,4 +1,32 @@
 {
-  "scan_time": "2026-12-04 07:50 UTC",
-  "decisions": {}
+  "scan_time": "2026-12-04 08:51 UTC",
+  "decisions": {
+    "AVAX/USDT": {
+      "action": "SKIP",
+      "mode": "ASTEAPTA_CORECTIA",
+      "reason": "Elliott contrazice planul SHORT (Primary Developing Harmonic D FORMING BEARISH 82%: D inca nu a ajuns in zona PRZ). Filtrul ramane activ prin histerezis - efectul nu e distinct de zero (auto-diagnostic, ultimele 3000 planuri (2804 backtest, 196 live): contra Elliott -0.119R, fara conflict -0.052R, diferenta +0.067R (IC95 pe blocuri de timp -0.117..+0.257)). Nivel urmarit pentru intrare: ~6.33151.",
+      "calibrated_prob": 29.6,
+      "agent_prob": 0.1974,
+      "elliott_bias": -0.4,
+      "next_entry": 6.331512000000001
+    },
+    "ETH/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 29.6,
+      "agent_prob": 0.2509,
+      "elliott_bias": 0.3299,
+      "next_entry": null
+    },
+    "ICP/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 29.6,
+      "agent_prob": 0.3032,
+      "elliott_bias": 0.3067,
+      "next_entry": null
+    }
+  }
 }
