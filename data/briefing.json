@@ -1,11 +1,11 @@
 {
-  "text": "Din 21313 planuri inchise, rata de succes e 32.5%, cu -21.28R cumulat (-0.001R in medie pe plan) si profit factor 1.0. 22 planuri sunt inca deschise. Atentie: 21114 dintre ele sunt din backtest. LIVE, din 2026-09-30: 199 planuri inchise, castig 22.6% (IC 17.4-28.9%), R mediu -0.267R (IC95 -0.495..+0.045R), total -53.13R. Ultimele inchise: #371074 ZEC/USDT -1.02R, #371058 NEAR/USDT -1.03R, #371080 DASH/USDT +2.76R. R mediu pe intervalele de scor cu destule date (IC95 pe blocuri de timp) - toate (0-19, 20-39, 40-59, 60-79, 80-99) in marja zgomotului (IC95 al R-ului mediu include zero). Poarta pe aceste cifre e dezactivata (USE_DECISION_GATE=false; dovada walk-forward e in auto-audit): ele se afiseaza, dar nu decid emiterea planurilor. Agentul cu invatare online e in modul SHADOW - invata si isi masoara performanta, dar nu influenteaza inca deciziile (treimea de sus a agentului da -0.087R vs -0.070R pe toate - avantaj -0.017R, sub pragul de +0.05R. Filtrul nu adauga destula valoare.). Auto-auditul are 3 imbunatatiri deschise (1 mari, 2 medii, 0 mici); cea mai importanta: Semnalul nu are avantaj masurabil recent. Laboratorul (model invatat din memorie, gbm): stare CERCETARE - walk-forward fara avantaj dovedit: +0.059R/alegere (IC95 -0.004..+0.118, n=8617). Walk-forward +0.059R (IC95 -0.004..+0.118) pe alegere, n=8617; perioada rezervata +0.095R (IC95 -0.017..+0.201); test inainte (live, tot universul): 419 alegeri incheiate, +0.456R (IC95 +0.155..+0.714).",
+  "text": "Din 21313 planuri inchise, rata de succes e 32.5%, cu -21.28R cumulat (-0.001R in medie pe plan) si profit factor 1.0. 24 planuri sunt inca deschise. Atentie: 21114 dintre ele sunt din backtest. LIVE, din 2026-09-30: 199 planuri inchise, castig 22.6% (IC 17.4-28.9%), R mediu -0.267R (IC95 -0.495..+0.045R), total -53.13R. Ultimele inchise: #371074 ZEC/USDT -1.02R, #371058 NEAR/USDT -1.03R, #371080 DASH/USDT +2.76R. R mediu pe intervalele de scor cu destule date (IC95 pe blocuri de timp) - toate (0-19, 20-39, 40-59, 60-79, 80-99) in marja zgomotului (IC95 al R-ului mediu include zero). Poarta pe aceste cifre e dezactivata (USE_DECISION_GATE=false; dovada walk-forward e in auto-audit): ele se afiseaza, dar nu decid emiterea planurilor. Agentul cu invatare online e in modul SHADOW - invata si isi masoara performanta, dar nu influenteaza inca deciziile (treimea de sus a agentului da -0.087R vs -0.070R pe toate - avantaj -0.017R, sub pragul de +0.05R. Filtrul nu adauga destula valoare.). Auto-auditul are 3 imbunatatiri deschise (1 mari, 2 medii, 0 mici); cea mai importanta: Semnalul nu are avantaj masurabil recent. Laboratorul (model invatat din memorie, gbm): stare CERCETARE - walk-forward fara avantaj dovedit: +0.059R/alegere (IC95 -0.004..+0.118, n=8617). Walk-forward +0.059R (IC95 -0.004..+0.118) pe alegere, n=8617; perioada rezervata +0.095R (IC95 -0.017..+0.201); test inainte (live, tot universul): 419 alegeri incheiate, +0.456R (IC95 +0.155..+0.714).",
   "source": "determinist",
   "facts": {
-    "scan_time": "2026-12-05 15:35 UTC",
+    "scan_time": "2026-12-05 16:35 UTC",
     "universe_size": 30,
-    "plans_total": 28166,
-    "plans_open": 22,
+    "plans_total": 28169,
+    "plans_open": 24,
     "plans_closed": 21313,
     "legacy_closed": 0,
     "legacy_total_r": null,
@@ -74,6 +74,24 @@
     ],
     "open_now": [
       {
+        "id": 371112,
+        "symbol": "NEAR/USDT",
+        "direction": "SHORT",
+        "state": "ASTEAPTA PULLBACK la zona de intrare"
+      },
+      {
+        "id": 371111,
+        "symbol": "FET/USDT",
+        "direction": "SHORT",
+        "state": "ASTEAPTA PULLBACK la zona de intrare"
+      },
+      {
+        "id": 371110,
+        "symbol": "ADA/USDT",
+        "direction": "SHORT",
+        "state": "ASTEAPTA PULLBACK la zona de intrare"
+      },
+      {
         "id": 371109,
         "symbol": "GRAM/USDT",
         "direction": "SHORT",
@@ -82,24 +100,6 @@
       {
         "id": 371108,
         "symbol": "MANA/USDT",
-        "direction": "SHORT",
-        "state": "ASTEAPTA PULLBACK la zona de intrare"
-      },
-      {
-        "id": 371107,
-        "symbol": "LINK/USDT",
-        "direction": "SHORT",
-        "state": "ASTEAPTA PULLBACK la zona de intrare"
-      },
-      {
-        "id": 371106,
-        "symbol": "SOL/USDT",
-        "direction": "SHORT",
-        "state": "ASTEAPTA PULLBACK la zona de intrare"
-      },
-      {
-        "id": 371105,
-        "symbol": "SEI/USDT",
         "direction": "SHORT",
         "state": "ASTEAPTA PULLBACK la zona de intrare"
       }
@@ -242,8 +242,8 @@
           "profit_factor": 1.52
         }
       },
-      "no_entry": 123,
-      "open": 22,
+      "no_entry": 124,
+      "open": 24,
       "recent": [
         {
           "id": 371074,
@@ -358,7 +358,7 @@
       "Real vs simulat: pe aceeasi perioada (2026-09-30 - 2026-10-16, 167 planuri simulate) -0.877R/plan (IC95 -1.303..-0.565), SEMNIFICATIV sub simulare; fata de tot istoricul simulat -0.268R/plan (IC95 -0.505..+0.107), in marja statistica.",
       "Agentul pe date reale: AUC 0.663 (IC 0.543-0.782) pe 199/100 planuri necesare confirmarii.",
       "Ultimele inchise live: #371074 ZEC/USDT -1.02R, #371058 NEAR/USDT -1.03R, #371080 DASH/USDT +2.76R.",
-      "Deschise acum: 22; anulate fara intrare (pretul nu a revenit): 123."
+      "Deschise acum: 24; anulate fara intrare (pretul nu a revenit): 124."
     ],
     "simulated": [
       "Backtest 2018-02-13-azi (regenerat 2026-10-11 20:52 UTC): 21114 planuri inchise, castig 32.6%, R mediu +0.002R, total +31.85R, profit factor 1.0.",
