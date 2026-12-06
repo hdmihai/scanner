@@ -1,30 +1,12 @@
 {
-  "scan_time": "2026-12-06 16:31 UTC",
+  "scan_time": "2026-12-06 17:00 UTC",
   "decisions": {
-    "ALGO/USDT": {
-      "action": "ISSUE",
-      "mode": "POARTA_DEZACTIVATA",
-      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
-      "calibrated_prob": 29.7,
-      "agent_prob": 0.5041,
-      "elliott_bias": 0.3734,
-      "next_entry": null
-    },
-    "LINK/USDT": {
-      "action": "ISSUE",
-      "mode": "EXPLORARE_ELLIOTT",
-      "reason": "Elliott contrazice planul SHORT (Primary Developing Harmonic D FORMING BEARISH 72%: D inca nu a ajuns in zona PRZ). Emis pentru explorare, ca efectul sa ramana masurat.",
-      "calibrated_prob": 29.7,
-      "agent_prob": 0.4001,
-      "elliott_bias": -0.1207,
-      "next_entry": 8.963
-    },
     "DOGE/USDT": {
       "action": "SKIP",
       "mode": "ASTEAPTA_CORECTIA",
-      "reason": "Elliott contrazice planul SHORT (Primary Developing Harmonic D FORMING BEARISH 84%: D inca nu a ajuns in zona PRZ). Filtrul ramane activ prin histerezis - efectul nu e distinct de zero (auto-diagnostic, ultimele 3000 planuri (2805 backtest, 195 live): contra Elliott -0.108R, fara conflict -0.052R, diferenta +0.056R (IC95 pe blocuri de timp -0.130..+0.246)). Nivel urmarit pentru intrare: ~0.05258.",
+      "reason": "Elliott contrazice planul SHORT (Primary Developing Harmonic D FORMING BEARISH 84%: D inca nu a ajuns in zona PRZ). Filtrul ramane activ prin histerezis - efectul nu e distinct de zero (auto-diagnostic, ultimele 3000 planuri (2798 backtest, 202 live): contra Elliott -0.116R, fara conflict -0.058R, diferenta +0.058R (IC95 pe blocuri de timp -0.125..+0.246)). Nivel urmarit pentru intrare: ~0.05258.",
       "calibrated_prob": 29.7,
-      "agent_prob": 0.3874,
+      "agent_prob": 0.3646,
       "elliott_bias": -0.2671,
       "next_entry": 0.05258
     }
