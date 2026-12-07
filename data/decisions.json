@@ -1,14 +1,14 @@
 {
-  "scan_time": "2026-12-07 12:56 UTC",
+  "scan_time": "2026-12-07 13:56 UTC",
   "decisions": {
-    "XRP/USDT": {
-      "action": "ISSUE",
-      "mode": "POARTA_DEZACTIVATA",
-      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+    "EGLD/USDC": {
+      "action": "SKIP",
+      "mode": "ASTEAPTA_CORECTIA",
+      "reason": "Elliott contrazice planul SHORT (Primary Developing Harmonic D FORMING BEARISH 55%: D inca nu a ajuns in zona PRZ). Filtrul ramane activ prin histerezis - efectul nu e distinct de zero (auto-diagnostic, ultimele 3000 planuri (2795 backtest, 205 live): contra Elliott -0.119R, fara conflict -0.064R, diferenta +0.055R (IC95 pe blocuri de timp -0.132..+0.246)). Nivel urmarit pentru intrare: ~2.133.",
       "calibrated_prob": 29.6,
-      "agent_prob": 0.3015,
-      "elliott_bias": 0.2,
-      "next_entry": null
+      "agent_prob": 0.2824,
+      "elliott_bias": -0.4,
+      "next_entry": 2.133
     }
   }
 }
