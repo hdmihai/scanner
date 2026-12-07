@@ -1,50 +1,50 @@
 {
   "model": {
     "weights": {
-      "trend": -0.037645,
-      "momentum": -0.00789,
-      "volatility": -0.299926,
-      "volume": -0.1693,
+      "trend": -0.045192,
+      "momentum": -0.01432,
+      "volatility": -0.300347,
+      "volume": -0.171805,
       "persistence_n": 0.0,
-      "ev_ema_fast": -0.068528,
-      "ev_ema_stack": 0.260368,
-      "ev_supertrend": -0.035484,
-      "ev_macd": 0.171647,
-      "ev_vwap": 0.189877,
-      "ev_poc": 0.004103,
-      "ev_value_area": 0.023183,
-      "ev_rsi": -0.156816,
+      "ev_ema_fast": -0.073145,
+      "ev_ema_stack": 0.252808,
+      "ev_supertrend": -0.041339,
+      "ev_macd": 0.168165,
+      "ev_vwap": 0.182332,
+      "ev_poc": -0.003593,
+      "ev_value_area": 0.017558,
+      "ev_rsi": -0.158026,
       "ev_volume": 0.0,
       "ev_volatility": 0.0,
       "ev_order_flow": 0.0,
       "ev_book_imbalance": 0.0,
       "ev_liq_magnet": 0.0,
-      "ev_ichimoku": 0.019728,
-      "ev_ma_cross": 0.213319,
-      "ev_regime": 0.231261,
-      "ev_mtf_align": -0.113938,
-      "ev_elliott": 0.012423,
-      "ev_liq_struct": -0.02747,
-      "ev_liq_sweep": -0.020428,
-      "ev_altseason": -0.032494,
-      "ev_analyst": 0.068312,
-      "ev_fusion": 0.039871,
+      "ev_ichimoku": 0.015997,
+      "ev_ma_cross": 0.205681,
+      "ev_regime": 0.224079,
+      "ev_mtf_align": -0.121585,
+      "ev_elliott": 0.013898,
+      "ev_liq_struct": -0.031624,
+      "ev_liq_sweep": -0.022474,
+      "ev_altseason": -0.038327,
+      "ev_analyst": 0.067868,
+      "ev_fusion": 0.033242,
       "ob_imbalance": -8.9e-05,
       "funding_z": 0.0,
       "oi_change": -4.8e-05,
-      "liq_change": 0.022063
+      "liq_change": 0.022865
     },
-    "bias": -1.038513
+    "bias": -1.045968
   },
-  "samples_trained": 21316,
+  "samples_trained": 21319,
   "last_trained_scan_ts": 0.0,
   "agent": {
-    "correct": 14142,
-    "total": 21316
+    "correct": 14145,
+    "total": 21319
   },
   "baseline": {
-    "correct": 6927,
-    "total": 21316
+    "correct": 6926,
+    "total": 21319
   },
   "by_direction": {
     "LONG": {
@@ -53,28 +53,13 @@
       "total": 10329
     },
     "SHORT": {
-      "agent": 7223,
-      "baseline": 3610,
-      "total": 10987
+      "agent": 7226,
+      "baseline": 3609,
+      "total": 10990
     }
   },
   "first_scan_ts": 1518552000.0,
   "pairs": [
-    [
-      0.18086,
-      0.0,
-      -1.031
-    ],
-    [
-      0.2858,
-      1.0,
-      3.651
-    ],
-    [
-      0.28658,
-      1.0,
-      4.946
-    ],
     [
       0.35365,
       1.0,
@@ -14501,11 +14486,6 @@
       -1.032
     ],
     [
-      0.63,
-      1.0,
-      0.466
-    ],
-    [
       0.6646,
       0.0,
       -1.034
@@ -15059,15 +15039,32 @@
       0.4773,
       0.0,
       -1.016
+    ],
+    [
+      0.4871,
+      0.0,
+      -1.016
+    ],
+    [
+      0.4696,
+      0.0,
+      -1.018
+    ],
+    [
+      0.463,
+      0.0,
+      -1.019
+    ],
+    [
+      0.4271,
+      0.0,
+      -1.02
     ]
   ],
   "recent": [
     0,
     0,
     0,
-    0,
-    0,
-    0,
     1,
     0,
     1,
@@ -15150,7 +15147,6 @@
     0,
     0,
     0,
-    1,
     0,
     1,
     0,
@@ -15259,6 +15255,10 @@
     1,
     1,
     0,
+    1,
+    1,
+    1,
+    1,
     1,
     1,
     1
@@ -15267,9 +15267,6 @@
     1,
     1,
     1,
-    1,
-    1,
-    1,
     0,
     1,
     0,
@@ -15352,7 +15349,6 @@
     0,
     0,
     0,
-    1,
     0,
     0,
     0,
@@ -15461,6 +15457,10 @@
     0,
     0,
     1,
+    0,
+    0,
+    0,
+    0,
     0,
     0,
     0
@@ -20557,44 +20557,32 @@
     {
       "n": 21225,
       "agent": 66.31,
-      "baseline": 32.53,
+      "baseline": 32.52,
       "agent_recent": 70.0
     },
     {
       "n": 21250,
-      "agent": 66.33,
+      "agent": 66.32,
       "baseline": 32.51,
-      "agent_recent": 70.0
+      "agent_recent": 69.5
     },
     {
       "n": 21275,
       "agent": 66.35,
-      "baseline": 32.49,
+      "baseline": 32.48,
       "agent_recent": 68.5
     },
     {
       "n": 21300,
-      "agent": 66.35,
+      "agent": 66.34,
       "baseline": 32.49,
-      "agent_recent": 66.5
+      "agent_recent": 66.0
     }
   ],
   "status": "SHADOW",
   "source": "plans-v6-4h",
   "feature_version": "f8",
   "score_pairs": [
-    [
-      0.27,
-      0.0
-    ],
-    [
-      0.5,
-      1.0
-    ],
-    [
-      0.24,
-      1.0
-    ],
     [
       0.41,
       1.0
@@ -32136,10 +32124,6 @@
       0.0
     ],
     [
-      0.74,
-      1.0
-    ],
-    [
       0.72,
       0.0
     ],
@@ -32582,33 +32566,49 @@
     [
       0.54,
       0.0
+    ],
+    [
+      0.55,
+      0.0
+    ],
+    [
+      0.52,
+      0.0
+    ],
+    [
+      0.49,
+      0.0
+    ],
+    [
+      0.5,
+      0.0
     ]
   ],
-  "last_event_ts": 1796616000.0,
+  "last_event_ts": 1796630400.0,
   "learning_rate": 0.00423,
   "eval_version": "causal-v1",
   "live": {
-    "n": 202,
-    "auc": 0.591,
-    "ci_low": 0.473,
-    "ci_high": 0.722,
-    "avg_r": -0.349
+    "n": 205,
+    "auc": 0.57,
+    "ci_low": 0.443,
+    "ci_high": 0.709,
+    "avg_r": -0.366
   },
-  "status_reason": "AUC live 0.591 (IC95 0.473-0.722) pe 202 planuri live nu e peste hazard - filtrul nu se aplica",
-  "days_covered": 3218.33,
-  "balanced_agent": 66.36374307403473,
-  "balanced_baseline": 32.485239885548296,
+  "status_reason": "AUC live 0.57 (IC95 0.443-0.709) pe 205 planuri live nu e peste hazard - filtrul nu se aplica",
+  "days_covered": 3218.5,
+  "balanced_agent": 66.36841896156929,
+  "balanced_baseline": 32.476205716371766,
   "balanced_directions": [
     "LONG",
     "SHORT"
   ],
-  "auc": 0.5974089002945621,
-  "auc_score_baseline": 0.5499910864387421,
+  "auc": 0.5962923084830075,
+  "auc_score_baseline": 0.5501173530387454,
   "agent_superior": true,
-  "majority_baseline": 68.86666666666666,
+  "majority_baseline": 68.96666666666667,
   "learning_status": "STALLED",
   "stalled_days": 56,
-  "predicted_positive_rate": 6.133333333333334,
+  "predicted_positive_rate": 6.1,
   "skew": {
     "ev_ema_fast": [
       100,
@@ -32635,7 +32635,7 @@
       100
     ],
     "ev_value_area": [
-      57,
+      58,
       84
     ],
     "ev_rsi": [
@@ -32679,7 +32679,7 @@
       83
     ],
     "ev_elliott": [
-      67,
+      68,
       76
     ],
     "ev_liq_struct": [
