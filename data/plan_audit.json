@@ -24,18 +24,20 @@
     }
   },
   "rebuild_removed_live": [],
-  "when": "2026-12-07 15:59 UTC",
-  "ts": 1796659146.560807,
-  "checked": 28177,
-  "reevaluated": 317,
-  "live_flagged": 0,
-  "removed_now": 0,
+  "when": "2026-12-07 16:59 UTC",
+  "ts": 1796662755.3136127,
+  "checked": 28179,
+  "reevaluated": 318,
+  "live_flagged": 1,
+  "removed_now": 1,
   "blocked": null,
   "backtest_flagged": 0,
   "backtest_examples": [],
-  "by_reason": {},
+  "by_reason": {
+    "rezultat contrazis de lumanarile reale": 1
+  },
   "pending_live": [],
-  "retrained": false,
+  "retrained": true,
   "epoch": 2,
   "removed": [
     {
@@ -4021,6 +4023,18 @@
       "created_ts": 1795264837.4250414,
       "reason": "rezultat contrazis de lumanarile reale: SL_HIT 0.466R in memorie, SL_HIT -1.034R la reevaluare",
       "removed": "2026-12-07 12:58 UTC"
+    },
+    {
+      "id": 370960,
+      "symbol": "SEI/USDT",
+      "direction": "SHORT",
+      "source": "live",
+      "geometry": "v6-4h-obf",
+      "state": "SL_HIT",
+      "realized_r": 0.472,
+      "created_ts": 1795292858.5303001,
+      "reason": "rezultat contrazis de lumanarile reale: SL_HIT 0.472R in memorie, NO_ENTRY 0.0R la reevaluare",
+      "removed": "2026-12-07 16:59 UTC"
     }
   ]
 }
