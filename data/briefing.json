@@ -1,11 +1,11 @@
 {
-  "text": "Din 21318 planuri inchise, rata de succes e 32.5%, cu -48.38R cumulat (-0.002R in medie pe plan) si profit factor 1.0. 18 planuri sunt inca deschise. Atentie: 21114 dintre ele sunt din backtest. LIVE, din 2026-09-30: 204 planuri inchise, castig 18.1% (IC 13.5-24.0%), R mediu -0.393R (IC95 -0.635..-0.039R), total -80.22R. Ultimele inchise: #371126 ALGO/USDT -1.01R, #371116 AXS/USDT -1.02R, #371118 XRP/USDT -1.02R. R mediu pe intervalele de scor cu destule date (IC95 pe blocuri de timp) - toate (0-19, 20-39, 40-59, 60-79, 80-99) in marja zgomotului (IC95 al R-ului mediu include zero). Poarta pe aceste cifre e dezactivata (USE_DECISION_GATE=false; dovada walk-forward e in auto-audit): ele se afiseaza, dar nu decid emiterea planurilor. Agentul cu invatare online e in modul SHADOW - invata si isi masoara performanta, dar nu influenteaza inca deciziile (AUC live 0.551 (IC95 0.411-0.707) pe 204 planuri live nu e peste hazard - filtrul nu se aplica). Auto-auditul are 3 imbunatatiri deschise (1 mari, 2 medii, 0 mici); cea mai importanta: Semnalul nu are avantaj masurabil recent. Laboratorul (model invatat din memorie, gbm): stare ACTIV - confirmat live: +0.456R/alegere (IC95 +0.155..+0.714, n=419). Walk-forward +0.083R (IC95 +0.025..+0.143) pe alegere, n=8633; perioada rezervata +0.113R (IC95 -0.002..+0.231); test inainte (live, tot universul): 419 alegeri incheiate, +0.456R (IC95 +0.155..+0.714).",
+  "text": "Din 21318 planuri inchise, rata de succes e 32.5%, cu -48.38R cumulat (-0.002R in medie pe plan) si profit factor 1.0. 19 planuri sunt inca deschise. Atentie: 21114 dintre ele sunt din backtest. LIVE, din 2026-09-30: 204 planuri inchise, castig 18.1% (IC 13.5-24.0%), R mediu -0.393R (IC95 -0.635..-0.039R), total -80.22R. Ultimele inchise: #371126 ALGO/USDT -1.01R, #371116 AXS/USDT -1.02R, #371118 XRP/USDT -1.02R. R mediu pe intervalele de scor cu destule date (IC95 pe blocuri de timp) - toate (0-19, 20-39, 40-59, 60-79, 80-99) in marja zgomotului (IC95 al R-ului mediu include zero). Poarta pe aceste cifre e dezactivata (USE_DECISION_GATE=false; dovada walk-forward e in auto-audit): ele se afiseaza, dar nu decid emiterea planurilor. Agentul cu invatare online e in modul SHADOW - invata si isi masoara performanta, dar nu influenteaza inca deciziile (AUC live 0.551 (IC95 0.411-0.707) pe 204 planuri live nu e peste hazard - filtrul nu se aplica). Auto-auditul are 3 imbunatatiri deschise (1 mari, 2 medii, 0 mici); cea mai importanta: Semnalul nu are avantaj masurabil recent. Laboratorul (model invatat din memorie, gbm): stare ACTIV - confirmat live: +0.456R/alegere (IC95 +0.155..+0.714, n=419). Walk-forward +0.083R (IC95 +0.025..+0.143) pe alegere, n=8633; perioada rezervata +0.113R (IC95 -0.002..+0.231); test inainte (live, tot universul): 419 alegeri incheiate, +0.456R (IC95 +0.155..+0.714).",
   "source": "determinist",
   "facts": {
-    "scan_time": "2026-12-08 07:37 UTC",
+    "scan_time": "2026-12-08 08:36 UTC",
     "universe_size": 30,
     "plans_total": 28178,
-    "plans_open": 18,
+    "plans_open": 19,
     "plans_closed": 21318,
     "legacy_closed": 0,
     "legacy_total_r": null,
@@ -74,6 +74,12 @@
     ],
     "open_now": [
       {
+        "id": 371134,
+        "symbol": "ATOM/USDT",
+        "direction": "SHORT",
+        "state": "ASTEAPTA PULLBACK la zona de intrare"
+      },
+      {
         "id": 371133,
         "symbol": "LINK/USDT",
         "direction": "SHORT",
@@ -95,13 +101,7 @@
         "id": 371130,
         "symbol": "EGLD/USDC",
         "direction": "SHORT",
-        "state": "ASTEAPTA PULLBACK la zona de intrare"
-      },
-      {
-        "id": 371129,
-        "symbol": "XRP/USDT",
-        "direction": "SHORT",
-        "state": "ASTEAPTA PULLBACK la zona de intrare"
+        "state": "INTRARE ATINSA - pozitie activa"
       }
     ],
     "best_bucket": {
@@ -242,8 +242,8 @@
           "profit_factor": 1.08
         }
       },
-      "no_entry": 134,
-      "open": 18,
+      "no_entry": 133,
+      "open": 19,
       "recent": [
         {
           "id": 371126,
@@ -358,7 +358,7 @@
       "Real vs simulat: pe aceeasi perioada (2026-09-30 - 2026-10-16, 167 planuri simulate) -0.877R/plan (IC95 -1.303..-0.565), SEMNIFICATIV sub simulare; fata de tot istoricul simulat -0.395R/plan (IC95 -0.637..-0.016), SEMNIFICATIV sub simulare.",
       "Agentul pe date reale: AUC 0.551 (IC 0.411-0.707) pe 204/100 planuri necesare confirmarii.",
       "Ultimele inchise live: #371126 ALGO/USDT -1.01R, #371116 AXS/USDT -1.02R, #371118 XRP/USDT -1.02R.",
-      "Deschise acum: 18; anulate fara intrare (pretul nu a revenit): 134."
+      "Deschise acum: 19; anulate fara intrare (pretul nu a revenit): 133."
     ],
     "simulated": [
       "Backtest 2018-02-13-azi (regenerat 2026-10-11 20:52 UTC): 21114 planuri inchise, castig 32.6%, R mediu +0.002R, total +31.85R, profit factor 1.0.",
