@@ -18,51 +18,40 @@
    "rows": 5921826
   },
   "candles": {
-   "bytes": 61852246,
+   "bytes": 61880127,
    "coverage": {
     "okx:1d": {
-     "symbols": 497,
+     "symbols": 498,
      "with_data": 482
     },
     "okx:4h": {
-     "symbols": 497,
+     "symbols": 498,
      "with_data": 471
     }
    },
-   "max_ts": 1796731200000,
+   "max_ts": 1796803200000,
    "min_ts": 1515628800000,
    "partitions": 18,
-   "rows": 2953554
+   "rows": 2956367
   },
   "lab": {
-   "bytes": 1580441,
+   "bytes": 1601107,
    "coverage": {},
-   "max_ts": 1796731200000,
+   "max_ts": 1796788800000,
    "min_ts": 1792339200000,
    "partitions": 1,
-   "rows": 9155
+   "rows": 9275
   },
   "plans": {
-   "bytes": 3045291,
+   "bytes": 3044599,
    "coverage": {},
-   "max_ts": 1796747946.059635,
+   "max_ts": 1796775687.849859,
    "min_ts": 1518552000.0,
    "partitions": 10,
-   "rows": 28169
+   "rows": 28165
   }
  },
  "history": [
-  {
-   "errors": 0,
-   "rows": {
-    "binance": 5812977,
-    "candles": 2852674,
-    "lab": 3632,
-    "plans": 28039
-   },
-   "s": 943.0,
-   "when": "2026-11-07 22:33 UTC"
-  },
   {
    "errors": 0,
    "rows": {
@@ -711,6 +700,17 @@
    },
    "s": 2117.2,
    "when": "2026-12-08 19:39 UTC"
+  },
+  {
+   "errors": 0,
+   "rows": {
+    "binance": 5921826,
+    "candles": 2956367,
+    "lab": 9275,
+    "plans": 28165
+   },
+   "s": 395.6,
+   "when": "2026-12-09 12:05 UTC"
   }
  ],
  "lab": {
@@ -22501,75 +22501,70 @@
    "binance": {
     "1d": {
      "covered": 740,
-     "months_added": 529,
-     "rows_added": 15557,
+     "months_added": 0,
+     "rows_added": 0,
      "universe": 742
     },
     "4h": {
      "covered": 740,
-     "months_added": 529,
-     "rows_added": 93292,
+     "months_added": 0,
+     "rows_added": 0,
      "universe": 742
     }
    },
    "candles": {
     "1d": {
-     "complete": 479,
-     "covered": 479,
-     "no_data": 15,
-     "rows_added": 1,
-     "symbols_updated": 1,
+     "complete": 478,
+     "covered": 478,
+     "no_data": 16,
+     "rows_added": 478,
+     "symbols_updated": 478,
      "universe": 494
     },
     "4h": {
-     "complete": 468,
-     "covered": 468,
-     "no_data": 26,
-     "rows_added": 1876,
-     "symbols_updated": 468,
+     "complete": 467,
+     "covered": 467,
+     "no_data": 27,
+     "rows_added": 2335,
+     "symbols_updated": 467,
      "universe": 494
     }
    },
    "lab": {
-    "chosen": "gbm",
-    "examples": 1009252,
-    "seconds": 490.6,
-    "snapshots_added": 122,
-    "state": "ACTIV"
+    "skipped": "antrenat acum 17 ore (o data pe zi)",
+    "snapshots_added": 120
    },
    "plans": {
     "partitions_written": 1,
-    "plans": 28169
+    "plans": 28165
    },
    "universe": {
-    "liquid": 292,
-    "plans": 190941,
-    "symbols": 454
+    "skipped": "masurat acum 17 ore (o data pe zi)"
    },
    "verdict": {
     "from": "2018-06-10",
-    "obs": 161299,
-    "to": "2026-11-30",
+    "obs": 161353,
+    "to": "2026-12-01",
     "tokens": 236
    }
   },
-  "duration_s": 2117.2,
+  "duration_s": 395.6,
   "errors": [],
-  "finished": "2026-12-08 19:39 UTC",
-  "started": "2026-12-08 19:04 UTC"
+  "finished": "2026-12-09 12:05 UTC",
+  "started": "2026-12-09 11:59 UTC"
  },
  "probe": {
   "binance_vision": {
    "detail": "31 lumanari BTCUSDT 1d ianuarie 2024",
    "ok": true,
-   "s": 0.4
+   "s": 0.6
   },
   "cpu": 4,
   "disk_free_gb": 92.7,
   "exchange": {
    "id": "okx",
    "ok": true,
-   "s": 2.6
+   "s": 2.3
   },
   "ram_gb": 16.4
  },
@@ -22709,21 +22704,21 @@
    "30": {
     "Bearish": {
      "beat": 35.2,
-     "mean": -2.06,
+     "mean": -2.05,
      "median": -5.93,
-     "n": 70055
+     "n": 70085
     },
     "Bullish": {
      "beat": 33.0,
      "mean": -1.66,
-     "median": -10.26,
-     "n": 21797
+     "median": -10.25,
+     "n": 21802
     },
     "Neutru": {
      "beat": 30.9,
-     "mean": -3.06,
-     "median": -8.77,
-     "n": 68218
+     "mean": -3.05,
+     "median": -8.76,
+     "n": 68238
     },
     "by_year": {
      "2020": 7.36,
@@ -22732,33 +22727,33 @@
      "2023": 1.91,
      "2024": -0.53,
      "2025": -1.47,
-     "2026": -1.0
+     "2026": -1.01
     },
     "spread": {
      "ci_high": 2.3,
      "ci_low": -2.15,
-     "days": 1390,
+     "days": 1391,
      "mean": 0.05
     }
    },
    "7": {
     "Bearish": {
      "beat": 40.4,
-     "mean": -0.72,
+     "mean": -0.71,
      "median": -1.74,
-     "n": 70862
+     "n": 70895
     },
     "Bullish": {
      "beat": 39.6,
      "mean": 0.75,
      "median": -3.14,
-     "n": 21863
+     "n": 21866
     },
     "Neutru": {
      "beat": 38.3,
      "mean": -0.69,
      "median": -2.38,
-     "n": 68574
+     "n": 68592
     },
     "by_year": {
      "2020": 5.55,
@@ -22767,21 +22762,21 @@
      "2023": 0.02,
      "2024": 1.82,
      "2025": 1.23,
-     "2026": -0.36
+     "2026": -0.41
     },
     "spread": {
-     "ci_high": 1.61,
-     "ci_low": 0.05,
-     "days": 1401,
+     "ci_high": 1.6,
+     "ci_low": 0.04,
+     "days": 1402,
      "mean": 0.82
     }
    }
   },
   "min_qv": 1000000.0,
-  "obs": 161299,
-  "to": "2026-11-30",
+  "obs": 161353,
+  "to": "2026-12-01",
   "tokens": 236,
-  "when": "2026-12-08 19:06 UTC"
+  "when": "2026-12-09 12:02 UTC"
  },
  "where": "hdmihai/scanner"
 }
