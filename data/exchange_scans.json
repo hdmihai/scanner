@@ -464,15 +464,6 @@
           "macd_hist": 0.00027247,
           "position": "IN VALUE AREA"
         },
-        "TRX/USDT": {
-          "supertrend": "BULLISH",
-          "vwap": 0.28460457403360756,
-          "poc": 0.30719188,
-          "vah": 0.33263562,
-          "val": 0.29192562,
-          "macd_hist": 0.00142837,
-          "position": "SUB VAL"
-        },
         "SUI/USDT": {
           "supertrend": "BEARISH",
           "vwap": 0.6259135583760572,
@@ -481,6 +472,15 @@
           "val": 0.526625,
           "macd_hist": 0.00232685,
           "position": "IN VALUE AREA"
+        },
+        "TRX/USDT": {
+          "supertrend": "BULLISH",
+          "vwap": 0.28460457403360756,
+          "poc": 0.30719188,
+          "vah": 0.33263562,
+          "val": 0.29192562,
+          "macd_hist": 0.00142837,
+          "position": "SUB VAL"
         },
         "ADA/USDT": {
           "supertrend": "BEARISH",
@@ -1317,8 +1317,8 @@
       "primary": false,
       "analysis": "completa",
       "proposals": 8,
-      "duration_s": 15.9,
-      "scan_time": "2026-12-09 06:24 UTC"
+      "duration_s": 11.1,
+      "scan_time": "2026-12-09 07:24 UTC"
     },
     "gate": {
       "resolved": [
@@ -1745,15 +1745,6 @@
           "macd_hist": 0.00553134,
           "position": "IN VALUE AREA"
         },
-        "ZEC/USDT": {
-          "supertrend": "BEARISH",
-          "vwap": 784.1331692641511,
-          "poc": 770.40583333,
-          "vah": 1168.2275,
-          "val": 678.60083333,
-          "macd_hist": -2.3985232,
-          "position": "IN VALUE AREA"
-        },
         "NEAR/USDT": {
           "supertrend": "BEARISH",
           "vwap": 3.023722109922153,
@@ -1761,6 +1752,15 @@
           "vah": 3.70464583,
           "val": 2.74172917,
           "macd_hist": 0.01234095,
+          "position": "IN VALUE AREA"
+        },
+        "ZEC/USDT": {
+          "supertrend": "BEARISH",
+          "vwap": 784.1331692641511,
+          "poc": 770.40583333,
+          "vah": 1168.2275,
+          "val": 678.60083333,
+          "macd_hist": -2.3985232,
           "position": "IN VALUE AREA"
         },
         "DOGE/USDT": {
@@ -1958,8 +1958,8 @@
       "primary": false,
       "analysis": "completa",
       "proposals": 8,
-      "duration_s": 19.3,
-      "scan_time": "2026-12-09 06:24 UTC"
+      "duration_s": 14.5,
+      "scan_time": "2026-12-09 07:24 UTC"
     },
     "mexc": {
       "resolved": [
@@ -1969,7 +1969,7 @@
         "AVAX/USDT",
         "AXS/USDC",
         "BTC/USDT",
-        "CHZ/USDC",
+        "CHZ/USDT",
         "DOGE/USDT",
         "DOT/USDT",
         "ETH/USDT",
@@ -1978,7 +1978,7 @@
         "FLOW/USDT",
         "GRAM/USDT",
         "GRT/USDT",
-        "ICP/USDT",
+        "ICP/USDC",
         "LINK/USDT",
         "MANA/USDT",
         "NEAR/USDT",
@@ -1997,6 +1997,19 @@
         "THETA"
       ],
       "results": [
+        {
+          "symbol": "ICP/USDC",
+          "direction": "SHORT",
+          "score": 80,
+          "price": 1.555,
+          "atr": 0.033571429,
+          "components": {
+            "trend": 1.0,
+            "momentum": 0.643,
+            "volatility": 0.921,
+            "volume": 0.651
+          }
+        },
         {
           "symbol": "LINK/USDT",
           "direction": "SHORT",
@@ -2021,6 +2034,19 @@
             "momentum": 0.503,
             "volatility": 0.961,
             "volume": 0.587
+          }
+        },
+        {
+          "symbol": "CHZ/USDT",
+          "direction": "SHORT",
+          "score": 76,
+          "price": 0.00706,
+          "atr": 0.00016214286,
+          "components": {
+            "trend": 1.0,
+            "momentum": 0.511,
+            "volatility": 0.852,
+            "volume": 0.684
           }
         },
         {
@@ -2060,32 +2086,6 @@
             "momentum": 0.767,
             "volatility": 0.658,
             "volume": 0.529
-          }
-        },
-        {
-          "symbol": "CHZ/USDC",
-          "direction": "SHORT",
-          "score": 74,
-          "price": 0.00706,
-          "atr": 0.000175,
-          "components": {
-            "trend": 1.0,
-            "momentum": 0.501,
-            "volatility": 0.761,
-            "volume": 0.699
-          }
-        },
-        {
-          "symbol": "ICP/USDT",
-          "direction": "SHORT",
-          "score": 73,
-          "price": 1.555,
-          "atr": 0.033928571,
-          "components": {
-            "trend": 1.0,
-            "momentum": 0.664,
-            "volatility": 0.909,
-            "volume": 0.342
           }
         },
         {
@@ -2450,15 +2450,6 @@
           "macd_hist": 0.00425061,
           "position": "IN VALUE AREA"
         },
-        "ATOM/USDT": {
-          "supertrend": "BEARISH",
-          "vwap": 1.137731077725067,
-          "poc": 1.184125,
-          "vah": 1.478875,
-          "val": 1.118625,
-          "macd_hist": 0.00109986,
-          "position": "SUB VAL"
-        },
         "ZEC/USDT": {
           "supertrend": "BEARISH",
           "vwap": 797.4921377505432,
@@ -2466,6 +2457,15 @@
           "vah": 1380.65666667,
           "val": 831.53666667,
           "macd_hist": -2.35896669,
+          "position": "SUB VAL"
+        },
+        "ATOM/USDT": {
+          "supertrend": "BEARISH",
+          "vwap": 1.137731077725067,
+          "poc": 1.184125,
+          "vah": 1.478875,
+          "val": 1.118625,
+          "macd_hist": 0.00109986,
           "position": "SUB VAL"
         },
         "FLOW/USDT": {
@@ -2495,14 +2495,14 @@
           "macd_hist": 0.01224131,
           "position": "IN VALUE AREA"
         },
-        "ICP/USDT": {
+        "SEI/USDC": {
           "supertrend": "BEARISH",
-          "vwap": 1.8326787316547182,
-          "poc": 2.54166667,
-          "vah": 2.66833333,
-          "val": 2.035,
-          "macd_hist": 0.00350756,
-          "position": "SUB VAL"
+          "vwap": 0.034064768966525015,
+          "poc": 0.03880438,
+          "vah": 0.04344604,
+          "val": 0.02836063,
+          "macd_hist": 0.00018451,
+          "position": "IN VALUE AREA"
         },
         "GRT/USDT": {
           "supertrend": "BEARISH",
@@ -2513,31 +2513,13 @@
           "macd_hist": -5.01e-06,
           "position": "SUB VAL"
         },
-        "SEI/USDC": {
+        "CHZ/USDT": {
           "supertrend": "BEARISH",
-          "vwap": 0.034064768966525015,
-          "poc": 0.03880438,
-          "vah": 0.04344604,
-          "val": 0.02836063,
-          "macd_hist": 0.00018451,
-          "position": "IN VALUE AREA"
-        },
-        "CHZ/USDC": {
-          "supertrend": "BEARISH",
-          "vwap": 0.008226055261207284,
-          "poc": 0.00878729,
-          "vah": 0.01166646,
-          "val": 0.00821146,
-          "macd_hist": 3.909e-05,
-          "position": "SUB VAL"
-        },
-        "AXS/USDC": {
-          "supertrend": "BEARISH",
-          "vwap": 0.5902860355101474,
-          "poc": 0.615225,
-          "vah": 0.83339167,
-          "val": 0.57159167,
-          "macd_hist": 0.00345397,
+          "vwap": 0.008251759172618724,
+          "poc": 0.00897458,
+          "vah": 0.01191625,
+          "val": 0.00809208,
+          "macd_hist": 3.918e-05,
           "position": "SUB VAL"
         },
         "MANA/USDT": {
@@ -2548,6 +2530,24 @@
           "val": 0.04460042,
           "macd_hist": 0.00013922,
           "position": "IN VALUE AREA"
+        },
+        "AXS/USDC": {
+          "supertrend": "BEARISH",
+          "vwap": 0.5902860355101474,
+          "poc": 0.615225,
+          "vah": 0.83339167,
+          "val": 0.57159167,
+          "macd_hist": 0.00345397,
+          "position": "SUB VAL"
+        },
+        "ICP/USDC": {
+          "supertrend": "BEARISH",
+          "vwap": 1.8450840270601445,
+          "poc": 1.9459375,
+          "vah": 2.5440625,
+          "val": 1.8915625,
+          "macd_hist": 0.00340006,
+          "position": "SUB VAL"
         }
       },
       "truncated": false,
@@ -2555,8 +2555,8 @@
       "primary": false,
       "analysis": "completa",
       "proposals": 8,
-      "duration_s": 15.0,
-      "scan_time": "2026-12-09 06:24 UTC"
+      "duration_s": 14.8,
+      "scan_time": "2026-12-09 07:24 UTC"
     },
     "kraken": {
       "resolved": [
@@ -3152,8 +3152,8 @@
       "primary": false,
       "analysis": "completa",
       "proposals": 8,
-      "duration_s": 81.0,
-      "scan_time": "2026-12-09 06:24 UTC"
+      "duration_s": 80.9,
+      "scan_time": "2026-12-09 07:24 UTC"
     }
   },
   "primary": "okx",
