@@ -18,7 +18,7 @@
    "rows": 5921826
   },
   "candles": {
-   "bytes": 61923169,
+   "bytes": 61962511,
    "coverage": {
     "okx:1d": {
      "symbols": 498,
@@ -29,40 +29,29 @@
      "with_data": 471
     }
    },
-   "max_ts": 1796846400000,
+   "max_ts": 1796918400000,
    "min_ts": 1515628800000,
    "partitions": 18,
-   "rows": 2958246
+   "rows": 2960576
   },
   "lab": {
-   "bytes": 1621651,
+   "bytes": 1647511,
    "coverage": {},
-   "max_ts": 1796846400000,
+   "max_ts": 1796918400000,
    "min_ts": 1792339200000,
    "partitions": 1,
-   "rows": 9395
+   "rows": 9545
   },
   "plans": {
-   "bytes": 3044238,
+   "bytes": 3044797,
    "coverage": {},
-   "max_ts": 1796863442.8933692,
+   "max_ts": 1796905611.2394953,
    "min_ts": 1518552000.0,
    "partitions": 10,
-   "rows": 28163
+   "rows": 28166
   }
  },
  "history": [
-  {
-   "errors": 0,
-   "rows": {
-    "binance": 5812977,
-    "candles": 2855434,
-    "lab": 3782,
-    "plans": 28042
-   },
-   "s": 363.7,
-   "when": "2026-11-08 18:11 UTC"
-  },
   {
    "errors": 0,
    "rows": {
@@ -711,6 +700,17 @@
    },
    "s": 1426.2,
    "when": "2026-12-10 04:03 UTC"
+  },
+  {
+   "errors": 0,
+   "rows": {
+    "binance": 5921826,
+    "candles": 2960576,
+    "lab": 9545,
+    "plans": 28166
+   },
+   "s": 379.8,
+   "when": "2026-12-10 23:39 UTC"
   }
  ],
  "lab": {
@@ -22402,37 +22402,32 @@
    },
    "candles": {
     "1d": {
-     "complete": 478,
-     "covered": 478,
+     "complete": 477,
+     "covered": 477,
      "no_data": 16,
-     "rows_added": 478,
-     "symbols_updated": 478,
-     "universe": 494
+     "rows_added": 0,
+     "symbols_updated": 0,
+     "universe": 493
     },
     "4h": {
-     "complete": 467,
-     "covered": 467,
+     "complete": 466,
+     "covered": 466,
      "no_data": 27,
-     "rows_added": 1401,
-     "symbols_updated": 467,
-     "universe": 494
+     "rows_added": 2330,
+     "symbols_updated": 466,
+     "universe": 493
     }
    },
    "lab": {
-    "chosen": "gbm",
-    "examples": 1013006,
-    "seconds": 823.4,
-    "snapshots_added": 120,
-    "state": "ACTIV"
+    "skipped": "antrenat acum 20 ore (o data pe zi)",
+    "snapshots_added": 150
    },
    "plans": {
     "partitions_written": 1,
-    "plans": 28163
+    "plans": 28166
    },
    "universe": {
-    "liquid": 292,
-    "plans": 191212,
-    "symbols": 454
+    "skipped": "masurat acum 20 ore (o data pe zi)"
    },
    "verdict": {
     "from": "2018-06-10",
@@ -22441,23 +22436,23 @@
     "tokens": 236
    }
   },
-  "duration_s": 1426.2,
+  "duration_s": 379.8,
   "errors": [],
-  "finished": "2026-12-10 04:03 UTC",
-  "started": "2026-12-10 03:39 UTC"
+  "finished": "2026-12-10 23:39 UTC",
+  "started": "2026-12-10 23:32 UTC"
  },
  "probe": {
   "binance_vision": {
    "detail": "31 lumanari BTCUSDT 1d ianuarie 2024",
    "ok": true,
-   "s": 0.8
+   "s": 0.4
   },
   "cpu": 4,
   "disk_free_gb": 92.7,
   "exchange": {
    "id": "okx",
    "ok": true,
-   "s": 3.0
+   "s": 2.6
   },
   "ram_gb": 16.4
  },
@@ -22669,7 +22664,7 @@
   "obs": 161407,
   "to": "2026-12-02",
   "tokens": 236,
-  "when": "2026-12-10 03:42 UTC"
+  "when": "2026-12-10 23:34 UTC"
  },
  "where": "hdmihai/scanner"
 }
