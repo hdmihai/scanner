@@ -1,56 +1,56 @@
 {
   "model": {
     "weights": {
-      "trend": -0.053393,
-      "momentum": -0.018283,
+      "trend": -0.053999,
+      "momentum": -0.018397,
       "volatility": -0.305732,
-      "volume": -0.172451,
+      "volume": -0.173113,
       "persistence_n": 0.0,
-      "ev_ema_fast": -0.075455,
-      "ev_ema_stack": 0.242855,
-      "ev_supertrend": -0.049632,
-      "ev_macd": 0.174508,
-      "ev_vwap": 0.173616,
-      "ev_poc": -0.008543,
+      "ev_ema_fast": -0.075566,
+      "ev_ema_stack": 0.243297,
+      "ev_supertrend": -0.049857,
+      "ev_macd": 0.174468,
+      "ev_vwap": 0.173438,
+      "ev_poc": -0.008745,
       "ev_value_area": 0.013261,
-      "ev_rsi": -0.163731,
+      "ev_rsi": -0.163736,
       "ev_volume": 0.0,
       "ev_volatility": 0.0,
       "ev_order_flow": 0.0,
       "ev_book_imbalance": 0.0,
       "ev_liq_magnet": 0.0,
       "ev_ichimoku": 0.010571,
-      "ev_ma_cross": 0.19589,
-      "ev_regime": 0.215667,
+      "ev_ma_cross": 0.196552,
+      "ev_regime": 0.215553,
       "ev_mtf_align": -0.128224,
       "ev_elliott": 0.014481,
-      "ev_liq_struct": -0.032659,
+      "ev_liq_struct": -0.031996,
       "ev_liq_sweep": -0.025327,
-      "ev_altseason": -0.040835,
-      "ev_analyst": 0.061123,
-      "ev_fusion": 0.026154,
+      "ev_altseason": -0.040331,
+      "ev_analyst": 0.06046,
+      "ev_fusion": 0.02635,
       "ob_imbalance": -8.9e-05,
       "funding_z": 0.0,
       "oi_change": -4.8e-05,
-      "liq_change": -0.039925
+      "liq_change": -0.043644
     },
-    "bias": -1.055848
+    "bias": -1.056511
   },
-  "samples_trained": 21316,
+  "samples_trained": 21317,
   "last_trained_scan_ts": 0.0,
   "agent": {
-    "correct": 14150,
-    "total": 21316
+    "correct": 14151,
+    "total": 21317
   },
   "baseline": {
     "correct": 6923,
-    "total": 21316
+    "total": 21317
   },
   "by_direction": {
     "LONG": {
-      "agent": 6920,
+      "agent": 6921,
       "baseline": 3317,
-      "total": 10331
+      "total": 10332
     },
     "SHORT": {
       "agent": 7230,
@@ -60,11 +60,6 @@
   },
   "first_scan_ts": 1518552000.0,
   "pairs": [
-    [
-      0.18086,
-      0.0,
-      -1.031
-    ],
     [
       0.2858,
       1.0,
@@ -15059,6 +15054,11 @@
       0.4591,
       1.0,
       0.488
+    ],
+    [
+      0.1554,
+      0.0,
+      -1.01
     ]
   ],
   "recent": [
@@ -15067,7 +15067,6 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     1,
@@ -15261,7 +15260,8 @@
     1,
     1,
     1,
-    0
+    0,
+    1
   ],
   "recent_baseline": [
     1,
@@ -15269,7 +15269,6 @@
     1,
     1,
     1,
-    1,
     0,
     1,
     0,
@@ -15463,7 +15462,8 @@
     0,
     0,
     0,
-    1
+    1,
+    0
   ],
   "curve": [
     {
@@ -20583,10 +20583,6 @@
   "source": "plans-v6-4h",
   "feature_version": "f8",
   "score_pairs": [
-    [
-      0.27,
-      0.0
-    ],
     [
       0.5,
       1.0
@@ -32582,28 +32578,32 @@
     [
       0.75,
       1.0
+    ],
+    [
+      0.52,
+      0.0
     ]
   ],
-  "last_event_ts": 1796904000.0,
+  "last_event_ts": 1796961600.0,
   "learning_rate": 0.00423,
   "eval_version": "causal-v1",
   "live": {
-    "n": 202,
-    "auc": 0.585,
-    "ci_low": 0.453,
+    "n": 203,
+    "auc": 0.588,
+    "ci_low": 0.456,
     "ci_high": 0.722,
-    "avg_r": -0.402
+    "avg_r": -0.405
   },
-  "status_reason": "AUC live 0.585 (IC95 0.453-0.722) pe 202 planuri live nu e peste hazard - filtrul nu se aplica",
-  "days_covered": 3221.67,
-  "balanced_agent": 66.39994515624763,
-  "balanced_baseline": 32.46691586326018,
+  "status_reason": "AUC live 0.588 (IC95 0.456-0.722) pe 203 planuri live nu e peste hazard - filtrul nu se aplica",
+  "days_covered": 3222.33,
+  "balanced_agent": 66.40154296562147,
+  "balanced_baseline": 32.465362086158734,
   "balanced_directions": [
     "LONG",
     "SHORT"
   ],
-  "auc": 0.5974645472962443,
-  "auc_score_baseline": 0.5498680588021402,
+  "auc": 0.597479091995221,
+  "auc_score_baseline": 0.5496724845462574,
   "agent_superior": true,
   "majority_baseline": 69.0,
   "learning_status": "STALLED",
@@ -32663,7 +32663,7 @@
       35
     ],
     "ev_ichimoku": [
-      81,
+      80,
       74
     ],
     "ev_ma_cross": [
@@ -32675,7 +32675,7 @@
       100
     ],
     "ev_mtf_align": [
-      90,
+      89,
       83
     ],
     "ev_elliott": [
@@ -32695,7 +32695,7 @@
       100
     ],
     "ev_analyst": [
-      54,
+      55,
       61
     ],
     "ev_fusion": [
