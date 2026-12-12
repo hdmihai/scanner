@@ -24,18 +24,20 @@
     }
   },
   "rebuild_removed_live": [],
-  "when": "2026-12-12 07:50 UTC",
-  "ts": 1797061805.4733872,
-  "checked": 28166,
-  "reevaluated": 304,
-  "live_flagged": 0,
-  "removed_now": 0,
+  "when": "2026-12-12 08:50 UTC",
+  "ts": 1797065408.4425833,
+  "checked": 28167,
+  "reevaluated": 292,
+  "live_flagged": 1,
+  "removed_now": 1,
   "blocked": null,
   "backtest_flagged": 0,
   "backtest_examples": [],
-  "by_reason": {},
+  "by_reason": {
+    "rezultat contrazis de lumanarile reale": 1
+  },
   "pending_live": [],
-  "retrained": false,
+  "retrained": true,
   "epoch": 2,
   "removed": [
     {
@@ -4405,6 +4407,18 @@
       "created_ts": 1794629224.5431824,
       "reason": "rezultat contrazis de lumanarile reale: TP2_HIT 2.714R in memorie, EXPIRED 2.586R la reevaluare",
       "removed": "2026-12-12 04:49 UTC"
+    },
+    {
+      "id": 370987,
+      "symbol": "ETH/USDT",
+      "direction": "SHORT",
+      "source": "live",
+      "geometry": "v6-4h-obf",
+      "state": "SL_HIT",
+      "realized_r": -1.048,
+      "created_ts": 1795667423.0090575,
+      "reason": "rezultat contrazis de lumanarile reale: SL_HIT -1.048R in memorie, TP2_HIT 5.235R la reevaluare",
+      "removed": "2026-12-12 08:50 UTC"
     }
   ]
 }

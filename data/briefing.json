@@ -1,27 +1,27 @@
 {
-  "text": "Din 21318 planuri inchise, rata de succes e 32.5%, cu -57.32R cumulat (-0.003R in medie pe plan) si profit factor 1.0. 17 planuri sunt inca deschise. Atentie: 21114 dintre ele sunt din backtest. LIVE, din 2026-09-30: 204 planuri inchise, castig 16.7% (IC 12.2-22.4%), R mediu -0.437R (IC95 -0.713..-0.132R), total -89.17R. Ultimele inchise: #371140 THETA/USDT -1.05R, #371122 DOT/USDT -1.02R, #371146 EGLD/USDT -1.04R. R mediu pe intervalele de scor cu destule date (IC95 pe blocuri de timp) - toate (0-19, 20-39, 40-59, 60-79, 80-99) in marja zgomotului (IC95 al R-ului mediu include zero). Poarta pe aceste cifre e dezactivata (USE_DECISION_GATE=false; dovada walk-forward e in auto-audit): ele se afiseaza, dar nu decid emiterea planurilor. Agentul cu invatare online e in modul SHADOW - invata si isi masoara performanta, dar nu influenteaza inca deciziile (AUC live 0.574 (IC95 0.432-0.72) pe 204 planuri live nu e peste hazard - filtrul nu se aplica). Auto-auditul are 3 imbunatatiri deschise (1 mari, 2 medii, 0 mici); cea mai importanta: Semnalul nu are avantaj masurabil recent. Laboratorul (model invatat din memorie, gbm): stare CERCETARE - walk-forward fara avantaj dovedit: +0.057R/alegere (IC95 -0.005..+0.117, n=8732). Walk-forward +0.057R (IC95 -0.005..+0.117) pe alegere, n=8732; perioada rezervata +0.071R (IC95 -0.043..+0.197); test inainte (live, tot universul): 482 alegeri incheiate, +0.437R (IC95 +0.163..+0.650).",
+  "text": "Din 21317 planuri inchise, rata de succes e 32.5%, cu -56.28R cumulat (-0.003R in medie pe plan) si profit factor 1.0. 18 planuri sunt inca deschise. Atentie: 21114 dintre ele sunt din backtest. LIVE, din 2026-09-30: 203 planuri inchise, castig 16.7% (IC 12.2-22.5%), R mediu -0.434R (IC95 -0.713..-0.127R), total -88.12R. Ultimele inchise: #371140 THETA/USDT -1.05R, #371122 DOT/USDT -1.02R, #371146 EGLD/USDT -1.04R. R mediu pe intervalele de scor cu destule date (IC95 pe blocuri de timp) - toate (0-19, 20-39, 40-59, 60-79, 80-99) in marja zgomotului (IC95 al R-ului mediu include zero). Poarta pe aceste cifre e dezactivata (USE_DECISION_GATE=false; dovada walk-forward e in auto-audit): ele se afiseaza, dar nu decid emiterea planurilor. Agentul cu invatare online e in modul SHADOW - invata si isi masoara performanta, dar nu influenteaza inca deciziile (AUC live 0.576 (IC95 0.432-0.724) pe 203 planuri live nu e peste hazard - filtrul nu se aplica). Auto-auditul are 3 imbunatatiri deschise (1 mari, 2 medii, 0 mici); cea mai importanta: Semnalul nu are avantaj masurabil recent. Laboratorul (model invatat din memorie, gbm): stare CERCETARE - walk-forward fara avantaj dovedit: +0.057R/alegere (IC95 -0.005..+0.117, n=8732). Walk-forward +0.057R (IC95 -0.005..+0.117) pe alegere, n=8732; perioada rezervata +0.071R (IC95 -0.043..+0.197); test inainte (live, tot universul): 482 alegeri incheiate, +0.437R (IC95 +0.163..+0.650).",
   "source": "determinist",
   "facts": {
-    "scan_time": "2026-12-12 07:48 UTC",
+    "scan_time": "2026-12-12 08:48 UTC",
     "universe_size": 30,
     "plans_total": 28166,
-    "plans_open": 17,
-    "plans_closed": 21318,
+    "plans_open": 18,
+    "plans_closed": 21317,
     "legacy_closed": 0,
     "legacy_total_r": null,
     "win_rate": 32.5,
-    "total_r": -57.32,
+    "total_r": -56.28,
     "avg_r": -0.003,
     "profit_factor": 1.0,
     "live": {
-      "closed": 204,
+      "closed": 203,
       "win_rate": 16.7,
       "wr_ci_low": 12.2,
-      "wr_ci_high": 22.4,
-      "avg_r": -0.437,
+      "wr_ci_high": 22.5,
+      "avg_r": -0.434,
       "avg_r_ci_low": -0.713,
-      "avg_r_ci_high": -0.132,
-      "total_r": -89.17,
+      "avg_r_ci_high": -0.127,
+      "total_r": -88.12,
       "since": "2026-09-30"
     },
     "backtest": {
@@ -74,6 +74,12 @@
     ],
     "open_now": [
       {
+        "id": 371151,
+        "symbol": "NEAR/USDT",
+        "direction": "SHORT",
+        "state": "ASTEAPTA PULLBACK la zona de intrare"
+      },
+      {
         "id": 371150,
         "symbol": "ZEN/USDT",
         "direction": "SHORT",
@@ -96,12 +102,6 @@
         "symbol": "GRT/USDT",
         "direction": "SHORT",
         "state": "INTRARE ATINSA - pozitie activa"
-      },
-      {
-        "id": 371145,
-        "symbol": "ADA/USDT",
-        "direction": "SHORT",
-        "state": "INTRARE ATINSA - pozitie activa"
       }
     ],
     "best_bucket": {
@@ -117,11 +117,11 @@
     },
     "worst_bucket": {
       "range": "40-59",
-      "total": 10408,
+      "total": 10407,
       "win_rate": 29.6,
       "ci_low": 28.8,
       "ci_high": 30.5,
-      "avg_r": -0.043,
+      "avg_r": -0.042,
       "avg_win_r": 2.331,
       "avg_loss_r": 1.042,
       "reliable": true
@@ -149,9 +149,9 @@
       },
       {
         "range": "40-59",
-        "total": 10408,
+        "total": 10407,
         "win_rate": 29.6,
-        "avg_r": -0.043,
+        "avg_r": -0.042,
         "r_ci": [
           -0.107,
           0.022
@@ -180,50 +180,50 @@
     ],
     "decision_gate": false,
     "agent_status": "SHADOW",
-    "agent_reason": "AUC live 0.574 (IC95 0.432-0.72) pe 204 planuri live nu e peste hazard - filtrul nu se aplica",
-    "agent_samples": 21318,
-    "agent_balanced": 66.41220121142462,
-    "baseline_balanced": 32.454765573246746,
+    "agent_reason": "AUC live 0.576 (IC95 0.432-0.724) pe 203 planuri live nu e peste hazard - filtrul nu se aplica",
+    "agent_samples": 21317,
+    "agent_balanced": 66.41064628833426,
+    "baseline_balanced": 32.456258763445945,
     "agent_weights": {
-      "trend": -0.058886,
-      "momentum": -0.020424,
-      "volatility": -0.306919,
-      "volume": -0.177225,
+      "trend": -0.058502,
+      "momentum": -0.020479,
+      "volatility": -0.305986,
+      "volume": -0.176745,
       "persistence_n": 0.0,
-      "ev_ema_fast": -0.076794,
-      "ev_ema_stack": 0.238184,
-      "ev_supertrend": -0.053307,
-      "ev_macd": 0.175106,
-      "ev_vwap": 0.168936,
-      "ev_poc": -0.014262,
-      "ev_value_area": 0.010825,
-      "ev_rsi": -0.163969,
+      "ev_ema_fast": -0.076781,
+      "ev_ema_stack": 0.238977,
+      "ev_supertrend": -0.054211,
+      "ev_macd": 0.174842,
+      "ev_vwap": 0.169776,
+      "ev_poc": -0.013406,
+      "ev_value_area": 0.011482,
+      "ev_rsi": -0.164104,
       "ev_volume": 0.0,
       "ev_volatility": 0.0,
       "ev_order_flow": 0.0,
       "ev_book_imbalance": 0.0,
       "ev_liq_magnet": 0.0,
-      "ev_ichimoku": 0.01078,
-      "ev_ma_cross": 0.191224,
-      "ev_regime": 0.211256,
-      "ev_mtf_align": -0.133295,
-      "ev_elliott": 0.017212,
-      "ev_liq_struct": -0.034722,
-      "ev_liq_sweep": -0.027187,
-      "ev_altseason": -0.044543,
-      "ev_analyst": 0.054636,
-      "ev_fusion": 0.022895,
+      "ev_ichimoku": 0.010616,
+      "ev_ma_cross": 0.192013,
+      "ev_regime": 0.211195,
+      "ev_mtf_align": -0.132853,
+      "ev_elliott": 0.018153,
+      "ev_liq_struct": -0.034303,
+      "ev_liq_sweep": -0.027284,
+      "ev_altseason": -0.04393,
+      "ev_analyst": 0.055609,
+      "ev_fusion": 0.023376,
       "ob_imbalance": -8.9e-05,
       "funding_z": 0.0,
       "oi_change": -4.8e-05,
-      "liq_change": -0.044005
+      "liq_change": -0.044216
     },
     "real": {
       "all": {
-        "n": 204,
+        "n": 203,
         "win_rate": 16.7,
-        "avg_r": -0.437,
-        "total_r": -89.17,
+        "avg_r": -0.434,
+        "total_r": -88.12,
         "profit_factor": 0.5
       },
       "by_direction": {
@@ -235,15 +235,15 @@
           "profit_factor": 0.04
         },
         "SHORT": {
-          "n": 113,
-          "win_rate": 28.3,
-          "avg_r": 0.001,
-          "total_r": 0.08,
-          "profit_factor": 1.0
+          "n": 112,
+          "win_rate": 28.6,
+          "avg_r": 0.01,
+          "total_r": 1.12,
+          "profit_factor": 1.01
         }
       },
       "no_entry": 123,
-      "open": 17,
+      "open": 18,
       "recent": [
         {
           "id": 371140,
@@ -265,13 +265,13 @@
         }
       ],
       "divergence": {
-        "n_live": 204,
+        "n_live": 203,
         "vs_all": {
-          "diff": -0.439,
+          "diff": -0.436,
           "ci_low": -0.679,
-          "ci_high": -0.078,
+          "ci_high": -0.068,
           "status": "sub_backtest",
-          "live_r": -0.437,
+          "live_r": -0.434,
           "bt_r": 0.002
         },
         "n_live_window": 33,
@@ -289,11 +289,11 @@
         "basis": "aceeasi_perioada"
       },
       "agent_live": {
-        "n": 204,
-        "auc": 0.574,
+        "n": 203,
+        "auc": 0.576,
         "ci_low": 0.432,
-        "ci_high": 0.72,
-        "avg_r": -0.437
+        "ci_high": 0.724,
+        "avg_r": -0.434
       }
     },
     "simulated": {
@@ -353,12 +353,12 @@
   },
   "sections": {
     "real": [
-      "Pe piata reala din 2026-09-30: 204 planuri inchise, castig 16.7%, R mediu -0.437R (IC95 -0.713..-0.132R), total -89.17R, profit factor 0.5.",
-      "Pe directii: LONG 91 planuri -0.981R; SHORT 113 planuri +0.001R.",
-      "Real vs simulat: pe aceeasi perioada (2026-09-30 - 2026-10-16, 167 planuri simulate) -0.877R/plan (IC95 -1.303..-0.565), SEMNIFICATIV sub simulare; fata de tot istoricul simulat -0.439R/plan (IC95 -0.679..-0.078), SEMNIFICATIV sub simulare.",
-      "Agentul pe date reale: AUC 0.574 (IC 0.432-0.72) pe 204/100 planuri necesare confirmarii.",
+      "Pe piata reala din 2026-09-30: 203 planuri inchise, castig 16.7%, R mediu -0.434R (IC95 -0.713..-0.127R), total -88.12R, profit factor 0.5.",
+      "Pe directii: LONG 91 planuri -0.981R; SHORT 112 planuri +0.010R.",
+      "Real vs simulat: pe aceeasi perioada (2026-09-30 - 2026-10-16, 167 planuri simulate) -0.877R/plan (IC95 -1.303..-0.565), SEMNIFICATIV sub simulare; fata de tot istoricul simulat -0.436R/plan (IC95 -0.679..-0.068), SEMNIFICATIV sub simulare.",
+      "Agentul pe date reale: AUC 0.576 (IC 0.432-0.724) pe 203/100 planuri necesare confirmarii.",
       "Ultimele inchise live: #371140 THETA/USDT -1.05R, #371122 DOT/USDT -1.02R, #371146 EGLD/USDT -1.04R.",
-      "Deschise acum: 17; anulate fara intrare (pretul nu a revenit): 123."
+      "Deschise acum: 18; anulate fara intrare (pretul nu a revenit): 123."
     ],
     "simulated": [
       "Backtest 2018-02-13-azi (regenerat 2026-10-11 20:52 UTC): 21114 planuri inchise, castig 32.6%, R mediu +0.002R, total +31.85R, profit factor 1.0.",
@@ -367,7 +367,7 @@
       "Pe tot universul bursei (292 simboluri lichide, aceeasi strategie): +0.003R/plan (IC95 -0.046..+0.049, n=60144); ultimele 12 luni -0.054R/plan (IC95 -0.154..+0.056).",
       "Rol: pre-antrenarea agentului, calibrarea si cercetarea regulilor - nu e rezultat pe piata reala."
     ],
-    "agent": "Agentul e in SHADOW: invata, dar nu filtreaza (AUC live 0.574 (IC95 0.432-0.72) pe 204 planuri live nu e peste hazard - filtrul nu se aplica)."
+    "agent": "Agentul e in SHADOW: invata, dar nu filtreaza (AUC live 0.576 (IC95 0.432-0.724) pe 203 planuri live nu e peste hazard - filtrul nu se aplica)."
   },
   "llm_error": "GEMINI_API_KEY lipseste"
 }
