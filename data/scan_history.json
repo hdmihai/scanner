@@ -397143,152 +397143,7 @@
     "scan_id_ts": 1796109607.9605849,
     "scan_time": "2026-12-01 07:20 UTC",
     "universe_size": 30,
-    "results": [
-      {
-        "symbol": "DOGE/USDT",
-        "persistence": 28,
-        "age_minutes": 1637,
-        "direction": "LONG",
-        "risk_adjusted": 72,
-        "probability": 75.2,
-        "expected_r": 4.38,
-        "components": {
-          "trend": 0.141,
-          "momentum": 0.829,
-          "volatility": 0.927,
-          "volume": 1.0
-        },
-        "price": 0.06042,
-        "atr": 0.0012971429,
-        "outcome": "miss"
-      },
-      {
-        "symbol": "NEAR/USDT",
-        "persistence": 3,
-        "age_minutes": 181,
-        "direction": "LONG",
-        "risk_adjusted": 59,
-        "probability": 70.7,
-        "expected_r": 3.86,
-        "components": {
-          "trend": 0.01,
-          "momentum": 0.89,
-          "volatility": 0.47,
-          "volume": 1.0
-        },
-        "price": 3.322,
-        "atr": 0.10164286,
-        "outcome": "miss"
-      },
-      {
-        "symbol": "LINK/USDT",
-        "persistence": 7,
-        "age_minutes": 422,
-        "direction": "LONG",
-        "risk_adjusted": 52,
-        "probability": 68.2,
-        "expected_r": 3.58,
-        "components": {
-          "trend": 0.07,
-          "momentum": 0.515,
-          "volatility": 0.909,
-          "volume": 0.603
-        },
-        "price": 9.406,
-        "atr": 0.20528571,
-        "outcome": "miss"
-      },
-      {
-        "symbol": "FET/USDT",
-        "persistence": 7,
-        "age_minutes": 422,
-        "direction": "LONG",
-        "risk_adjusted": 38,
-        "probability": 63.3,
-        "expected_r": 3.02,
-        "components": {
-          "trend": 0.293,
-          "momentum": 0.427,
-          "volatility": 0.387,
-          "volume": 0.395
-        },
-        "price": 0.1251,
-        "atr": 0.0040357143,
-        "outcome": "miss"
-      },
-      {
-        "symbol": "ATOM/USDT",
-        "persistence": 165,
-        "age_minutes": 9500,
-        "direction": "SHORT",
-        "risk_adjusted": 56,
-        "probability": 69.6,
-        "expected_r": 3.74,
-        "components": {
-          "trend": 0.359,
-          "momentum": 0.012,
-          "volatility": 0.872,
-          "volume": 1.0
-        },
-        "price": 1.209,
-        "atr": 0.027285714,
-        "outcome": "hit"
-      },
-      {
-        "symbol": "POL/USDT",
-        "persistence": 78,
-        "age_minutes": 4463,
-        "direction": "SHORT",
-        "risk_adjusted": 52,
-        "probability": 68.2,
-        "expected_r": 3.58,
-        "components": {
-          "trend": 0.202,
-          "momentum": 0.03,
-          "volatility": 0.847,
-          "volume": 1.0
-        },
-        "price": 0.07667,
-        "atr": 0.0012992857,
-        "outcome": "hit"
-      },
-      {
-        "symbol": "SEI/USDT",
-        "persistence": 7,
-        "age_minutes": 422,
-        "direction": "LONG",
-        "risk_adjusted": 31,
-        "probability": 60.9,
-        "expected_r": 2.74,
-        "components": {
-          "trend": 0.112,
-          "momentum": 0.313,
-          "volatility": 0.593,
-          "volume": 0.212
-        },
-        "price": 0.03749,
-        "atr": 0.001055,
-        "outcome": "miss"
-      },
-      {
-        "symbol": "THETA/USDT",
-        "persistence": 41,
-        "age_minutes": 2330,
-        "direction": "LONG",
-        "risk_adjusted": 63,
-        "probability": 72.0,
-        "expected_r": 4.02,
-        "components": {
-          "trend": 0.063,
-          "momentum": 0.493,
-          "volatility": 0.952,
-          "volume": 1.0
-        },
-        "price": 0.1356,
-        "atr": 0.0028428571,
-        "outcome": "miss"
-      }
-    ],
+    "results": [],
     "top_long": [
       {
         "symbol": "DOGE/USDT",
@@ -397542,7 +397397,13 @@
         "price_vs_value_area": "IN VALUE AREA"
       }
     },
-    "evaluated": true
+    "evaluated": true,
+    "outcome_summary": {
+      "hits": 2,
+      "misses": 6,
+      "signals": 8
+    },
+    "compacted": true
   },
   {
     "scan_id_ts": 1796113229.452931,
@@ -643167,7 +643028,8 @@
           "volume": 0.976
         },
         "price": 47363.9,
-        "atr": 669.86429
+        "atr": 669.86429,
+        "outcome": "hit"
       },
       {
         "symbol": "ETH/USDT",
@@ -643184,7 +643046,8 @@
           "volume": 0.92
         },
         "price": 1471.8,
-        "atr": 18.963571
+        "atr": 18.963571,
+        "outcome": "hit"
       },
       {
         "symbol": "SOL/USDT",
@@ -643201,7 +643064,8 @@
           "volume": 0.647
         },
         "price": 57.69,
-        "atr": 0.83714286
+        "atr": 0.83714286,
+        "outcome": "hit"
       },
       {
         "symbol": "ZEC/USDT",
@@ -643218,7 +643082,8 @@
           "volume": 0.424
         },
         "price": 711.63,
-        "atr": 16.767857
+        "atr": 16.767857,
+        "outcome": "hit"
       },
       {
         "symbol": "DOGE/USDT",
@@ -643235,7 +643100,8 @@
           "volume": 0.994
         },
         "price": 0.04813,
-        "atr": 0.00066857143
+        "atr": 0.00066857143,
+        "outcome": "hit"
       },
       {
         "symbol": "XRP/USDT",
@@ -643252,7 +643118,8 @@
           "volume": 0.578
         },
         "price": 0.7838,
-        "atr": 0.0093142857
+        "atr": 0.0093142857,
+        "outcome": "hit"
       },
       {
         "symbol": "NEAR/USDT",
@@ -643269,7 +643136,8 @@
           "volume": 0.704
         },
         "price": 2.519,
-        "atr": 0.051928571
+        "atr": 0.051928571,
+        "outcome": "hit"
       },
       {
         "symbol": "TRX/USDT",
@@ -643286,7 +643154,8 @@
           "volume": 0.622
         },
         "price": 0.27731,
-        "atr": 0.00137
+        "atr": 0.00137,
+        "outcome": "miss"
       },
       {
         "symbol": "ADA/USDT",
@@ -643303,7 +643172,8 @@
           "volume": 1.0
         },
         "price": 0.1251,
-        "atr": 0.0018357143
+        "atr": 0.0018357143,
+        "outcome": "hit"
       },
       {
         "symbol": "GRAM/USDT",
@@ -643320,7 +643190,8 @@
           "volume": 0.425
         },
         "price": 0.771,
-        "atr": 0.012921429
+        "atr": 0.012921429,
+        "outcome": "hit"
       },
       {
         "symbol": "LINK/USDT",
@@ -643337,7 +643208,8 @@
           "volume": 0.466
         },
         "price": 7.24,
-        "atr": 0.1005
+        "atr": 0.1005,
+        "outcome": "hit"
       },
       {
         "symbol": "SUI/USDT",
@@ -643354,7 +643226,8 @@
           "volume": 0.613
         },
         "price": 0.5773,
-        "atr": 0.0082857143
+        "atr": 0.0082857143,
+        "outcome": "hit"
       },
       {
         "symbol": "FET/USDT",
@@ -643371,7 +643244,8 @@
           "volume": 1.0
         },
         "price": 0.08531,
-        "atr": 0.001885
+        "atr": 0.001885,
+        "outcome": "hit"
       },
       {
         "symbol": "AVAX/USDT",
@@ -643388,7 +643262,8 @@
           "volume": 0.333
         },
         "price": 5.733,
-        "atr": 0.089428571
+        "atr": 0.089428571,
+        "outcome": "hit"
       },
       {
         "symbol": "ALGO/USDT",
@@ -643405,7 +643280,8 @@
           "volume": 0.199
         },
         "price": 0.09489,
-        "atr": 0.0027457143
+        "atr": 0.0027457143,
+        "outcome": "hit"
       },
       {
         "symbol": "ICP/USDT",
@@ -643422,7 +643298,8 @@
           "volume": 0.593
         },
         "price": 1.505,
-        "atr": 0.023857143
+        "atr": 0.023857143,
+        "outcome": "hit"
       },
       {
         "symbol": "ATOM/USDT",
@@ -643439,7 +643316,8 @@
           "volume": 0.325
         },
         "price": 0.982,
-        "atr": 0.014214286
+        "atr": 0.014214286,
+        "outcome": "hit"
       },
       {
         "symbol": "POL/USDT",
@@ -643456,7 +643334,8 @@
           "volume": 0.457
         },
         "price": 0.06205,
-        "atr": 0.00078357143
+        "atr": 0.00078357143,
+        "outcome": "hit"
       },
       {
         "symbol": "CHZ/USDT",
@@ -643473,7 +643352,8 @@
           "volume": 1.0
         },
         "price": 0.006834,
-        "atr": 0.00011914286
+        "atr": 0.00011914286,
+        "outcome": "hit"
       },
       {
         "symbol": "DASH/USDT",
@@ -643490,7 +643370,8 @@
           "volume": 0.176
         },
         "price": 28.68,
-        "atr": 0.46
+        "atr": 0.46,
+        "outcome": "hit"
       },
       {
         "symbol": "ZEN/USDT",
@@ -643507,7 +643388,8 @@
           "volume": 0.254
         },
         "price": 3.204,
-        "atr": 0.049571429
+        "atr": 0.049571429,
+        "outcome": "hit"
       },
       {
         "symbol": "THETA/USDT",
@@ -643524,7 +643406,8 @@
           "volume": 0.544
         },
         "price": 0.1195,
-        "atr": 0.0022142857
+        "atr": 0.0022142857,
+        "outcome": "hit"
       },
       {
         "symbol": "MANA/USDT",
@@ -643541,7 +643424,8 @@
           "volume": 0.421
         },
         "price": 0.04948,
-        "atr": 0.00054571429
+        "atr": 0.00054571429,
+        "outcome": "hit"
       },
       {
         "symbol": "AXS/USDT",
@@ -643558,7 +643442,8 @@
           "volume": 0.758
         },
         "price": 0.5159,
-        "atr": 0.0076357143
+        "atr": 0.0076357143,
+        "outcome": "hit"
       },
       {
         "symbol": "GRT/USDT",
@@ -643575,7 +643460,8 @@
           "volume": 0.161
         },
         "price": 0.01428,
-        "atr": 0.00017928571
+        "atr": 0.00017928571,
+        "outcome": "hit"
       },
       {
         "symbol": "EGLD/USDT",
@@ -643592,7 +643478,8 @@
           "volume": 0.344
         },
         "price": 1.906,
-        "atr": 0.030714286
+        "atr": 0.030714286,
+        "outcome": "hit"
       }
     ],
     "top_long": [
@@ -643865,7 +643752,7 @@
         "price_vs_value_area": "SUB VAL"
       }
     },
-    "evaluated": false
+    "evaluated": true
   },
   {
     "scan_id_ts": 1797237854.623326,
@@ -662294,6 +662181,743 @@
           "bullish": false
         },
         "price": 0.00646,
+        "price_vs_value_area": "SUB VAL"
+      }
+    },
+    "evaluated": false
+  },
+  {
+    "scan_id_ts": 1797321604.9471676,
+    "scan_time": "2026-12-15 08:00 UTC",
+    "universe_size": 30,
+    "results": [
+      {
+        "symbol": "BTC/USDT",
+        "persistence": 43,
+        "age_minutes": 2590,
+        "direction": "SHORT",
+        "risk_adjusted": 85,
+        "probability": 79.8,
+        "expected_r": 4.9,
+        "components": {
+          "trend": 0.462,
+          "momentum": 0.953,
+          "volatility": 0.974,
+          "volume": 1.0
+        },
+        "price": 44137.2,
+        "atr": 859.75714
+      },
+      {
+        "symbol": "ETH/USDT",
+        "persistence": 20,
+        "age_minutes": 1155,
+        "direction": "SHORT",
+        "risk_adjusted": 76,
+        "probability": 76.6,
+        "expected_r": 4.54,
+        "components": {
+          "trend": 0.298,
+          "momentum": 0.84,
+          "volatility": 0.921,
+          "volume": 1.0
+        },
+        "price": 1365.34,
+        "atr": 29.458571
+      },
+      {
+        "symbol": "SOL/USDT",
+        "persistence": 134,
+        "age_minutes": 7893,
+        "direction": "SHORT",
+        "risk_adjusted": 82,
+        "probability": 78.7,
+        "expected_r": 4.78,
+        "components": {
+          "trend": 0.594,
+          "momentum": 0.745,
+          "volatility": 0.954,
+          "volume": 1.0
+        },
+        "price": 55.12,
+        "atr": 1.0514286
+      },
+      {
+        "symbol": "ZEC/USDT",
+        "persistence": 182,
+        "age_minutes": 10741,
+        "direction": "SHORT",
+        "risk_adjusted": 82,
+        "probability": 78.7,
+        "expected_r": 4.78,
+        "components": {
+          "trend": 0.973,
+          "momentum": 0.997,
+          "volatility": 0.29,
+          "volume": 1.0
+        },
+        "price": 625.37,
+        "atr": 21.391429
+      },
+      {
+        "symbol": "XRP/USDT",
+        "persistence": 125,
+        "age_minutes": 7396,
+        "direction": "SHORT",
+        "risk_adjusted": 79,
+        "probability": 77.7,
+        "expected_r": 4.66,
+        "components": {
+          "trend": 0.424,
+          "momentum": 0.932,
+          "volatility": 0.804,
+          "volume": 1.0
+        },
+        "price": 0.7368,
+        "atr": 0.011842857
+      },
+      {
+        "symbol": "DOGE/USDT",
+        "persistence": 43,
+        "age_minutes": 2590,
+        "direction": "SHORT",
+        "risk_adjusted": 85,
+        "probability": 79.8,
+        "expected_r": 4.9,
+        "components": {
+          "trend": 0.479,
+          "momentum": 0.928,
+          "volatility": 0.998,
+          "volume": 1.0
+        },
+        "price": 0.04443,
+        "atr": 0.00088714286
+      },
+      {
+        "symbol": "TRX/USDT",
+        "persistence": 12,
+        "age_minutes": 668,
+        "direction": "LONG",
+        "risk_adjusted": 47,
+        "probability": 66.5,
+        "expected_r": 3.38,
+        "components": {
+          "trend": 0.113,
+          "momentum": 0.508,
+          "volatility": 0.255,
+          "volume": 1.0
+        },
+        "price": 0.27691,
+        "atr": 0.00141
+      },
+      {
+        "symbol": "FIL/USDT",
+        "persistence": 24,
+        "age_minutes": 1396,
+        "direction": "SHORT",
+        "risk_adjusted": 79,
+        "probability": 77.7,
+        "expected_r": 4.66,
+        "components": {
+          "trend": 0.605,
+          "momentum": 0.807,
+          "volatility": 0.748,
+          "volume": 1.0
+        },
+        "price": 0.3698,
+        "atr": 0.0092571429
+      },
+      {
+        "symbol": "GRAM/USDT",
+        "persistence": 234,
+        "age_minutes": 13674,
+        "direction": "SHORT",
+        "risk_adjusted": 82,
+        "probability": 78.7,
+        "expected_r": 4.78,
+        "components": {
+          "trend": 0.48,
+          "momentum": 0.808,
+          "volatility": 0.993,
+          "volume": 1.0
+        },
+        "price": 0.7205,
+        "atr": 0.014507143
+      },
+      {
+        "symbol": "SUI/USDT",
+        "persistence": 134,
+        "age_minutes": 7893,
+        "direction": "SHORT",
+        "risk_adjusted": 85,
+        "probability": 79.8,
+        "expected_r": 4.9,
+        "components": {
+          "trend": 0.439,
+          "momentum": 0.994,
+          "volatility": 0.985,
+          "volume": 1.0
+        },
+        "price": 0.5359,
+        "atr": 0.010557143
+      },
+      {
+        "symbol": "LINK/USDT",
+        "persistence": 234,
+        "age_minutes": 13674,
+        "direction": "SHORT",
+        "risk_adjusted": 86,
+        "probability": 80.1,
+        "expected_r": 4.94,
+        "components": {
+          "trend": 0.598,
+          "momentum": 0.825,
+          "volatility": 0.997,
+          "volume": 1.0
+        },
+        "price": 6.802,
+        "atr": 0.13642857
+      },
+      {
+        "symbol": "FET/USDT",
+        "persistence": 142,
+        "age_minutes": 8375,
+        "direction": "SHORT",
+        "risk_adjusted": 80,
+        "probability": 78.0,
+        "expected_r": 4.7,
+        "components": {
+          "trend": 0.923,
+          "momentum": 0.627,
+          "volatility": 0.669,
+          "volume": 1.0
+        },
+        "price": 0.08221,
+        "atr": 0.0021878571
+      },
+      {
+        "symbol": "ADA/USDT",
+        "persistence": 134,
+        "age_minutes": 7893,
+        "direction": "SHORT",
+        "risk_adjusted": 83,
+        "probability": 79.0,
+        "expected_r": 4.82,
+        "components": {
+          "trend": 0.537,
+          "momentum": 0.889,
+          "volatility": 0.896,
+          "volume": 1.0
+        },
+        "price": 0.1176,
+        "atr": 0.0021071429
+      },
+      {
+        "symbol": "ALGO/USDT",
+        "persistence": 117,
+        "age_minutes": 6934,
+        "direction": "SHORT",
+        "risk_adjusted": 53,
+        "probability": 68.5,
+        "expected_r": 3.62,
+        "components": {
+          "trend": 0.466,
+          "momentum": 0.344,
+          "volatility": 0.402,
+          "volume": 0.91
+        },
+        "price": 0.09289,
+        "atr": 0.0029678571
+      },
+      {
+        "symbol": "DOT/USDT",
+        "persistence": 12,
+        "age_minutes": 668,
+        "direction": "SHORT",
+        "risk_adjusted": 55,
+        "probability": 69.2,
+        "expected_r": 3.7,
+        "components": {
+          "trend": 0.098,
+          "momentum": 0.33,
+          "volatility": 0.791,
+          "volume": 1.0
+        },
+        "price": 0.5397,
+        "atr": 0.01305
+      },
+      {
+        "symbol": "AVAX/USDT",
+        "persistence": 39,
+        "age_minutes": 2350,
+        "direction": "SHORT",
+        "risk_adjusted": 59,
+        "probability": 70.7,
+        "expected_r": 3.86,
+        "components": {
+          "trend": 0.22,
+          "momentum": 0.704,
+          "volatility": 0.882,
+          "volume": 0.549
+        },
+        "price": 5.473,
+        "atr": 0.096571429
+      },
+      {
+        "symbol": "ATOM/USDT",
+        "persistence": 190,
+        "age_minutes": 11224,
+        "direction": "SHORT",
+        "risk_adjusted": 84,
+        "probability": 79.4,
+        "expected_r": 4.86,
+        "components": {
+          "trend": 0.567,
+          "momentum": 0.905,
+          "volatility": 0.921,
+          "volume": 0.971
+        },
+        "price": 0.931,
+        "atr": 0.017142857
+      },
+      {
+        "symbol": "POL/USDT",
+        "persistence": 43,
+        "age_minutes": 2590,
+        "direction": "SHORT",
+        "risk_adjusted": 83,
+        "probability": 79.0,
+        "expected_r": 4.82,
+        "components": {
+          "trend": 0.472,
+          "momentum": 0.941,
+          "volatility": 0.913,
+          "volume": 1.0
+        },
+        "price": 0.05756,
+        "atr": 0.0010514286
+      },
+      {
+        "symbol": "CHZ/USDT",
+        "persistence": 234,
+        "age_minutes": 13674,
+        "direction": "SHORT",
+        "risk_adjusted": 86,
+        "probability": 80.1,
+        "expected_r": 4.94,
+        "components": {
+          "trend": 0.753,
+          "momentum": 0.87,
+          "volatility": 0.969,
+          "volume": 0.844
+        },
+        "price": 0.006415,
+        "atr": 0.00012435714
+      },
+      {
+        "symbol": "SEI/USDT",
+        "persistence": 24,
+        "age_minutes": 1396,
+        "direction": "SHORT",
+        "risk_adjusted": 81,
+        "probability": 78.3,
+        "expected_r": 4.74,
+        "components": {
+          "trend": 0.498,
+          "momentum": 0.763,
+          "volatility": 0.998,
+          "volume": 1.0
+        },
+        "price": 0.02831,
+        "atr": 0.00056714286
+      },
+      {
+        "symbol": "ZEN/USDT",
+        "persistence": 291,
+        "age_minutes": 17014,
+        "direction": "SHORT",
+        "risk_adjusted": 85,
+        "probability": 79.8,
+        "expected_r": 4.9,
+        "components": {
+          "trend": 0.56,
+          "momentum": 0.892,
+          "volatility": 0.932,
+          "volume": 1.0
+        },
+        "price": 2.965,
+        "atr": 0.063357143
+      },
+      {
+        "symbol": "THETA/USDT",
+        "persistence": 67,
+        "age_minutes": 4021,
+        "direction": "SHORT",
+        "risk_adjusted": 57,
+        "probability": 70.0,
+        "expected_r": 3.78,
+        "components": {
+          "trend": 0.271,
+          "momentum": 0.868,
+          "volatility": 0.886,
+          "volume": 0.265
+        },
+        "price": 0.1096,
+        "atr": 0.0019428571
+      },
+      {
+        "symbol": "FLOW/USDT",
+        "persistence": 24,
+        "age_minutes": 1396,
+        "direction": "SHORT",
+        "risk_adjusted": 80,
+        "probability": 78.0,
+        "expected_r": 4.7,
+        "components": {
+          "trend": 0.338,
+          "momentum": 0.904,
+          "volatility": 0.974,
+          "volume": 1.0
+        },
+        "price": 0.01122,
+        "atr": 0.00021857143
+      },
+      {
+        "symbol": "MANA/USDT",
+        "persistence": 162,
+        "age_minutes": 9561,
+        "direction": "SHORT",
+        "risk_adjusted": 78,
+        "probability": 77.3,
+        "expected_r": 4.62,
+        "components": {
+          "trend": 0.403,
+          "momentum": 0.98,
+          "volatility": 0.739,
+          "volume": 1.0
+        },
+        "price": 0.0467,
+        "atr": 0.00069
+      },
+      {
+        "symbol": "AXS/USDT",
+        "persistence": 229,
+        "age_minutes": 13428,
+        "direction": "SHORT",
+        "risk_adjusted": 74,
+        "probability": 75.9,
+        "expected_r": 4.46,
+        "components": {
+          "trend": 0.513,
+          "momentum": 0.752,
+          "volatility": 0.899,
+          "volume": 0.78
+        },
+        "price": 0.4838,
+        "atr": 0.0087
+      },
+      {
+        "symbol": "GRT/USDT",
+        "persistence": 117,
+        "age_minutes": 6934,
+        "direction": "SHORT",
+        "risk_adjusted": 83,
+        "probability": 79.0,
+        "expected_r": 4.82,
+        "components": {
+          "trend": 0.513,
+          "momentum": 0.903,
+          "volatility": 0.922,
+          "volume": 1.0
+        },
+        "price": 0.01329,
+        "atr": 0.000245
+      },
+      {
+        "symbol": "EGLD/USDT",
+        "persistence": 67,
+        "age_minutes": 4021,
+        "direction": "SHORT",
+        "risk_adjusted": 75,
+        "probability": 76.2,
+        "expected_r": 4.5,
+        "components": {
+          "trend": 0.371,
+          "momentum": 0.853,
+          "volatility": 0.979,
+          "volume": 0.786
+        },
+        "price": 1.76,
+        "atr": 0.035928571
+      }
+    ],
+    "top_long": [
+      {
+        "symbol": "TRX/USDT",
+        "persistence": 12,
+        "age_minutes": 668,
+        "direction": "LONG",
+        "risk_adjusted": 47,
+        "probability": 66.5,
+        "expected_r": 3.38,
+        "components": {
+          "trend": 0.113,
+          "momentum": 0.508,
+          "volatility": 0.255,
+          "volume": 1.0
+        },
+        "price": 0.27691,
+        "atr": 0.00141
+      }
+    ],
+    "top_short": [
+      {
+        "symbol": "LINK/USDT",
+        "persistence": 234,
+        "age_minutes": 13674,
+        "direction": "SHORT",
+        "risk_adjusted": 86,
+        "probability": 80.1,
+        "expected_r": 4.94,
+        "components": {
+          "trend": 0.598,
+          "momentum": 0.825,
+          "volatility": 0.997,
+          "volume": 1.0
+        },
+        "price": 6.802,
+        "atr": 0.13642857
+      },
+      {
+        "symbol": "CHZ/USDT",
+        "persistence": 234,
+        "age_minutes": 13674,
+        "direction": "SHORT",
+        "risk_adjusted": 86,
+        "probability": 80.1,
+        "expected_r": 4.94,
+        "components": {
+          "trend": 0.753,
+          "momentum": 0.87,
+          "volatility": 0.969,
+          "volume": 0.844
+        },
+        "price": 0.006415,
+        "atr": 0.00012435714
+      },
+      {
+        "symbol": "BTC/USDT",
+        "persistence": 43,
+        "age_minutes": 2590,
+        "direction": "SHORT",
+        "risk_adjusted": 85,
+        "probability": 79.8,
+        "expected_r": 4.9,
+        "components": {
+          "trend": 0.462,
+          "momentum": 0.953,
+          "volatility": 0.974,
+          "volume": 1.0
+        },
+        "price": 44137.2,
+        "atr": 859.75714
+      },
+      {
+        "symbol": "DOGE/USDT",
+        "persistence": 43,
+        "age_minutes": 2590,
+        "direction": "SHORT",
+        "risk_adjusted": 85,
+        "probability": 79.8,
+        "expected_r": 4.9,
+        "components": {
+          "trend": 0.479,
+          "momentum": 0.928,
+          "volatility": 0.998,
+          "volume": 1.0
+        },
+        "price": 0.04443,
+        "atr": 0.00088714286
+      },
+      {
+        "symbol": "SUI/USDT",
+        "persistence": 134,
+        "age_minutes": 7893,
+        "direction": "SHORT",
+        "risk_adjusted": 85,
+        "probability": 79.8,
+        "expected_r": 4.9,
+        "components": {
+          "trend": 0.439,
+          "momentum": 0.994,
+          "volatility": 0.985,
+          "volume": 1.0
+        },
+        "price": 0.5359,
+        "atr": 0.010557143
+      },
+      {
+        "symbol": "ZEN/USDT",
+        "persistence": 291,
+        "age_minutes": 17014,
+        "direction": "SHORT",
+        "risk_adjusted": 85,
+        "probability": 79.8,
+        "expected_r": 4.9,
+        "components": {
+          "trend": 0.56,
+          "momentum": 0.892,
+          "volatility": 0.932,
+          "volume": 1.0
+        },
+        "price": 2.965,
+        "atr": 0.063357143
+      },
+      {
+        "symbol": "ATOM/USDT",
+        "persistence": 190,
+        "age_minutes": 11224,
+        "direction": "SHORT",
+        "risk_adjusted": 84,
+        "probability": 79.4,
+        "expected_r": 4.86,
+        "components": {
+          "trend": 0.567,
+          "momentum": 0.905,
+          "volatility": 0.921,
+          "volume": 0.971
+        },
+        "price": 0.931,
+        "atr": 0.017142857
+      },
+      {
+        "symbol": "ADA/USDT",
+        "persistence": 134,
+        "age_minutes": 7893,
+        "direction": "SHORT",
+        "risk_adjusted": 83,
+        "probability": 79.0,
+        "expected_r": 4.82,
+        "components": {
+          "trend": 0.537,
+          "momentum": 0.889,
+          "volatility": 0.896,
+          "volume": 1.0
+        },
+        "price": 0.1176,
+        "atr": 0.0021071429
+      }
+    ],
+    "best_candidate": {
+      "symbol": "LINK/USDT",
+      "persistence": 234,
+      "age_minutes": 13674,
+      "direction": "SHORT",
+      "risk_adjusted": 86,
+      "probability": 80.1,
+      "expected_r": 4.94,
+      "components": {
+        "trend": 0.598,
+        "momentum": 0.825,
+        "volatility": 0.997,
+        "volume": 1.0
+      },
+      "price": 6.802,
+      "atr": 0.13642857
+    },
+    "deep_analysis": {
+      "structure": {
+        "resistance": [
+          9.719,
+          9.559,
+          9.458
+        ],
+        "support": [
+          7.1,
+          6.907,
+          6.865
+        ]
+      },
+      "fibonacci": {
+        "swing_high": 9.458,
+        "swing_low": 6.738,
+        "retracement": {
+          "0.236": 8.81608,
+          "0.382": 8.41896,
+          "0.5": 8.098,
+          "0.618": 7.77704,
+          "0.786": 7.32008
+        },
+        "extension": {
+          "1.272": 10.19784,
+          "1.618": 11.13896,
+          "2.0": 12.178
+        }
+      },
+      "plan": {
+        "entry": 6.8702143,
+        "sl": 7.0066429,
+        "signal_price": 6.802,
+        "tp1": 6.7337857,
+        "tp2": 6.2562857,
+        "expected_r": 4.5
+      },
+      "liquidity": {
+        "bids": [
+          {
+            "price": 6.775,
+            "amount": 5552.04
+          },
+          {
+            "price": 6.77,
+            "amount": 5324.12
+          },
+          {
+            "price": 6.742,
+            "amount": 4317.67
+          }
+        ],
+        "asks": [
+          {
+            "price": 6.818,
+            "amount": 4888.1
+          },
+          {
+            "price": 6.84,
+            "amount": 4340.54
+          },
+          {
+            "price": 6.826,
+            "amount": 4212.0
+          }
+        ]
+      },
+      "indicators": {
+        "emas": {
+          "ema9": 7.026141679486852,
+          "ema20": 7.124401301371265,
+          "ema50": 7.347630784087523,
+          "ema100": 7.786593737943652,
+          "ema200": 8.54799378274878
+        },
+        "vwap": 7.821620067665741,
+        "volume_profile": {
+          "poc": 9.16354167,
+          "vah": 11.27270833,
+          "val": 8.10895833,
+          "value_area_pct": 71.2
+        },
+        "supertrend": {
+          "direction": "BEARISH",
+          "level": 7.25401284
+        },
+        "macd": {
+          "macd": -0.09938188,
+          "signal": -0.06501894,
+          "histogram": -0.03436294,
+          "bullish": false
+        },
+        "price": 6.802,
         "price_vs_value_area": "SUB VAL"
       }
     },
