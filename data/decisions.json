@@ -1,4 +1,23 @@
 {
-  "scan_time": "2026-12-16 15:17 UTC",
-  "decisions": {}
+  "scan_time": "2026-12-16 16:17 UTC",
+  "decisions": {
+    "TRX/USDT": {
+      "action": "SKIP",
+      "mode": "ASTEAPTA_CORECTIA",
+      "reason": "Elliott contrazice planul LONG (Primary Developing Motive W5 FORMING BULLISH 60%: impulsul pare complet - W5 a atins 0.28312, iar pretul a retras 59% din ea; urmeaza corectia A-B-C). Filtrul ramane activ prin histerezis - efectul nu e distinct de zero (auto-diagnostic, ultimele 3000 planuri (2802 backtest, 198 live): contra Elliott -0.107R, fara conflict -0.056R, diferenta +0.051R (IC95 pe blocuri de timp -0.148..+0.235)). Nivel urmarit pentru intrare: ~0.272531.",
+      "calibrated_prob": 29.7,
+      "agent_prob": 0.2132,
+      "elliott_bias": -0.1367,
+      "next_entry": 0.27253108000000004
+    },
+    "ICP/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 43.9,
+      "agent_prob": 0.4818,
+      "elliott_bias": 0.5461,
+      "next_entry": null
+    }
+  }
 }
