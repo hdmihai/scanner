@@ -1,40 +1,40 @@
 {
   "model": {
     "weights": {
-      "trend": -0.033415,
-      "momentum": -0.002638,
-      "volatility": -0.303134,
-      "volume": -0.15864,
+      "trend": -0.030972,
+      "momentum": 0.000217,
+      "volatility": -0.305043,
+      "volume": -0.15889,
       "persistence_n": 0.0,
-      "ev_ema_fast": -0.065022,
-      "ev_ema_stack": 0.259406,
-      "ev_supertrend": -0.03271,
-      "ev_macd": 0.177129,
-      "ev_vwap": 0.192282,
-      "ev_poc": 0.008525,
-      "ev_value_area": 0.019408,
-      "ev_rsi": -0.155038,
+      "ev_ema_fast": -0.062487,
+      "ev_ema_stack": 0.259529,
+      "ev_supertrend": -0.02746,
+      "ev_macd": 0.179991,
+      "ev_vwap": 0.19279,
+      "ev_poc": 0.008504,
+      "ev_value_area": 0.021471,
+      "ev_rsi": -0.154531,
       "ev_volume": 0.0,
       "ev_volatility": 0.0,
       "ev_order_flow": 0.0,
       "ev_book_imbalance": 0.0,
       "ev_liq_magnet": 0.0,
-      "ev_ichimoku": 0.03311,
-      "ev_ma_cross": 0.211202,
-      "ev_regime": 0.23366,
-      "ev_mtf_align": -0.111258,
-      "ev_elliott": 0.010417,
-      "ev_liq_struct": -0.026967,
-      "ev_liq_sweep": -0.016299,
-      "ev_altseason": -0.028664,
-      "ev_analyst": 0.053237,
-      "ev_fusion": 0.04144,
+      "ev_ichimoku": 0.036233,
+      "ev_ma_cross": 0.211333,
+      "ev_regime": 0.236839,
+      "ev_mtf_align": -0.110176,
+      "ev_elliott": 0.010019,
+      "ev_liq_struct": -0.028509,
+      "ev_liq_sweep": -0.014624,
+      "ev_altseason": -0.028591,
+      "ev_analyst": 0.050523,
+      "ev_fusion": 0.043017,
       "ob_imbalance": -8.9e-05,
       "funding_z": 0.0,
       "oi_change": -4.8e-05,
-      "liq_change": 0.163863
+      "liq_change": 0.167423
     },
-    "bias": -1.034056
+    "bias": -1.034024
   },
   "samples_trained": 21309,
   "last_trained_scan_ts": 0.0,
@@ -14611,11 +14611,6 @@
       -1.062
     ],
     [
-      0.2977,
-      1.0,
-      0.503
-    ],
-    [
       0.3533,
       0.0,
       -1.036
@@ -15059,6 +15054,11 @@
       0.5708,
       0.0,
       -1.033
+    ],
+    [
+      0.4488,
+      1.0,
+      0.471
     ]
   ],
   "recent": [
@@ -15172,7 +15172,6 @@
     1,
     1,
     1,
-    0,
     1,
     1,
     1,
@@ -15261,6 +15260,7 @@
     0,
     0,
     1,
+    0,
     0
   ],
   "recent_baseline": [
@@ -15374,7 +15374,6 @@
     0,
     0,
     0,
-    1,
     0,
     0,
     0,
@@ -15463,7 +15462,8 @@
     1,
     1,
     0,
-    0
+    0,
+    1
   ],
   "curve": [
     {
@@ -20558,7 +20558,7 @@
       "n": 21225,
       "agent": 66.37,
       "baseline": 32.5,
-      "agent_recent": 76.5
+      "agent_recent": 77.0
     },
     {
       "n": 21250,
@@ -20569,8 +20569,8 @@
     {
       "n": 21275,
       "agent": 66.38,
-      "baseline": 32.5,
-      "agent_recent": 71.5
+      "baseline": 32.49,
+      "agent_recent": 72.0
     },
     {
       "n": 21300,
@@ -32224,10 +32224,6 @@
       0.0
     ],
     [
-      0.52,
-      1.0
-    ],
-    [
       0.65,
       0.0
     ],
@@ -32582,28 +32578,32 @@
     [
       0.85,
       0.0
+    ],
+    [
+      0.8,
+      1.0
     ]
   ],
-  "last_event_ts": 1797350532.98,
+  "last_event_ts": 1797364800.0,
   "learning_rate": 0.00423,
   "eval_version": "causal-v1",
   "live": {
     "n": 195,
-    "auc": 0.549,
-    "ci_low": 0.43,
-    "ci_high": 0.668,
+    "auc": 0.558,
+    "ci_low": 0.439,
+    "ci_high": 0.682,
     "avg_r": -0.388
   },
-  "status_reason": "AUC live 0.549 (IC95 0.43-0.668) pe 195 planuri live nu e peste hazard - filtrul nu se aplica",
-  "days_covered": 3226.83,
+  "status_reason": "AUC live 0.558 (IC95 0.439-0.682) pe 195 planuri live nu e peste hazard - filtrul nu se aplica",
+  "days_covered": 3227.0,
   "balanced_agent": 66.38428662372566,
   "balanced_baseline": 32.49133558741117,
   "balanced_directions": [
     "LONG",
     "SHORT"
   ],
-  "auc": 0.5954449899594448,
-  "auc_score_baseline": 0.5523096378989079,
+  "auc": 0.595917547498754,
+  "auc_score_baseline": 0.5528124411888182,
   "agent_superior": true,
   "majority_baseline": 68.73333333333333,
   "learning_status": "STALLED",
