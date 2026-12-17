@@ -24,18 +24,20 @@
     }
   },
   "rebuild_removed_live": [],
-  "when": "2026-12-17 03:21 UTC",
-  "ts": 1797477691.8099086,
-  "checked": 28162,
-  "reevaluated": 314,
-  "live_flagged": 0,
-  "removed_now": 0,
+  "when": "2026-12-17 04:21 UTC",
+  "ts": 1797481300.3923306,
+  "checked": 28164,
+  "reevaluated": 273,
+  "live_flagged": 1,
+  "removed_now": 1,
   "blocked": null,
   "backtest_flagged": 0,
   "backtest_examples": [],
-  "by_reason": {},
+  "by_reason": {
+    "rezultat contrazis de lumanarile reale": 1
+  },
   "pending_live": [],
-  "retrained": false,
+  "retrained": true,
   "epoch": 2,
   "removed": [
     {
@@ -4801,6 +4803,18 @@
       "created_ts": 1795868040.9843578,
       "reason": "rezultat contrazis de lumanarile reale: NO_ENTRY 0.0R in memorie, TP2_HIT 3.128R la reevaluare",
       "removed": "2026-12-16 16:19 UTC"
+    },
+    {
+      "id": 371039,
+      "symbol": "TRX/USDT",
+      "direction": "SHORT",
+      "source": "live",
+      "geometry": "v6-4h-obf",
+      "state": "SL_HIT",
+      "realized_r": 0.387,
+      "created_ts": 1796113241.1090274,
+      "reason": "rezultat contrazis de lumanarile reale: SL_HIT 0.387R in memorie, SL_HIT -1.113R la reevaluare",
+      "removed": "2026-12-17 04:21 UTC"
     }
   ]
 }
