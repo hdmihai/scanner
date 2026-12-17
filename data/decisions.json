@@ -1,12 +1,48 @@
 {
-  "scan_time": "2026-12-17 19:28 UTC",
+  "scan_time": "2026-12-17 20:28 UTC",
   "decisions": {
+    "AVAX/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 39.3,
+      "agent_prob": 0.1671,
+      "elliott_bias": 0.2,
+      "next_entry": null
+    },
+    "DOT/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 29.7,
+      "agent_prob": 0.1826,
+      "elliott_bias": 0.2,
+      "next_entry": null
+    },
+    "ALGO/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 29.7,
+      "agent_prob": 0.3267,
+      "elliott_bias": 0.4723,
+      "next_entry": null
+    },
+    "ATOM/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 39.3,
+      "agent_prob": 0.2595,
+      "elliott_bias": 0.4,
+      "next_entry": null
+    },
     "NEAR/USDT": {
       "action": "SKIP",
       "mode": "ASTEAPTA_CORECTIA",
-      "reason": "Elliott contrazice planul SHORT (Primary Motive W5 BEARISH 75%: impulsul pare complet - W5 a atins 2.12, iar pretul a retras 69% din ea; urmeaza corectia A-B-C). Filtrul ramane activ prin histerezis - efectul nu e distinct de zero (auto-diagnostic, ultimele 3000 planuri (2789 backtest, 211 live): contra Elliott -0.125R, fara conflict -0.070R, diferenta +0.055R (IC95 pe blocuri de timp -0.141..+0.239)). Nivel urmarit pentru intrare: ~2.47534.",
+      "reason": "Elliott contrazice planul SHORT (Primary Motive W5 BEARISH 75%: impulsul pare complet - W5 a atins 2.12, iar pretul a retras 78% din ea; urmeaza corectia A-B-C). Filtrul ramane activ prin histerezis - efectul nu e distinct de zero (auto-diagnostic, ultimele 3000 planuri (2789 backtest, 211 live): contra Elliott -0.125R, fara conflict -0.070R, diferenta +0.055R (IC95 pe blocuri de timp -0.141..+0.239)). Nivel urmarit pentru intrare: ~2.47534.",
       "calibrated_prob": 29.7,
-      "agent_prob": 0.3109,
+      "agent_prob": 0.299,
       "elliott_bias": -0.2765,
       "next_entry": 2.475340732
     }
