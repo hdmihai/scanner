@@ -1,50 +1,50 @@
 {
   "model": {
     "weights": {
-      "trend": -0.033883,
-      "momentum": -0.010546,
-      "volatility": -0.316521,
-      "volume": -0.177036,
+      "trend": -0.035495,
+      "momentum": -0.01206,
+      "volatility": -0.321986,
+      "volume": -0.182721,
       "persistence_n": 0.0,
-      "ev_ema_fast": -0.06802,
-      "ev_ema_stack": 0.24177,
-      "ev_supertrend": -0.034288,
-      "ev_macd": 0.170345,
-      "ev_vwap": 0.179786,
-      "ev_poc": -0.006337,
-      "ev_value_area": 0.01599,
-      "ev_rsi": -0.156179,
+      "ev_ema_fast": -0.067552,
+      "ev_ema_stack": 0.234778,
+      "ev_supertrend": -0.030482,
+      "ev_macd": 0.172958,
+      "ev_vwap": 0.17504,
+      "ev_poc": -0.009096,
+      "ev_value_area": 0.015227,
+      "ev_rsi": -0.156956,
       "ev_volume": 0.0,
       "ev_volatility": 0.0,
       "ev_order_flow": 0.0,
       "ev_book_imbalance": 0.0,
       "ev_liq_magnet": 0.0,
-      "ev_ichimoku": 0.028544,
-      "ev_ma_cross": 0.194633,
-      "ev_regime": 0.232734,
-      "ev_mtf_align": -0.124464,
-      "ev_elliott": 0.020086,
-      "ev_liq_struct": -0.026626,
-      "ev_liq_sweep": -0.023092,
-      "ev_altseason": -0.0427,
-      "ev_analyst": 0.047931,
-      "ev_fusion": 0.02822,
+      "ev_ichimoku": 0.029317,
+      "ev_ma_cross": 0.187654,
+      "ev_regime": 0.230854,
+      "ev_mtf_align": -0.130053,
+      "ev_elliott": 0.020806,
+      "ev_liq_struct": -0.029128,
+      "ev_liq_sweep": -0.022839,
+      "ev_altseason": -0.048031,
+      "ev_analyst": 0.046238,
+      "ev_fusion": 0.024382,
       "ob_imbalance": -8.9e-05,
       "funding_z": 0.0,
       "oi_change": -4.8e-05,
-      "liq_change": 0.021845
+      "liq_change": -0.271031
     },
-    "bias": -1.047334
+    "bias": -1.054349
   },
-  "samples_trained": 21317,
+  "samples_trained": 21318,
   "last_trained_scan_ts": 0.0,
   "agent": {
-    "correct": 14147,
-    "total": 21317
+    "correct": 14148,
+    "total": 21318
   },
   "baseline": {
-    "correct": 6929,
-    "total": 21317
+    "correct": 6928,
+    "total": 21318
   },
   "by_direction": {
     "LONG": {
@@ -53,18 +53,13 @@
       "total": 10322
     },
     "SHORT": {
-      "agent": 7236,
-      "baseline": 3612,
-      "total": 10995
+      "agent": 7237,
+      "baseline": 3611,
+      "total": 10996
     }
   },
   "first_scan_ts": 1518552000.0,
   "pairs": [
-    [
-      0.2858,
-      1.0,
-      3.651
-    ],
     [
       0.28658,
       1.0,
@@ -14471,11 +14466,6 @@
       -1.033
     ],
     [
-      0.4012,
-      0.0,
-      -1.035
-    ],
-    [
       0.4396,
       0.0,
       -1.036
@@ -14609,11 +14599,6 @@
       0.1508,
       0.0,
       -1.045
-    ],
-    [
-      0.2765,
-      1.0,
-      0.768
     ],
     [
       0.1447,
@@ -15059,6 +15044,21 @@
       0.1671,
       0.0,
       -1.045
+    ],
+    [
+      0.2663,
+      0.0,
+      -1.036
+    ],
+    [
+      0.6869,
+      0.0,
+      -1.038
+    ],
+    [
+      0.3223,
+      0.0,
+      -1.04
     ]
   ],
   "recent": [
@@ -15066,7 +15066,6 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     1,
@@ -15148,7 +15147,6 @@
     1,
     1,
     1,
-    1,
     0,
     1,
     1,
@@ -15172,7 +15170,6 @@
     1,
     1,
     1,
-    0,
     1,
     0,
     0,
@@ -15260,6 +15257,9 @@
     1,
     1,
     0,
+    0,
+    1,
+    1,
     0,
     1
   ],
@@ -15268,7 +15268,6 @@
     1,
     1,
     1,
-    1,
     0,
     1,
     0,
@@ -15350,7 +15349,6 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     0,
@@ -15374,7 +15372,6 @@
     0,
     0,
     0,
-    1,
     0,
     1,
     1,
@@ -15463,6 +15460,9 @@
     0,
     1,
     1,
+    0,
+    0,
+    0,
     0
   ],
   "curve": [
@@ -20562,9 +20562,9 @@
     },
     {
       "n": 21250,
-      "agent": 66.37,
+      "agent": 66.38,
       "baseline": 32.51,
-      "agent_recent": 74.5
+      "agent_recent": 75.0
     },
     {
       "n": 21275,
@@ -20574,19 +20574,15 @@
     },
     {
       "n": 21300,
-      "agent": 66.35,
+      "agent": 66.36,
       "baseline": 32.52,
-      "agent_recent": 67.0
+      "agent_recent": 67.5
     }
   ],
   "status": "SHADOW",
   "source": "plans-v6-4h",
   "feature_version": "f8",
   "score_pairs": [
-    [
-      0.5,
-      1.0
-    ],
     [
       0.24,
       1.0
@@ -32112,10 +32108,6 @@
       0.0
     ],
     [
-      0.65,
-      0.0
-    ],
-    [
       0.71,
       0.0
     ],
@@ -32222,10 +32214,6 @@
     [
       0.39,
       0.0
-    ],
-    [
-      0.56,
-      1.0
     ],
     [
       0.42,
@@ -32582,33 +32570,45 @@
     [
       0.68,
       0.0
+    ],
+    [
+      0.47,
+      0.0
+    ],
+    [
+      0.58,
+      0.0
+    ],
+    [
+      0.46,
+      0.0
     ]
   ],
-  "last_event_ts": 1797595200.0,
+  "last_event_ts": 1797609600.0,
   "learning_rate": 0.00423,
   "eval_version": "causal-v1",
   "live": {
-    "n": 203,
-    "auc": 0.537,
-    "ci_low": 0.428,
-    "ci_high": 0.664,
-    "avg_r": -0.33
+    "n": 204,
+    "auc": 0.54,
+    "ci_low": 0.429,
+    "ci_high": 0.67,
+    "avg_r": -0.342
   },
-  "status_reason": "AUC live 0.537 (IC95 0.428-0.664) pe 203 planuri live nu e peste hazard - filtrul nu se aplica",
-  "days_covered": 3229.67,
-  "balanced_agent": 66.38290563632745,
-  "balanced_baseline": 32.49327057559675,
+  "status_reason": "AUC live 0.54 (IC95 0.429-0.67) pe 204 planuri live nu e peste hazard - filtrul nu se aplica",
+  "days_covered": 3229.83,
+  "balanced_agent": 66.38446021378262,
+  "balanced_baseline": 32.487229683634055,
   "balanced_directions": [
     "LONG",
     "SHORT"
   ],
-  "auc": 0.5946964756012721,
-  "auc_score_baseline": 0.549442415358113,
+  "auc": 0.5950535435551843,
+  "auc_score_baseline": 0.5497216066797813,
   "agent_superior": true,
-  "majority_baseline": 68.8,
+  "majority_baseline": 68.86666666666666,
   "learning_status": "STALLED",
   "stalled_days": 67,
-  "predicted_positive_rate": 5.733333333333333,
+  "predicted_positive_rate": 5.766666666666667,
   "skew": {
     "ev_ema_fast": [
       100,
@@ -32663,7 +32663,7 @@
       35
     ],
     "ev_ichimoku": [
-      80,
+      79,
       74
     ],
     "ev_ma_cross": [
@@ -32679,7 +32679,7 @@
       83
     ],
     "ev_elliott": [
-      71,
+      72,
       76
     ],
     "ev_liq_struct": [
@@ -32695,7 +32695,7 @@
       100
     ],
     "ev_analyst": [
-      45,
+      44,
       61
     ],
     "ev_fusion": [
