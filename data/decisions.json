@@ -1,13 +1,31 @@
 {
-  "scan_time": "2026-12-18 07:26 UTC",
+  "scan_time": "2026-12-18 08:04 UTC",
   "decisions": {
-    "SOL/USDT": {
+    "AXS/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 29.7,
+      "agent_prob": 0.1621,
+      "elliott_bias": 0.6148,
+      "next_entry": null
+    },
+    "DASH/USDT": {
       "action": "SKIP",
       "mode": "ASTEAPTA_CORECTIA",
-      "reason": "Elliott contrazice planul SHORT (Primary Motive W5 BEARISH 66%: impulsul pare complet - W5 a atins 52.97, iar pretul a retras 69% din ea; urmeaza corectia A-B-C). Filtrul ramane activ prin histerezis - efectul nu e distinct de zero (auto-diagnostic, ultimele 3000 planuri (2789 backtest, 211 live): contra Elliott -0.124R, fara conflict -0.068R, diferenta +0.056R (IC95 pe blocuri de timp -0.142..+0.243)). Nivel urmarit pentru intrare: ~57.3671.",
+      "reason": "Elliott contrazice planul SHORT (Primary Motive W4 BEARISH 65%: unda 4 corectiva - continuarea (W5) e asteptata dupa ea). Filtrul ramane activ prin histerezis - efectul nu e distinct de zero (auto-diagnostic, ultimele 3000 planuri (2789 backtest, 211 live): contra Elliott -0.124R, fara conflict -0.068R, diferenta +0.056R (IC95 pe blocuri de timp -0.142..+0.243)).",
       "calibrated_prob": 29.7,
-      "agent_prob": 0.3173,
-      "elliott_bias": -0.4996,
+      "agent_prob": 0.2915,
+      "elliott_bias": -0.1369,
+      "next_entry": null
+    },
+    "SOL/USDT": {
+      "action": "ISSUE",
+      "mode": "EXPLORARE_ELLIOTT",
+      "reason": "Elliott contrazice planul SHORT (Primary Motive W5 BEARISH 60%: impulsul pare complet - W5 a atins 52.97, iar pretul a retras 72% din ea; urmeaza corectia A-B-C). Emis pentru explorare, ca efectul sa ramana masurat.",
+      "calibrated_prob": 29.7,
+      "agent_prob": 0.3223,
+      "elliott_bias": -0.501,
       "next_entry": 57.36708432
     }
   }
