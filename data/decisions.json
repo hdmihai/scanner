@@ -1,30 +1,12 @@
 {
-  "scan_time": "2026-12-20 08:59 UTC",
+  "scan_time": "2026-12-20 10:39 UTC",
   "decisions": {
-    "ADA/USDT": {
-      "action": "ISSUE",
-      "mode": "EXPLORARE_ELLIOTT",
-      "reason": "Elliott contrazice planul LONG (Primary Harmonic D BULLISH 68%: scenariul s-a realizat - toate tintele atinse; potential ramas redus). Emis pentru explorare, ca efectul sa ramana masurat.",
-      "calibrated_prob": 29.6,
-      "agent_prob": 0.1457,
-      "elliott_bias": -0.1164,
-      "next_entry": null
-    },
-    "ETH/USDT": {
-      "action": "ISSUE",
-      "mode": "POARTA_DEZACTIVATA",
-      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
-      "calibrated_prob": 29.6,
-      "agent_prob": 0.1772,
-      "elliott_bias": 0.1446,
-      "next_entry": 1455.1070979399997
-    },
     "ATOM/USDT": {
       "action": "SKIP",
       "mode": "ASTEAPTA_CORECTIA",
       "reason": "Elliott contrazice planul SHORT (Primary Developing Harmonic D FORMING BULLISH 63%: D inca nu a ajuns in zona PRZ). Filtrul ramane activ prin histerezis - efectul nu e distinct de zero (auto-diagnostic, ultimele 3000 planuri (2797 backtest, 203 live): contra Elliott -0.124R, fara conflict -0.057R, diferenta +0.067R (IC95 pe blocuri de timp -0.123..+0.246)).",
       "calibrated_prob": 28.7,
-      "agent_prob": 0.248,
+      "agent_prob": 0.2481,
       "elliott_bias": -0.2121,
       "next_entry": null
     }
