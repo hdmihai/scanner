@@ -1,49 +1,49 @@
 {
   "model": {
     "weights": {
-      "trend": -0.036659,
-      "momentum": -0.015428,
-      "volatility": -0.327249,
-      "volume": -0.185645,
+      "trend": -0.037624,
+      "momentum": -0.016035,
+      "volatility": -0.327265,
+      "volume": -0.188198,
       "persistence_n": 0.0,
-      "ev_ema_fast": -0.069626,
-      "ev_ema_stack": 0.231006,
-      "ev_supertrend": -0.037064,
-      "ev_macd": 0.171172,
-      "ev_vwap": 0.170432,
-      "ev_poc": -0.010243,
-      "ev_value_area": 0.018052,
-      "ev_rsi": -0.159155,
+      "ev_ema_fast": -0.070045,
+      "ev_ema_stack": 0.22874,
+      "ev_supertrend": -0.038006,
+      "ev_macd": 0.171191,
+      "ev_vwap": 0.168187,
+      "ev_poc": -0.012544,
+      "ev_value_area": 0.016259,
+      "ev_rsi": -0.160284,
       "ev_volume": 0.0,
       "ev_volatility": 0.0,
       "ev_order_flow": 0.0,
       "ev_book_imbalance": 0.0,
       "ev_liq_magnet": 0.0,
-      "ev_ichimoku": 0.02218,
-      "ev_ma_cross": 0.184687,
-      "ev_regime": 0.227857,
-      "ev_mtf_align": -0.134105,
-      "ev_elliott": 0.020104,
-      "ev_liq_struct": -0.032072,
-      "ev_liq_sweep": -0.022663,
-      "ev_altseason": -0.049897,
-      "ev_analyst": 0.049418,
-      "ev_fusion": 0.019423,
+      "ev_ichimoku": 0.020826,
+      "ev_ma_cross": 0.182313,
+      "ev_regime": 0.226837,
+      "ev_mtf_align": -0.136003,
+      "ev_elliott": 0.020793,
+      "ev_liq_struct": -0.034001,
+      "ev_liq_sweep": -0.022098,
+      "ev_altseason": -0.051823,
+      "ev_analyst": 0.049782,
+      "ev_fusion": 0.017914,
       "ob_imbalance": -8.9e-05,
       "funding_z": 0.0,
       "oi_change": -4.8e-05,
-      "liq_change": -0.266026
+      "liq_change": -0.2725
     },
-    "bias": -1.061761
+    "bias": -1.06392
   },
   "samples_trained": 21317,
   "last_trained_scan_ts": 0.0,
   "agent": {
-    "correct": 14151,
+    "correct": 14152,
     "total": 21317
   },
   "baseline": {
-    "correct": 6926,
+    "correct": 6925,
     "total": 21317
   },
   "by_direction": {
@@ -53,8 +53,8 @@
       "total": 10325
     },
     "SHORT": {
-      "agent": 7237,
-      "baseline": 3609,
+      "agent": 7238,
+      "baseline": 3608,
       "total": 10992
     }
   },
@@ -14631,11 +14631,6 @@
       2.721
     ],
     [
-      0.2907,
-      1.0,
-      2.922
-    ],
-    [
       0.1122,
       0.0,
       -1.018
@@ -15059,6 +15054,11 @@
       0.1554,
       0.0,
       -1.05
+    ],
+    [
+      0.3534,
+      0.0,
+      -1.027
     ]
   ],
   "recent": [
@@ -15176,7 +15176,6 @@
     0,
     0,
     0,
-    0,
     1,
     0,
     1,
@@ -15252,6 +15251,7 @@
     1,
     1,
     0,
+    1,
     1,
     1,
     1,
@@ -15378,7 +15378,6 @@
     1,
     1,
     1,
-    1,
     0,
     1,
     0,
@@ -15451,6 +15450,7 @@
     0,
     1,
     1,
+    0,
     0,
     0,
     0,
@@ -20564,7 +20564,7 @@
       "n": 21250,
       "agent": 66.39,
       "baseline": 32.5,
-      "agent_recent": 76.0
+      "agent_recent": 76.5
     },
     {
       "n": 21275,
@@ -20574,9 +20574,9 @@
     },
     {
       "n": 21300,
-      "agent": 66.37,
-      "baseline": 32.51,
-      "agent_recent": 69.0
+      "agent": 66.38,
+      "baseline": 32.5,
+      "agent_recent": 69.5
     }
   ],
   "status": "SHADOW",
@@ -32240,10 +32240,6 @@
       1.0
     ],
     [
-      0.53,
-      1.0
-    ],
-    [
       0.43,
       0.0
     ],
@@ -32582,30 +32578,34 @@
     [
       0.56,
       0.0
+    ],
+    [
+      0.56,
+      0.0
     ]
   ],
-  "last_event_ts": 1797728258.597,
+  "last_event_ts": 1797768000.0,
   "learning_rate": 0.00423,
   "eval_version": "causal-v1",
   "live": {
     "n": 203,
-    "auc": 0.567,
-    "ci_low": 0.458,
+    "auc": 0.569,
+    "ci_low": 0.461,
     "ci_high": 0.696,
-    "avg_r": -0.379
+    "avg_r": -0.399
   },
-  "status_reason": "AUC live 0.567 (IC95 0.458-0.696) pe 203 planuri live nu e peste hazard - filtrul nu se aplica",
-  "days_covered": 3231.33,
-  "balanced_agent": 66.40123611801319,
-  "balanced_baseline": 32.47943871131459,
+  "status_reason": "AUC live 0.569 (IC95 0.461-0.696) pe 203 planuri live nu e peste hazard - filtrul nu se aplica",
+  "days_covered": 3231.67,
+  "balanced_agent": 66.40578488074974,
+  "balanced_baseline": 32.47488994857805,
   "balanced_directions": [
     "LONG",
     "SHORT"
   ],
-  "auc": 0.5969810387392138,
-  "auc_score_baseline": 0.5503608742703567,
+  "auc": 0.5970796564863317,
+  "auc_score_baseline": 0.550345651289629,
   "agent_superior": true,
-  "majority_baseline": 68.9,
+  "majority_baseline": 68.93333333333334,
   "learning_status": "STALLED",
   "stalled_days": 69,
   "predicted_positive_rate": 5.7,
