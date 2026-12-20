@@ -24,18 +24,20 @@
     }
   },
   "rebuild_removed_live": [],
-  "when": "2026-12-20 19:18 UTC",
-  "ts": 1797794311.5766308,
-  "checked": 28172,
-  "reevaluated": 319,
-  "live_flagged": 0,
-  "removed_now": 0,
+  "when": "2026-12-20 20:19 UTC",
+  "ts": 1797797988.5411735,
+  "checked": 28174,
+  "reevaluated": 302,
+  "live_flagged": 3,
+  "removed_now": 3,
   "blocked": null,
   "backtest_flagged": 0,
   "backtest_examples": [],
-  "by_reason": {},
+  "by_reason": {
+    "rezultat contrazis de lumanarile reale": 3
+  },
   "pending_live": [],
-  "retrained": false,
+  "retrained": true,
   "epoch": 2,
   "removed": [
     {
@@ -5221,6 +5223,42 @@
       "created_ts": 1796388774.7586033,
       "reason": "rezultat contrazis de lumanarile reale: TP2_HIT 2.922R in memorie, SL_HIT 0.672R la reevaluare",
       "removed": "2026-12-20 16:28 UTC"
+    },
+    {
+      "id": 250197,
+      "symbol": "ALGO/USDT",
+      "direction": "LONG",
+      "source": "live",
+      "geometry": "v6-4h-obf",
+      "state": "SL_HIT",
+      "realized_r": -1.031,
+      "created_ts": 1791119449.9351683,
+      "reason": "rezultat contrazis de lumanarile reale: SL_HIT -1.031R in memorie, SL_HIT 0.639R la reevaluare",
+      "removed": "2026-12-20 20:19 UTC"
+    },
+    {
+      "id": 342754,
+      "symbol": "ALGO/USDT",
+      "direction": "LONG",
+      "source": "live",
+      "geometry": "v6-4h-obf",
+      "state": "SL_HIT",
+      "realized_r": -1.03,
+      "created_ts": 1791823685.1081185,
+      "reason": "rezultat contrazis de lumanarile reale: SL_HIT -1.03R in memorie, EXPIRED 2.14R la reevaluare",
+      "removed": "2026-12-20 20:19 UTC"
+    },
+    {
+      "id": 371080,
+      "symbol": "DASH/USDT",
+      "direction": "SHORT",
+      "source": "live",
+      "geometry": "v6-4h-obf",
+      "state": "TP2_HIT",
+      "realized_r": 2.757,
+      "created_ts": 1796329724.8515372,
+      "reason": "rezultat contrazis de lumanarile reale: TP2_HIT 2.757R in memorie, EXPIRED 2.133R la reevaluare",
+      "removed": "2026-12-20 20:19 UTC"
     }
   ]
 }
