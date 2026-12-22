@@ -24,18 +24,20 @@
     }
   },
   "rebuild_removed_live": [],
-  "when": "2026-12-22 11:26 UTC",
-  "ts": 1797938809.3562043,
-  "checked": 28177,
-  "reevaluated": 201,
-  "live_flagged": 0,
-  "removed_now": 0,
+  "when": "2026-12-22 12:29 UTC",
+  "ts": 1797942547.9808953,
+  "checked": 28181,
+  "reevaluated": 244,
+  "live_flagged": 4,
+  "removed_now": 4,
   "blocked": null,
   "backtest_flagged": 0,
   "backtest_examples": [],
-  "by_reason": {},
+  "by_reason": {
+    "rezultat contrazis de lumanarile reale": 4
+  },
   "pending_live": [],
-  "retrained": false,
+  "retrained": true,
   "epoch": 2,
   "removed": [
     {
@@ -5365,6 +5367,54 @@
       "created_ts": 1796417721.310668,
       "reason": "rezultat contrazis de lumanarile reale: NO_ENTRY 0.0R in memorie, EXPIRED 2.101R la reevaluare",
       "removed": "2026-12-22 04:57 UTC"
+    },
+    {
+      "id": 371089,
+      "symbol": "ALGO/USDT",
+      "direction": "LONG",
+      "source": "live",
+      "geometry": "v6-4h-obf",
+      "state": "TP2_HIT",
+      "realized_r": 3.35,
+      "created_ts": 1796403254.6435845,
+      "reason": "rezultat contrazis de lumanarile reale: TP2_HIT 3.35R in memorie, SL_HIT 1.1R la reevaluare",
+      "removed": "2026-12-22 12:29 UTC"
+    },
+    {
+      "id": 371095,
+      "symbol": "FLOW/USDT",
+      "direction": "SHORT",
+      "source": "live",
+      "geometry": "v6-4h-obf",
+      "state": "NO_ENTRY",
+      "realized_r": 0.0,
+      "created_ts": 1796431895.0384524,
+      "reason": "rezultat contrazis de lumanarile reale: NO_ENTRY 0.0R in memorie, EXPIRED 0.956R la reevaluare",
+      "removed": "2026-12-22 12:29 UTC"
+    },
+    {
+      "id": 371096,
+      "symbol": "AVAX/USDT",
+      "direction": "SHORT",
+      "source": "live",
+      "geometry": "v6-4h-obf",
+      "state": "NO_ENTRY",
+      "realized_r": 0.0,
+      "created_ts": 1796431895.8369536,
+      "reason": "rezultat contrazis de lumanarile reale: NO_ENTRY 0.0R in memorie, SL_HIT -1.019R la reevaluare",
+      "removed": "2026-12-22 12:29 UTC"
+    },
+    {
+      "id": 371113,
+      "symbol": "ALGO/USDT",
+      "direction": "LONG",
+      "source": "live",
+      "geometry": "v6-4h-obf",
+      "state": "SL_HIT",
+      "realized_r": 0.489,
+      "created_ts": 1796501190.4258718,
+      "reason": "rezultat contrazis de lumanarile reale: SL_HIT 0.489R in memorie, SL_HIT -1.011R la reevaluare",
+      "removed": "2026-12-22 12:29 UTC"
     }
   ]
 }
