@@ -1,21 +1,12 @@
 {
-  "scan_time": "2026-12-22 20:15 UTC",
+  "scan_time": "2026-12-22 21:15 UTC",
   "decisions": {
-    "LINK/USDT": {
-      "action": "ISSUE",
-      "mode": "POARTA_DEZACTIVATA",
-      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
-      "calibrated_prob": 29.6,
-      "agent_prob": 0.1349,
-      "elliott_bias": 0.5326,
-      "next_entry": null
-    },
     "ETH/USDT": {
       "action": "SKIP",
       "mode": "ASTEAPTA_CORECTIA",
-      "reason": "Elliott contrazice planul LONG (Primary Developing Motive W4 FORMING BEARISH 59%: unda 4 corectiva - continuarea (W5) e asteptata dupa ea). Filtrul ramane activ prin histerezis - efectul nu e distinct de zero (auto-diagnostic, ultimele 3000 planuri (2789 backtest, 211 live): contra Elliott -0.134R, fara conflict -0.076R, diferenta +0.057R (IC95 pe blocuri de timp -0.133..+0.239)). Nivel urmarit pentru intrare: ~1410.24.",
+      "reason": "Elliott contrazice planul LONG (Primary Developing Motive W4 FORMING BEARISH 59%: unda 4 corectiva - continuarea (W5) e asteptata dupa ea). Filtrul ramane activ prin histerezis - efectul nu e distinct de zero (auto-diagnostic, ultimele 3000 planuri (2788 backtest, 212 live): contra Elliott -0.135R, fara conflict -0.076R, diferenta +0.059R (IC95 pe blocuri de timp -0.132..+0.240)). Nivel urmarit pentru intrare: ~1410.24.",
       "calibrated_prob": 28.7,
-      "agent_prob": 0.1623,
+      "agent_prob": 0.1631,
       "elliott_bias": -0.4,
       "next_entry": 1410.2371400000002
     }
