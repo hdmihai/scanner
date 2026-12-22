@@ -2,7 +2,7 @@
   "text": "Din 21324 planuri inchise, rata de succes e 32.5%, cu -66.24R cumulat (-0.003R in medie pe plan) si profit factor 1.0. 19 planuri sunt inca deschise. Atentie: 21114 dintre ele sunt din backtest. LIVE, din 2026-09-30: 210 planuri inchise, castig 16.2% (IC 11.8-21.8%), R mediu -0.467R (IC95 -0.689..-0.196R), total -98.09R. Ultimele inchise: #371155 CHZ/USDT +3.63R, #371179 TRX/USDT -1.14R, #371216 LINK/USDT -1.05R. R mediu pe intervalele de scor cu destule date (IC95 pe blocuri de timp) - toate (0-19, 20-39, 40-59, 60-79, 80-99) in marja zgomotului (IC95 al R-ului mediu include zero). Poarta pe aceste cifre e dezactivata (USE_DECISION_GATE=false; dovada walk-forward e in auto-audit): ele se afiseaza, dar nu decid emiterea planurilor. Agentul cu invatare online e in modul SHADOW - invata si isi masoara performanta, dar nu influenteaza inca deciziile (AUC live 0.605 (IC95 0.497-0.723) pe 210 planuri live nu e peste hazard - filtrul nu se aplica). Auto-auditul are 3 imbunatatiri deschise (1 mari, 2 medii, 0 mici); cea mai importanta: Semnalul nu are avantaj masurabil recent. Laboratorul (model invatat din memorie, gbm): stare ACTIV - confirmat live: +0.348R/alegere (IC95 +0.096..+0.594, n=615). Walk-forward +0.073R (IC95 +0.013..+0.128) pe alegere, n=8854; perioada rezervata +0.090R (IC95 -0.018..+0.201); test inainte (live, tot universul): 615 alegeri incheiate, +0.348R (IC95 +0.096..+0.594).",
   "source": "determinist",
   "facts": {
-    "scan_time": "2026-12-22 02:35 UTC",
+    "scan_time": "2026-12-22 03:34 UTC",
     "universe_size": 30,
     "plans_total": 28173,
     "plans_open": 19,
