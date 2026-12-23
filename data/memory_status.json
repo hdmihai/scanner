@@ -18,51 +18,40 @@
    "rows": 5921826
   },
   "candles": {
-   "bytes": 62640221,
+   "bytes": 62668341,
    "coverage": {
     "okx:1d": {
-     "symbols": 505,
-     "with_data": 487
+     "symbols": 509,
+     "with_data": 491
     },
     "okx:4h": {
      "symbols": 509,
      "with_data": 480
     }
    },
-   "max_ts": 1797955200000,
+   "max_ts": 1797984000000,
    "min_ts": 1515628800000,
    "partitions": 18,
-   "rows": 2999778
+   "rows": 3001202
   },
   "lab": {
-   "bytes": 2023473,
+   "bytes": 2034092,
    "coverage": {},
-   "max_ts": 1797955200000,
+   "max_ts": 1797984000000,
    "min_ts": 1792339200000,
    "partitions": 1,
-   "rows": 11706
+   "rows": 11766
   },
   "plans": {
-   "bytes": 3048625,
+   "bytes": 3050028,
    "coverage": {},
-   "max_ts": 1797970498.9571812,
+   "max_ts": 1798000013.2025278,
    "min_ts": 1518552000.0,
    "partitions": 10,
-   "rows": 28182
+   "rows": 28190
   }
  },
  "history": [
-  {
-   "errors": 0,
-   "rows": {
-    "binance": 5812977,
-    "candles": 2894856,
-    "lab": 5972,
-    "plans": 28084
-   },
-   "s": 1249.2,
-   "when": "2026-11-20 21:04 UTC"
-  },
   {
    "errors": 0,
    "rows": {
@@ -711,6 +700,17 @@
    },
    "s": 1074.8,
    "when": "2026-12-22 23:51 UTC"
+  },
+  {
+   "errors": 0,
+   "rows": {
+    "binance": 5921826,
+    "candles": 3001202,
+    "lab": 11766,
+    "plans": 28190
+   },
+   "s": 511.1,
+   "when": "2026-12-23 06:41 UTC"
   }
  ],
  "lab": {
@@ -2119,11 +2119,11 @@
    },
    "candles": {
     "1d": {
-     "complete": 478,
-     "covered": 478,
+     "complete": 482,
+     "covered": 482,
      "no_data": 18,
-     "rows_added": 0,
-     "symbols_updated": 0,
+     "rows_added": 482,
+     "symbols_updated": 482,
      "universe": 500
     },
     "4h": {
@@ -2136,45 +2136,40 @@
     }
    },
    "lab": {
-    "chosen": "linear",
-    "examples": 1014661,
-    "seconds": 501.8,
-    "snapshots_added": 60,
-    "state": "CERCETARE"
+    "skipped": "antrenat acum 7 ore (o data pe zi)",
+    "snapshots_added": 60
    },
    "plans": {
     "partitions_written": 1,
-    "plans": 28182
+    "plans": 28190
    },
    "universe": {
-    "liquid": 292,
-    "plans": 194078,
-    "symbols": 454
+    "skipped": "masurat acum 7 ore (o data pe zi)"
    },
    "verdict": {
     "from": "2018-06-10",
-    "obs": 162072,
-    "to": "2026-12-14",
+    "obs": 162132,
+    "to": "2026-12-15",
     "tokens": 248
    }
   },
-  "duration_s": 1074.8,
+  "duration_s": 511.1,
   "errors": [],
-  "finished": "2026-12-22 23:51 UTC",
-  "started": "2026-12-22 23:33 UTC"
+  "finished": "2026-12-23 06:41 UTC",
+  "started": "2026-12-23 06:32 UTC"
  },
  "probe": {
   "binance_vision": {
    "detail": "31 lumanari BTCUSDT 1d ianuarie 2024",
    "ok": true,
-   "s": 0.8
+   "s": 0.7
   },
   "cpu": 4,
   "disk_free_gb": 91.7,
   "exchange": {
    "id": "okx",
    "ok": true,
-   "s": 2.9
+   "s": 2.3
   },
   "ram_gb": 16.4
  },
@@ -2314,21 +2309,21 @@
    "30": {
     "Bearish": {
      "beat": 35.4,
-     "mean": -1.99,
-     "median": -5.85,
-     "n": 70524
+     "mean": -1.98,
+     "median": -5.84,
+     "n": 70565
     },
     "Bullish": {
      "beat": 33.0,
      "mean": -1.65,
      "median": -10.22,
-     "n": 21850
+     "n": 21851
     },
     "Neutru": {
      "beat": 31.1,
      "mean": -3.03,
      "median": -8.72,
-     "n": 68445
+     "n": 68456
     },
     "by_year": {
      "2020": 7.36,
@@ -2351,19 +2346,19 @@
      "beat": 40.5,
      "mean": -0.69,
      "median": -1.73,
-     "n": 71155
+     "n": 71169
     },
     "Bullish": {
      "beat": 39.6,
      "mean": 0.74,
      "median": -3.14,
-     "n": 21902
+     "n": 21903
     },
     "Neutru": {
      "beat": 38.5,
-     "mean": -0.67,
+     "mean": -0.66,
      "median": -2.36,
-     "n": 69015
+     "n": 69060
     },
     "by_year": {
      "2020": 5.55,
@@ -2383,10 +2378,10 @@
    }
   },
   "min_qv": 1000000.0,
-  "obs": 162072,
-  "to": "2026-12-14",
+  "obs": 162132,
+  "to": "2026-12-15",
   "tokens": 248,
-  "when": "2026-12-22 23:35 UTC"
+  "when": "2026-12-23 06:36 UTC"
  },
  "where": "hdmihai/scanner"
 }
