@@ -1,14 +1,77 @@
 {
-  "scan_time": "2026-12-22 23:15 UTC",
+  "scan_time": "2026-12-23 00:16 UTC",
   "decisions": {
     "ETH/USDT": {
       "action": "SKIP",
       "mode": "ASTEAPTA_CORECTIA",
-      "reason": "Elliott contrazice planul LONG (Primary Developing Motive W4 FORMING BEARISH 59%: unda 4 corectiva - continuarea (W5) e asteptata dupa ea). Filtrul ramane activ prin histerezis - efectul nu e distinct de zero (auto-diagnostic, ultimele 3000 planuri (2788 backtest, 212 live): contra Elliott -0.135R, fara conflict -0.076R, diferenta +0.059R (IC95 pe blocuri de timp -0.132..+0.240)). Nivel urmarit pentru intrare: ~1410.24.",
-      "calibrated_prob": 28.7,
-      "agent_prob": 0.1627,
-      "elliott_bias": -0.4,
-      "next_entry": 1410.2371400000002
+      "reason": "Elliott contrazice planul LONG (Primary Motive W4 BULLISH 54%: unda 4 corectiva - continuarea (W5) e asteptata dupa ea). Filtrul ramane activ prin histerezis - efectul nu e distinct de zero (auto-diagnostic, ultimele 3000 planuri (2788 backtest, 212 live): contra Elliott -0.135R, fara conflict -0.076R, diferenta +0.059R (IC95 pe blocuri de timp -0.132..+0.240)).",
+      "calibrated_prob": 29.6,
+      "agent_prob": 0.1214,
+      "elliott_bias": -0.1056,
+      "next_entry": null
+    },
+    "POL/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 39.2,
+      "agent_prob": 0.256,
+      "elliott_bias": 0.4,
+      "next_entry": null
+    },
+    "CHZ/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 39.2,
+      "agent_prob": 0.1764,
+      "elliott_bias": null,
+      "next_entry": null
+    },
+    "MANA/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 39.2,
+      "agent_prob": 0.2981,
+      "elliott_bias": null,
+      "next_entry": null
+    },
+    "NEAR/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 39.2,
+      "agent_prob": 0.2783,
+      "elliott_bias": null,
+      "next_entry": null
+    },
+    "AVAX/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 29.6,
+      "agent_prob": 0.1389,
+      "elliott_bias": null,
+      "next_entry": null
+    },
+    "GRT/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 29.6,
+      "agent_prob": 0.2475,
+      "elliott_bias": 0.4092,
+      "next_entry": null
+    },
+    "ICP/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 29.6,
+      "agent_prob": 0.2406,
+      "elliott_bias": null,
+      "next_entry": null
     }
   }
 }
