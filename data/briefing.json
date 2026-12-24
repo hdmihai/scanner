@@ -1,11 +1,11 @@
 {
-  "text": "Din 21337 planuri inchise, rata de succes e 32.4%, cu -76.35R cumulat (-0.004R in medie pe plan) si profit factor 0.99. 28 planuri sunt inca deschise. Atentie: 21114 dintre ele sunt din backtest. LIVE, din 2026-09-30: 223 planuri inchise, castig 15.7% (IC 11.5-21.0%), R mediu -0.485R (IC95 -0.683..-0.242R), total -108.19R. Ultimele inchise: #371253 CHZ/USDT -1.04R, #371189 FLOW/USDT -1.03R, #371218 BTC/USDT -1.05R. R mediu pe intervalele de scor cu destule date (IC95 pe blocuri de timp) - toate (0-19, 20-39, 40-59, 60-79, 80-99) in marja zgomotului (IC95 al R-ului mediu include zero). Poarta pe aceste cifre e dezactivata (USE_DECISION_GATE=false; dovada walk-forward e in auto-audit): ele se afiseaza, dar nu decid emiterea planurilor. Agentul cu invatare online e in modul SHADOW - invata si isi masoara performanta, dar nu influenteaza inca deciziile (treimea de sus a agentului da -0.117R vs -0.104R pe toate - avantaj -0.013R, sub pragul de +0.05R. Filtrul nu adauga destula valoare.). Auto-auditul are 3 imbunatatiri deschise (1 mari, 2 medii, 0 mici); cea mai importanta: Semnalul nu are avantaj masurabil recent. Laboratorul (model invatat din memorie, linear): stare CERCETARE - walk-forward fara avantaj dovedit: +0.056R/alegere (IC95 -0.003..+0.116, n=9674). Walk-forward +0.056R (IC95 -0.003..+0.116) pe alegere, n=9674; perioada rezervata -0.139R (IC95 -0.279..+0.004); test inainte (live, tot universul): 622 alegeri incheiate, +0.337R (IC95 +0.089..+0.584).",
+  "text": "Din 21337 planuri inchise, rata de succes e 32.4%, cu -76.35R cumulat (-0.004R in medie pe plan) si profit factor 0.99. 29 planuri sunt inca deschise. Atentie: 21114 dintre ele sunt din backtest. LIVE, din 2026-09-30: 223 planuri inchise, castig 15.7% (IC 11.5-21.0%), R mediu -0.485R (IC95 -0.683..-0.242R), total -108.19R. Ultimele inchise: #371253 CHZ/USDT -1.04R, #371189 FLOW/USDT -1.03R, #371218 BTC/USDT -1.05R. R mediu pe intervalele de scor cu destule date (IC95 pe blocuri de timp) - toate (0-19, 20-39, 40-59, 60-79, 80-99) in marja zgomotului (IC95 al R-ului mediu include zero). Poarta pe aceste cifre e dezactivata (USE_DECISION_GATE=false; dovada walk-forward e in auto-audit): ele se afiseaza, dar nu decid emiterea planurilor. Agentul cu invatare online e in modul SHADOW - invata si isi masoara performanta, dar nu influenteaza inca deciziile (treimea de sus a agentului da -0.117R vs -0.104R pe toate - avantaj -0.013R, sub pragul de +0.05R. Filtrul nu adauga destula valoare.). Auto-auditul are 3 imbunatatiri deschise (1 mari, 2 medii, 0 mici); cea mai importanta: Semnalul nu are avantaj masurabil recent. Laboratorul (model invatat din memorie, gbm): stare SHADOW - trece walk-forward si perioada rezervata; asteapta confirmarea live (631/60 alegeri incheiate). Walk-forward +0.064R (IC95 +0.008..+0.123) pe alegere, n=8715; perioada rezervata +0.090R (IC95 -0.022..+0.214); test inainte (live, tot universul): 631 alegeri incheiate, +0.277R (IC95 -0.009..+0.532).",
   "source": "determinist",
   "facts": {
-    "scan_time": "2026-12-23 23:16 UTC",
+    "scan_time": "2026-12-24 00:16 UTC",
     "universe_size": 30,
-    "plans_total": 28197,
-    "plans_open": 28,
+    "plans_total": 28198,
+    "plans_open": 29,
     "plans_closed": 21337,
     "legacy_closed": 0,
     "legacy_total_r": null,
@@ -74,6 +74,12 @@
     ],
     "open_now": [
       {
+        "id": 371272,
+        "symbol": "SEI/USDT",
+        "direction": "LONG",
+        "state": "ASTEAPTA PULLBACK la zona de intrare"
+      },
+      {
         "id": 371271,
         "symbol": "ALGO/USDT",
         "direction": "LONG",
@@ -96,12 +102,6 @@
         "symbol": "ZEC/USDT",
         "direction": "LONG",
         "state": "ASTEAPTA PULLBACK la zona de intrare"
-      },
-      {
-        "id": 371267,
-        "symbol": "XRP/USDT",
-        "direction": "SHORT",
-        "state": "INTRARE ATINSA - pozitie activa"
       }
     ],
     "best_bucket": {
@@ -243,7 +243,7 @@
         }
       },
       "no_entry": 124,
-      "open": 28,
+      "open": 29,
       "recent": [
         {
           "id": 371253,
@@ -324,32 +324,32 @@
       "universe": {
         "symbols": 292,
         "liquid": {
-          "ci_high": 0.0471,
-          "ci_low": -0.0476,
-          "n": 60373,
-          "r": 0.0027,
+          "ci_high": 0.0495,
+          "ci_low": -0.0445,
+          "n": 60392,
+          "r": 0.0024,
           "win": 32.8
         },
         "rest": {
-          "ci_high": 0.0475,
-          "ci_low": -0.0481,
-          "n": 44391,
-          "r": -0.001,
+          "ci_high": 0.05,
+          "ci_low": -0.0485,
+          "n": 44480,
+          "r": -0.0012,
           "win": 32.8
         },
         "recent": {
-          "ci_high": 0.069,
-          "ci_low": -0.164,
-          "n": 7035,
-          "r": -0.055
+          "ci_high": 0.067,
+          "ci_low": -0.168,
+          "n": 7043,
+          "r": -0.057
         },
         "status": "neconcludent",
-        "when": "2026-12-22 23:46 UTC",
+        "when": "2026-12-23 23:50 UTC",
         "rules": 2
       }
     },
     "audit_summary": "Auto-auditul are 3 imbunatatiri deschise (1 mari, 2 medii, 0 mici); cea mai importanta: Semnalul nu are avantaj masurabil recent.",
-    "lab_line": "Laboratorul (model invatat din memorie, linear): stare CERCETARE - walk-forward fara avantaj dovedit: +0.056R/alegere (IC95 -0.003..+0.116, n=9674). Walk-forward +0.056R (IC95 -0.003..+0.116) pe alegere, n=9674; perioada rezervata -0.139R (IC95 -0.279..+0.004); test inainte (live, tot universul): 622 alegeri incheiate, +0.337R (IC95 +0.089..+0.584)."
+    "lab_line": "Laboratorul (model invatat din memorie, gbm): stare SHADOW - trece walk-forward si perioada rezervata; asteapta confirmarea live (631/60 alegeri incheiate). Walk-forward +0.064R (IC95 +0.008..+0.123) pe alegere, n=8715; perioada rezervata +0.090R (IC95 -0.022..+0.214); test inainte (live, tot universul): 631 alegeri incheiate, +0.277R (IC95 -0.009..+0.532)."
   },
   "sections": {
     "real": [
@@ -358,13 +358,13 @@
       "Real vs simulat: pe aceeasi perioada (2026-09-30 - 2026-10-16, 167 planuri simulate) -0.878R/plan (IC95 -1.304..-0.566), SEMNIFICATIV sub simulare; fata de tot istoricul simulat -0.487R/plan (IC95 -0.659..-0.185), SEMNIFICATIV sub simulare.",
       "Agentul pe date reale: AUC 0.636 (IC 0.533-0.748) pe 223/100 planuri necesare confirmarii.",
       "Ultimele inchise live: #371253 CHZ/USDT -1.04R, #371189 FLOW/USDT -1.03R, #371218 BTC/USDT -1.05R.",
-      "Deschise acum: 28; anulate fara intrare (pretul nu a revenit): 124."
+      "Deschise acum: 29; anulate fara intrare (pretul nu a revenit): 124."
     ],
     "simulated": [
       "Backtest 2018-02-13-azi (regenerat 2026-10-11 20:52 UTC): 21114 planuri inchise, castig 32.6%, R mediu +0.002R, total +31.85R, profit factor 1.0.",
       "Ultimele 12 luni simulate: -0.055R/plan (IC95 -0.177..+0.071) pe 3752 planuri - nu e distinct de zero.",
       "Calibrare (dominata de backtest): R mediu pe intervalele de scor cu destule date (IC95 pe blocuri de timp) - toate (0-19, 20-39, 40-59, 60-79, 80-99) in marja zgomotului (IC95 al R-ului mediu include zero).",
-      "Pe tot universul bursei (292 simboluri lichide, aceeasi strategie): +0.003R/plan (IC95 -0.048..+0.047, n=60373); ultimele 12 luni -0.055R/plan (IC95 -0.164..+0.069).",
+      "Pe tot universul bursei (292 simboluri lichide, aceeasi strategie): +0.002R/plan (IC95 -0.044..+0.050, n=60392); ultimele 12 luni -0.057R/plan (IC95 -0.168..+0.067).",
       "Rol: pre-antrenarea agentului, calibrarea si cercetarea regulilor - nu e rezultat pe piata reala."
     ],
     "agent": "Agentul e in SHADOW: invata, dar nu filtreaza (treimea de sus a agentului da -0.117R vs -0.104R pe toate - avantaj -0.013R, sub pragul de +0.05R. Filtrul nu adauga destula valoare.)."
