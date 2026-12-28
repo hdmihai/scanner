@@ -1,14 +1,32 @@
 {
-  "scan_time": "2026-12-28 07:07 UTC",
+  "scan_time": "2026-12-28 08:07 UTC",
   "decisions": {
-    "FLOW/USDT": {
-      "action": "SKIP",
-      "mode": "ASTEAPTA_CORECTIA",
-      "reason": "Elliott contrazice planul LONG (Primary Developing Motive W3 FORMING BEARISH 52%: unda 3 in formare - faza cea mai puternica a trendului). Filtrul ramane activ prin histerezis - efectul nu e distinct de zero (auto-diagnostic, ultimele 3000 planuri (2760 backtest, 240 live): contra Elliott -0.182R, fara conflict -0.097R, diferenta +0.085R (IC95 pe blocuri de timp -0.091..+0.256)). Nivel urmarit pentru intrare: ~0.0106253.",
-      "calibrated_prob": 28.8,
-      "agent_prob": 0.2344,
+    "ZEC/USDT": {
+      "action": "ISSUE",
+      "mode": "EXPLORARE_ELLIOTT",
+      "reason": "Elliott contrazice planul LONG (Primary Developing Motive W3 FORMING BEARISH 59%: unda 3 in formare - faza cea mai puternica a trendului). Emis pentru explorare, ca efectul sa ramana masurat.",
+      "calibrated_prob": 39.2,
+      "agent_prob": 0.2228,
       "elliott_bias": -1.0,
-      "next_entry": 0.0106252892
+      "next_entry": 740.1230266399998
+    },
+    "DOT/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 39.2,
+      "agent_prob": 0.2215,
+      "elliott_bias": 0.6067,
+      "next_entry": null
+    },
+    "SEI/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 39.2,
+      "agent_prob": 0.1421,
+      "elliott_bias": 0.0128,
+      "next_entry": null
     }
   }
 }
