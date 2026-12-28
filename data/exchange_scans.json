@@ -872,15 +872,6 @@
           "macd_hist": -0.00278082,
           "position": "IN VALUE AREA"
         },
-        "DOGE/USDT": {
-          "supertrend": "BEARISH",
-          "vwap": 0.0477520607091496,
-          "poc": 0.04841062,
-          "vah": 0.05482062,
-          "val": 0.04280187,
-          "macd_hist": -0.00026785,
-          "position": "IN VALUE AREA"
-        },
         "NEAR/USDT": {
           "supertrend": "BEARISH",
           "vwap": 2.296468128872565,
@@ -890,13 +881,13 @@
           "macd_hist": -0.01317367,
           "position": "IN VALUE AREA"
         },
-        "SEI/USDT": {
+        "DOGE/USDT": {
           "supertrend": "BEARISH",
-          "vwap": 0.030075070377160337,
-          "poc": 0.03088438,
-          "vah": 0.03467188,
-          "val": 0.02835937,
-          "macd_hist": -0.00022385,
+          "vwap": 0.0477520607091496,
+          "poc": 0.04841062,
+          "vah": 0.05482062,
+          "val": 0.04280187,
+          "macd_hist": -0.00026785,
           "position": "IN VALUE AREA"
         },
         "AVAX/USDT": {
@@ -906,6 +897,15 @@
           "vah": 6.60875,
           "val": 5.53625,
           "macd_hist": -0.02614872,
+          "position": "IN VALUE AREA"
+        },
+        "SEI/USDT": {
+          "supertrend": "BEARISH",
+          "vwap": 0.030075070377160337,
+          "poc": 0.03088438,
+          "vah": 0.03467188,
+          "val": 0.02835937,
+          "macd_hist": -0.00022385,
           "position": "IN VALUE AREA"
         },
         "LINK/USDT": {
@@ -1031,8 +1031,8 @@
       "primary": false,
       "analysis": "completa",
       "proposals": 11,
-      "duration_s": 20.8,
-      "scan_time": "2026-12-28 16:26 UTC"
+      "duration_s": 42.2,
+      "scan_time": "2026-12-28 17:26 UTC"
     },
     "gate": {
       "resolved": [
@@ -1466,15 +1466,6 @@
           "macd_hist": -0.00275781,
           "position": "IN VALUE AREA"
         },
-        "POL/USDT": {
-          "supertrend": "BULLISH",
-          "vwap": 0.058581929740839526,
-          "poc": 0.06135729,
-          "vah": 0.07375313,
-          "val": 0.05391979,
-          "macd_hist": -0.00011273,
-          "position": "IN VALUE AREA"
-        },
         "ICP/USDT": {
           "supertrend": "BEARISH",
           "vwap": 1.4497609056044545,
@@ -1482,6 +1473,15 @@
           "vah": 1.96437083,
           "val": 1.33867083,
           "macd_hist": -0.0067252,
+          "position": "IN VALUE AREA"
+        },
+        "POL/USDT": {
+          "supertrend": "BULLISH",
+          "vwap": 0.058581929740839526,
+          "poc": 0.06135729,
+          "vah": 0.07375313,
+          "val": 0.05391979,
+          "macd_hist": -0.00011273,
           "position": "IN VALUE AREA"
         },
         "SEI/USDT": {
@@ -1538,15 +1538,6 @@
           "macd_hist": -9.907e-05,
           "position": "SUB VAL"
         },
-        "AXS/USDT": {
-          "supertrend": "BEARISH",
-          "vwap": 0.5235200247146478,
-          "poc": 0.51713958,
-          "vah": 0.62043125,
-          "val": 0.46549375,
-          "macd_hist": -0.00365855,
-          "position": "IN VALUE AREA"
-        },
         "MANA/USDT": {
           "supertrend": "BEARISH",
           "vwap": 0.047691853618331705,
@@ -1555,6 +1546,15 @@
           "val": 0.04613458,
           "macd_hist": -0.00017445,
           "position": "SUB VAL"
+        },
+        "AXS/USDT": {
+          "supertrend": "BEARISH",
+          "vwap": 0.5235200247146478,
+          "poc": 0.51713958,
+          "vah": 0.62043125,
+          "val": 0.46549375,
+          "macd_hist": -0.00365855,
+          "position": "IN VALUE AREA"
         }
       },
       "truncated": false,
@@ -1562,8 +1562,8 @@
       "primary": false,
       "analysis": "completa",
       "proposals": 11,
-      "duration_s": 18.4,
-      "scan_time": "2026-12-28 16:26 UTC"
+      "duration_s": 22.3,
+      "scan_time": "2026-12-28 17:26 UTC"
     },
     "mexc": {
       "resolved": [
@@ -1571,7 +1571,7 @@
         "ALGO/USDT",
         "ATOM/USDT",
         "AVAX/USDT",
-        "AXS/USDT",
+        "AXS/USDC",
         "BTC/USDT",
         "CHZ/USDC",
         "DOGE/USDT",
@@ -1823,6 +1823,19 @@
           }
         },
         {
+          "symbol": "AXS/USDC",
+          "direction": "SHORT",
+          "score": 57,
+          "price": 0.5146,
+          "atr": 0.010064286,
+          "components": {
+            "trend": 0.005,
+            "momentum": 0.596,
+            "volatility": 0.978,
+            "volume": 0.691
+          }
+        },
+        {
           "symbol": "ADA/USDT",
           "direction": "SHORT",
           "score": 55,
@@ -1833,19 +1846,6 @@
             "momentum": 0.661,
             "volatility": 0.646,
             "volume": 0.69
-          }
-        },
-        {
-          "symbol": "AXS/USDT",
-          "direction": "SHORT",
-          "score": 55,
-          "price": 0.5147,
-          "atr": 0.0094428571,
-          "components": {
-            "trend": 0.005,
-            "momentum": 0.634,
-            "volatility": 0.917,
-            "volume": 0.662
           }
         },
         {
@@ -1998,13 +1998,13 @@
           "macd_hist": -0.00010171,
           "position": "SUB VAL"
         },
-        "AXS/USDT": {
+        "AXS/USDC": {
           "supertrend": "BEARISH",
-          "vwap": 0.5221771802001521,
-          "poc": 0.51735833,
-          "vah": 0.620525,
-          "val": 0.47609167,
-          "macd_hist": -0.00368372,
+          "vwap": 0.5217071840934159,
+          "poc": 0.51841458,
+          "vah": 0.62120625,
+          "val": 0.47729792,
+          "macd_hist": -0.00372922,
           "position": "IN VALUE AREA"
         },
         "CHZ/USDC": {
@@ -2049,8 +2049,8 @@
       "primary": false,
       "analysis": "completa",
       "proposals": 10,
-      "duration_s": 12.7,
-      "scan_time": "2026-12-28 16:26 UTC"
+      "duration_s": 17.0,
+      "scan_time": "2026-12-28 17:26 UTC"
     },
     "kraken": {
       "resolved": [
@@ -2445,15 +2445,6 @@
           "macd_hist": -0.00311397,
           "position": "IN VALUE AREA"
         },
-        "POL/USD": {
-          "supertrend": "BULLISH",
-          "vwap": 0.057986546751891195,
-          "poc": 0.06136375,
-          "vah": 0.07497625,
-          "val": 0.05393875,
-          "macd_hist": -0.00011547,
-          "position": "IN VALUE AREA"
-        },
         "ATOM/USD": {
           "supertrend": "BEARISH",
           "vwap": 0.9434901243719742,
@@ -2462,6 +2453,15 @@
           "val": 0.99065,
           "macd_hist": -0.00504338,
           "position": "SUB VAL"
+        },
+        "POL/USD": {
+          "supertrend": "BULLISH",
+          "vwap": 0.057986546751891195,
+          "poc": 0.06136375,
+          "vah": 0.07497625,
+          "val": 0.05393875,
+          "macd_hist": -0.00011547,
+          "position": "IN VALUE AREA"
         },
         "MANA/USD": {
           "supertrend": "BEARISH",
@@ -2514,8 +2514,8 @@
       "primary": false,
       "analysis": "completa",
       "proposals": 11,
-      "duration_s": 99.3,
-      "scan_time": "2026-12-28 16:26 UTC"
+      "duration_s": 99.0,
+      "scan_time": "2026-12-28 17:26 UTC"
     }
   },
   "primary": "okx",
