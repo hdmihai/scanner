@@ -1,14 +1,59 @@
 {
-  "scan_time": "2026-12-29 11:14 UTC",
+  "scan_time": "2026-12-29 12:14 UTC",
   "decisions": {
+    "DASH/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 29.5,
+      "agent_prob": 0.1256,
+      "elliott_bias": 0.0091,
+      "next_entry": null
+    },
     "FLOW/USDT": {
-      "action": "SKIP",
-      "mode": "ASTEAPTA_CORECTIA",
-      "reason": "Elliott contrazice planul LONG (Primary Developing Motive W4 FORMING BEARISH 52%: unda 4 corectiva - continuarea (W5) e asteptata dupa ea). Filtrul ramane activ prin histerezis - efectul nu e distinct de zero (auto-diagnostic, ultimele 3000 planuri (2762 backtest, 238 live): contra Elliott -0.180R, fara conflict -0.099R, diferenta +0.081R (IC95 pe blocuri de timp -0.093..+0.252)). Nivel urmarit pentru intrare: ~0.0111847.",
-      "calibrated_prob": 28.8,
-      "agent_prob": 0.1897,
-      "elliott_bias": -0.4,
-      "next_entry": 0.0111847
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 29.5,
+      "agent_prob": 0.1579,
+      "elliott_bias": 0.0274,
+      "next_entry": null
+    },
+    "SOL/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 29.5,
+      "agent_prob": 0.1632,
+      "elliott_bias": null,
+      "next_entry": null
+    },
+    "FET/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 39.2,
+      "agent_prob": 0.2235,
+      "elliott_bias": 0.3203,
+      "next_entry": null
+    },
+    "XRP/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 39.2,
+      "agent_prob": 0.2161,
+      "elliott_bias": 0.2015,
+      "next_entry": 0.7989997014000001
+    },
+    "ATOM/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 29.5,
+      "agent_prob": 0.1463,
+      "elliott_bias": 1.0,
+      "next_entry": null
     }
   }
 }
