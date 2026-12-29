@@ -2,7 +2,7 @@
   "text": "Din 21353 planuri inchise, rata de succes e 32.4%, cu -95.09R cumulat (-0.004R in medie pe plan) si profit factor 0.99. 24 planuri sunt inca deschise. Atentie: 21114 dintre ele sunt din backtest. LIVE, din 2026-09-30: 239 planuri inchise, castig 13.8% (IC 10.0-18.8%), R mediu -0.531R (IC95 -0.721..-0.296R), total -126.94R. Ultimele inchise: #371322 LINK/USDT -1.06R, #371222 FET/USDT +2.27R, #371295 LINK/USDT -1.05R. R mediu pe intervalele de scor cu destule date (IC95 pe blocuri de timp) - toate (0-19, 20-39, 40-59, 60-79, 80-99) in marja zgomotului (IC95 al R-ului mediu include zero). Poarta pe aceste cifre e dezactivata (USE_DECISION_GATE=false; dovada walk-forward e in auto-audit): ele se afiseaza, dar nu decid emiterea planurilor. Agentul cu invatare online e in modul SHADOW - invata si isi masoara performanta, dar nu influenteaza inca deciziile (treimea de sus a agentului da -0.122R vs -0.125R pe toate - avantaj +0.003R, sub pragul de +0.05R. Filtrul nu adauga destula valoare.). Auto-auditul are 2 imbunatatiri deschise (1 mari, 1 medii, 0 mici); cea mai importanta: Semnalul nu are avantaj masurabil recent. Laboratorul (model invatat din memorie, gbm): stare SHADOW - trece walk-forward si perioada rezervata; asteapta confirmarea live (652/60 alegeri incheiate). Walk-forward +0.069R (IC95 +0.009..+0.129) pe alegere, n=8819; perioada rezervata +0.039R (IC95 -0.061..+0.146); test inainte (live, tot universul): 652 alegeri incheiate, +0.211R (IC95 -0.101..+0.473).",
   "source": "determinist",
   "facts": {
-    "scan_time": "2026-12-29 02:02 UTC",
+    "scan_time": "2026-12-29 03:02 UTC",
     "universe_size": 30,
     "plans_total": 28224,
     "plans_open": 24,
