@@ -1,14 +1,32 @@
 {
-  "scan_time": "2026-12-29 07:38 UTC",
+  "scan_time": "2026-12-29 08:12 UTC",
   "decisions": {
-    "DASH/USDT": {
+    "FLOW/USDT": {
       "action": "SKIP",
       "mode": "ASTEAPTA_CORECTIA",
-      "reason": "Elliott contrazice planul LONG (Primary Developing Motive W3 FORMING BEARISH 61%: unda 4 corectiva - continuarea (W5) e asteptata dupa ea). Filtrul ramane activ prin histerezis - efectul nu e distinct de zero (auto-diagnostic, ultimele 3000 planuri (2760 backtest, 240 live): contra Elliott -0.185R, fara conflict -0.098R, diferenta +0.086R (IC95 pe blocuri de timp -0.088..+0.256)). Nivel urmarit pentru intrare: ~26.9312.",
-      "calibrated_prob": 29.5,
-      "agent_prob": 0.1258,
+      "reason": "Elliott contrazice planul LONG (Primary Developing Motive W4 FORMING BEARISH 52%: unda 4 corectiva - continuarea (W5) e asteptata dupa ea). Filtrul ramane activ prin histerezis - efectul nu e distinct de zero (auto-diagnostic, ultimele 3000 planuri (2760 backtest, 240 live): contra Elliott -0.185R, fara conflict -0.098R, diferenta +0.086R (IC95 pe blocuri de timp -0.088..+0.256)). Nivel urmarit pentru intrare: ~0.0111847.",
+      "calibrated_prob": 28.8,
+      "agent_prob": 0.1892,
       "elliott_bias": -0.4,
-      "next_entry": 26.931220000000003
+      "next_entry": 0.0111847
+    },
+    "LINK/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 29.5,
+      "agent_prob": 0.1654,
+      "elliott_bias": -0.018,
+      "next_entry": 7.74
+    },
+    "DOGE/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 29.5,
+      "agent_prob": 0.2197,
+      "elliott_bias": 1.0,
+      "next_entry": null
     }
   }
 }
