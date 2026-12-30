@@ -1,4 +1,32 @@
 {
-  "scan_time": "2026-12-30 07:04 UTC",
-  "decisions": {}
+  "scan_time": "2026-12-30 08:04 UTC",
+  "decisions": {
+    "ZEN/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 39.2,
+      "agent_prob": 0.0752,
+      "elliott_bias": 0.2,
+      "next_entry": null
+    },
+    "ALGO/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 39.2,
+      "agent_prob": 0.2507,
+      "elliott_bias": 0.2,
+      "next_entry": null
+    },
+    "DOT/USDT": {
+      "action": "SKIP",
+      "mode": "ASTEAPTA_CORECTIA",
+      "reason": "Elliott contrazice planul SHORT (Primary Motive W5 BEARISH 63%: impulsul pare complet - W5 a atins 0.5127, iar pretul a retras 144% din ea; urmeaza corectia A-B-C). Filtrul ramane activ prin histerezis - efectul nu e distinct de zero (auto-diagnostic, ultimele 3000 planuri (2763 backtest, 237 live): contra Elliott -0.179R, fara conflict -0.095R, diferenta +0.084R (IC95 pe blocuri de timp -0.091..+0.254)). Nivel urmarit pentru intrare: ~0.545511.",
+      "calibrated_prob": 39.2,
+      "agent_prob": 0.2346,
+      "elliott_bias": -0.2503,
+      "next_entry": 0.5455111114000001
+    }
+  }
 }
