@@ -2,7 +2,7 @@
   "text": "Din 21351 planuri inchise, rata de succes e 32.4%, cu -92.33R cumulat (-0.004R in medie pe plan) si profit factor 0.99. 27 planuri sunt inca deschise. Atentie: 21114 dintre ele sunt din backtest. LIVE, din 2026-09-30: 237 planuri inchise, castig 14.3% (IC 10.5-19.4%), R mediu -0.524R (IC95 -0.695..-0.293R), total -124.17R. Ultimele inchise: #371306 GRAM/USDT +3.27R, #371278 NEAR/USDT +1.03R, #371325 FIL/USDT -1.04R. R mediu pe intervalele de scor cu destule date (IC95 pe blocuri de timp) - toate (0-19, 20-39, 40-59, 60-79, 80-99) in marja zgomotului (IC95 al R-ului mediu include zero). Poarta pe aceste cifre e dezactivata (USE_DECISION_GATE=false; dovada walk-forward e in auto-audit): ele se afiseaza, dar nu decid emiterea planurilor. Agentul cu invatare online e in modul SHADOW - invata si isi masoara performanta, dar nu influenteaza inca deciziile (treimea de sus a agentului da -0.120R vs -0.124R pe toate - avantaj +0.004R, sub pragul de +0.05R. Filtrul nu adauga destula valoare.). Auto-auditul are 2 imbunatatiri deschise (1 mari, 1 medii, 0 mici); cea mai importanta: Semnalul nu are avantaj masurabil recent. Laboratorul (model invatat din memorie, gbm): stare CERCETARE - walk-forward fara avantaj dovedit: +0.061R/alegere (IC95 -0.003..+0.120, n=8842). Walk-forward +0.061R (IC95 -0.003..+0.120) pe alegere, n=8842; perioada rezervata +0.125R (IC95 +0.004..+0.239); test inainte (live, tot universul): 682 alegeri incheiate, +0.230R (IC95 -0.059..+0.477).",
   "source": "determinist",
   "facts": {
-    "scan_time": "2026-12-30 06:03 UTC",
+    "scan_time": "2026-12-30 07:04 UTC",
     "universe_size": 30,
     "plans_total": 28227,
     "plans_open": 27,
