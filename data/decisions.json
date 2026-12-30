@@ -1,14 +1,50 @@
 {
-  "scan_time": "2026-12-30 19:07 UTC",
+  "scan_time": "2026-12-30 20:07 UTC",
   "decisions": {
+    "DASH/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 39.2,
+      "agent_prob": 0.2197,
+      "elliott_bias": 0.2,
+      "next_entry": null
+    },
+    "TRX/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 29.6,
+      "agent_prob": 0.2977,
+      "elliott_bias": 0.4,
+      "next_entry": null
+    },
     "DOGE/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 39.2,
+      "agent_prob": 0.2002,
+      "elliott_bias": 0.2452,
+      "next_entry": 0.048823729999999996
+    },
+    "ATOM/USDT": {
       "action": "SKIP",
       "mode": "ASTEAPTA_CORECTIA",
-      "reason": "Elliott contrazice planul SHORT (Primary Developing Motive W5 FORMING BEARISH 65%: impulsul pare complet - W5 a atins 0.04563, iar pretul a retras 39% din ea; urmeaza corectia A-B-C). Filtrul ramane activ prin histerezis - efectul nu e distinct de zero (auto-diagnostic, ultimele 3000 planuri (2756 backtest, 244 live): contra Elliott -0.182R, fara conflict -0.089R, diferenta +0.093R (IC95 pe blocuri de timp -0.076..+0.263)). Nivel urmarit pentru intrare: ~0.0492348.",
-      "calibrated_prob": 29.6,
-      "agent_prob": 0.254,
-      "elliott_bias": -0.1931,
-      "next_entry": 0.04923477728
+      "reason": "Elliott contrazice planul SHORT (Primary Motive W5 BEARISH 59%: impulsul pare complet - W5 a atins 0.895, iar pretul a retras 39% din ea; urmeaza corectia A-B-C). Filtrul ramane activ prin histerezis - efectul nu e distinct de zero (auto-diagnostic, ultimele 3000 planuri (2756 backtest, 244 live): contra Elliott -0.182R, fara conflict -0.089R, diferenta +0.093R (IC95 pe blocuri de timp -0.076..+0.263)). Nivel urmarit pentru intrare: ~0.942767.",
+      "calibrated_prob": 39.2,
+      "agent_prob": 0.2625,
+      "elliott_bias": -0.7,
+      "next_entry": 0.9427671720000002
+    },
+    "XRP/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 39.2,
+      "agent_prob": 0.2655,
+      "elliott_bias": 0.2435,
+      "next_entry": 0.7932743999999999
     }
   }
 }
