@@ -24,18 +24,20 @@
     }
   },
   "rebuild_removed_live": [],
-  "when": "2026-12-31 15:24 UTC",
-  "ts": 1798730670.596131,
-  "checked": 28241,
-  "reevaluated": 234,
-  "live_flagged": 0,
-  "removed_now": 0,
+  "when": "2026-12-31 16:24 UTC",
+  "ts": 1798734296.2134974,
+  "checked": 28247,
+  "reevaluated": 368,
+  "live_flagged": 3,
+  "removed_now": 3,
   "blocked": null,
   "backtest_flagged": 0,
   "backtest_examples": [],
-  "by_reason": {},
+  "by_reason": {
+    "rezultat contrazis de lumanarile reale": 3
+  },
   "pending_live": [],
-  "retrained": false,
+  "retrained": true,
   "epoch": 2,
   "removed": [
     {
@@ -5953,6 +5955,42 @@
       "created_ts": 1797310477.179592,
       "reason": "rezultat contrazis de lumanarile reale: SL_HIT -1.053R in memorie, NO_ENTRY 0.0R la reevaluare",
       "removed": "2026-12-31 12:23 UTC"
+    },
+    {
+      "id": 371134,
+      "symbol": "ATOM/USDT",
+      "direction": "SHORT",
+      "source": "live",
+      "geometry": "v6-4h-obf",
+      "state": "EXPIRED",
+      "realized_r": 5.26,
+      "created_ts": 1796718992.040352,
+      "reason": "rezultat contrazis de lumanarile reale: EXPIRED 5.26R in memorie, EXPIRED 5.178R la reevaluare",
+      "removed": "2026-12-31 16:24 UTC"
+    },
+    {
+      "id": 371161,
+      "symbol": "NEAR/USDT",
+      "direction": "SHORT",
+      "source": "live",
+      "geometry": "v6-4h-obf",
+      "state": "SL_HIT",
+      "realized_r": 0.464,
+      "created_ts": 1797296044.8917692,
+      "reason": "rezultat contrazis de lumanarile reale: SL_HIT 0.464R in memorie, NO_ENTRY 0.0R la reevaluare",
+      "removed": "2026-12-31 16:24 UTC"
+    },
+    {
+      "id": 371162,
+      "symbol": "DASH/USDT",
+      "direction": "SHORT",
+      "source": "live",
+      "geometry": "v6-4h-obf",
+      "state": "SL_HIT",
+      "realized_r": -1.05,
+      "created_ts": 1797296046.126059,
+      "reason": "rezultat contrazis de lumanarile reale: SL_HIT -1.05R in memorie, NO_ENTRY 0.0R la reevaluare",
+      "removed": "2026-12-31 16:24 UTC"
     }
   ]
 }
