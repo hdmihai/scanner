@@ -1,8 +1,8 @@
 {
-  "text": "Din 21367 planuri inchise, rata de succes e 32.4%, cu -83.05R cumulat (-0.004R in medie pe plan) si profit factor 0.99. 18 planuri sunt inca deschise. Atentie: 21114 dintre ele sunt din backtest. LIVE, din 2026-09-30: 253 planuri inchise, castig 17.0% (IC 12.9-22.1%), R mediu -0.454R (IC95 -0.634..-0.244R), total -114.90R. Ultimele inchise: #371293 ICP/USDT +1.54R, #371309 ADA/USDT -1.06R, #371324 SEI/USDT -1.06R. R mediu pe intervalele de scor cu destule date (IC95 pe blocuri de timp) - toate (0-19, 20-39, 40-59, 60-79, 80-99) in marja zgomotului (IC95 al R-ului mediu include zero). Poarta pe aceste cifre e dezactivata (USE_DECISION_GATE=false; dovada walk-forward e in auto-audit): ele se afiseaza, dar nu decid emiterea planurilor. Agentul cu invatare online e in modul SHADOW - invata si isi masoara performanta, dar nu influenteaza inca deciziile (treimea de sus a agentului da -0.119R vs -0.124R pe toate - avantaj +0.005R, sub pragul de +0.05R. Filtrul nu adauga destula valoare.). Auto-auditul are 2 imbunatatiri deschise (1 mari, 1 medii, 0 mici); cea mai importanta: Semnalul nu are avantaj masurabil recent. Laboratorul (model invatat din memorie, gbm): stare SHADOW - trece walk-forward si perioada rezervata; asteapta confirmarea live (686/60 alegeri incheiate). Walk-forward +0.074R (IC95 +0.015..+0.131) pe alegere, n=8898; perioada rezervata +0.120R (IC95 +0.009..+0.239); test inainte (live, tot universul): 686 alegeri incheiate, +0.231R (IC95 -0.061..+0.482).",
+  "text": "Din 21367 planuri inchise, rata de succes e 32.4%, cu -83.05R cumulat (-0.004R in medie pe plan) si profit factor 0.99. 18 planuri sunt inca deschise. Atentie: 21114 dintre ele sunt din backtest. LIVE, din 2026-09-30: 253 planuri inchise, castig 17.0% (IC 12.9-22.1%), R mediu -0.454R (IC95 -0.634..-0.244R), total -114.90R. Ultimele inchise: #371293 ICP/USDT +1.54R, #371309 ADA/USDT -1.06R, #371324 SEI/USDT -1.06R. R mediu pe intervalele de scor cu destule date (IC95 pe blocuri de timp) - toate (0-19, 20-39, 40-59, 60-79, 80-99) in marja zgomotului (IC95 al R-ului mediu include zero). Poarta pe aceste cifre e dezactivata (USE_DECISION_GATE=false; dovada walk-forward e in auto-audit): ele se afiseaza, dar nu decid emiterea planurilor. Agentul cu invatare online e in modul SHADOW - invata si isi masoara performanta, dar nu influenteaza inca deciziile (treimea de sus a agentului da -0.119R vs -0.124R pe toate - avantaj +0.005R, sub pragul de +0.05R. Filtrul nu adauga destula valoare.). Auto-auditul are 2 imbunatatiri deschise (1 mari, 1 medii, 0 mici); cea mai importanta: Semnalul nu are avantaj masurabil recent. Laboratorul (model invatat din memorie, linear): stare CERCETARE - perioada rezervata nu confirma: -0.184R/alegere (n=977). Walk-forward +0.060R (IC95 +0.003..+0.121) pe alegere, n=9722; perioada rezervata -0.184R (IC95 -0.322..-0.037); test inainte (live, tot universul): 738 alegeri incheiate, +0.162R (IC95 -0.110..+0.412).",
   "source": "determinist",
   "facts": {
-    "scan_time": "2026-12-31 06:40 UTC",
+    "scan_time": "2026-12-31 07:40 UTC",
     "universe_size": 30,
     "plans_total": 28238,
     "plans_open": 18,
@@ -324,32 +324,32 @@
       "universe": {
         "symbols": 292,
         "liquid": {
-          "ci_high": 0.0484,
-          "ci_low": -0.0471,
-          "n": 60480,
-          "r": 0.0022,
+          "ci_high": 0.0495,
+          "ci_low": -0.0459,
+          "n": 60514,
+          "r": 0.0021,
           "win": 32.8
         },
         "rest": {
-          "ci_high": 0.0399,
-          "ci_low": -0.0524,
-          "n": 46378,
-          "r": -0.0037,
-          "win": 32.7
+          "ci_high": 0.0541,
+          "ci_low": -0.0438,
+          "n": 52097,
+          "r": 0.0037,
+          "win": 32.9
         },
         "recent": {
-          "ci_high": 0.057,
-          "ci_low": -0.157,
-          "n": 7032,
-          "r": -0.053
+          "ci_high": 0.062,
+          "ci_low": -0.153,
+          "n": 7038,
+          "r": -0.058
         },
         "status": "neconcludent",
-        "when": "2026-12-30 07:35 UTC",
+        "when": "2026-12-31 07:34 UTC",
         "rules": 2
       }
     },
     "audit_summary": "Auto-auditul are 2 imbunatatiri deschise (1 mari, 1 medii, 0 mici); cea mai importanta: Semnalul nu are avantaj masurabil recent.",
-    "lab_line": "Laboratorul (model invatat din memorie, gbm): stare SHADOW - trece walk-forward si perioada rezervata; asteapta confirmarea live (686/60 alegeri incheiate). Walk-forward +0.074R (IC95 +0.015..+0.131) pe alegere, n=8898; perioada rezervata +0.120R (IC95 +0.009..+0.239); test inainte (live, tot universul): 686 alegeri incheiate, +0.231R (IC95 -0.061..+0.482)."
+    "lab_line": "Laboratorul (model invatat din memorie, linear): stare CERCETARE - perioada rezervata nu confirma: -0.184R/alegere (n=977). Walk-forward +0.060R (IC95 +0.003..+0.121) pe alegere, n=9722; perioada rezervata -0.184R (IC95 -0.322..-0.037); test inainte (live, tot universul): 738 alegeri incheiate, +0.162R (IC95 -0.110..+0.412)."
   },
   "sections": {
     "real": [
@@ -364,7 +364,7 @@
       "Backtest 2018-02-13-azi (regenerat 2026-10-11 20:52 UTC): 21114 planuri inchise, castig 32.6%, R mediu +0.002R, total +31.85R, profit factor 1.0.",
       "Ultimele 12 luni simulate: -0.055R/plan (IC95 -0.177..+0.071) pe 3752 planuri - nu e distinct de zero.",
       "Calibrare (dominata de backtest): R mediu pe intervalele de scor cu destule date (IC95 pe blocuri de timp) - toate (0-19, 20-39, 40-59, 60-79, 80-99) in marja zgomotului (IC95 al R-ului mediu include zero).",
-      "Pe tot universul bursei (292 simboluri lichide, aceeasi strategie): +0.002R/plan (IC95 -0.047..+0.048, n=60480); ultimele 12 luni -0.053R/plan (IC95 -0.157..+0.057).",
+      "Pe tot universul bursei (292 simboluri lichide, aceeasi strategie): +0.002R/plan (IC95 -0.046..+0.050, n=60514); ultimele 12 luni -0.058R/plan (IC95 -0.153..+0.062).",
       "Rol: pre-antrenarea agentului, calibrarea si cercetarea regulilor - nu e rezultat pe piata reala."
     ],
     "agent": "Agentul e in SHADOW: invata, dar nu filtreaza (treimea de sus a agentului da -0.119R vs -0.124R pe toate - avantaj +0.005R, sub pragul de +0.05R. Filtrul nu adauga destula valoare.)."
