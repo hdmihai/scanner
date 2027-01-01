@@ -1,50 +1,50 @@
 {
   "model": {
     "weights": {
-      "trend": -0.039302,
-      "momentum": -0.01576,
-      "volatility": -0.315832,
-      "volume": -0.172965,
+      "trend": -0.038648,
+      "momentum": -0.015349,
+      "volatility": -0.313303,
+      "volume": -0.169804,
       "persistence_n": 0.0,
-      "ev_ema_fast": -0.078516,
-      "ev_ema_stack": 0.236781,
-      "ev_supertrend": -0.056834,
-      "ev_macd": 0.163709,
-      "ev_vwap": 0.180894,
-      "ev_poc": 0.037869,
+      "ev_ema_fast": -0.077858,
+      "ev_ema_stack": 0.239942,
+      "ev_supertrend": -0.056043,
+      "ev_macd": 0.164401,
+      "ev_vwap": 0.181504,
+      "ev_poc": 0.03834,
       "ev_value_area": 0.0,
-      "ev_rsi": -0.163227,
+      "ev_rsi": -0.1634,
       "ev_volume": 0.0,
       "ev_volatility": 0.0,
       "ev_order_flow": 0.0,
       "ev_book_imbalance": 0.0,
       "ev_liq_magnet": 0.0,
       "ev_ichimoku": 0.019059,
-      "ev_ma_cross": 0.205468,
-      "ev_regime": 0.219589,
-      "ev_mtf_align": -0.126677,
-      "ev_elliott": 0.011472,
-      "ev_liq_struct": -0.016839,
+      "ev_ma_cross": 0.208235,
+      "ev_regime": 0.22012,
+      "ev_mtf_align": -0.124569,
+      "ev_elliott": 0.010178,
+      "ev_liq_struct": -0.013678,
       "ev_liq_sweep": -0.010784,
-      "ev_altseason": -0.036442,
+      "ev_altseason": -0.034039,
       "ev_analyst": 0.0725,
-      "ev_fusion": 0.024306,
+      "ev_fusion": 0.02638,
       "ob_imbalance": -9e-05,
       "funding_z": 0.0,
       "oi_change": -4.8e-05,
-      "liq_change": -0.016785
+      "liq_change": -0.017069
     },
-    "bias": -1.041956
+    "bias": -1.038795
   },
-  "samples_trained": 21369,
+  "samples_trained": 21370,
   "last_trained_scan_ts": 0.0,
   "agent": {
     "correct": 14203,
-    "total": 21369
+    "total": 21370
   },
   "baseline": {
-    "correct": 6930,
-    "total": 21369
+    "correct": 6931,
+    "total": 21370
   },
   "by_direction": {
     "LONG": {
@@ -54,17 +54,12 @@
     },
     "SHORT": {
       "agent": 7246,
-      "baseline": 3605,
-      "total": 11001
+      "baseline": 3606,
+      "total": 11002
     }
   },
   "first_scan_ts": 1518552000.0,
   "pairs": [
-    [
-      0.35968,
-      1.0,
-      2.92
-    ],
     [
       0.64366,
       1.0,
@@ -15059,13 +15054,17 @@
       0.2932,
       0.0,
       -1.055
+    ],
+    [
+      0.2475,
+      1.0,
+      2.89
     ]
   ],
   "recent": [
     1,
     1,
     1,
-    1,
     0,
     0,
     1,
@@ -15261,14 +15260,14 @@
     1,
     1,
     0,
-    1
+    1,
+    0
   ],
   "recent_baseline": [
     0,
     0,
     0,
     0,
-    0,
     1,
     0,
     1,
@@ -15463,7 +15462,8 @@
     0,
     0,
     1,
-    0
+    0,
+    1
   ],
   "curve": [
     {
@@ -20595,10 +20595,6 @@
   "source": "plans-v6-4h",
   "feature_version": "f8",
   "score_pairs": [
-    [
-      0.31,
-      1.0
-    ],
     [
       0.54,
       1.0
@@ -32594,28 +32590,32 @@
     [
       0.6,
       0.0
+    ],
+    [
+      0.53,
+      1.0
     ]
   ],
-  "last_event_ts": 1798732800.0,
+  "last_event_ts": 1798761600.0,
   "learning_rate": 0.00423,
   "eval_version": "causal-v1",
   "live": {
-    "n": 255,
-    "auc": 0.582,
+    "n": 256,
+    "auc": 0.58,
     "ci_low": 0.47,
     "ci_high": 0.684,
-    "avg_r": -0.459
+    "avg_r": -0.446
   },
-  "status_reason": "AUC live 0.582 (IC95 0.47-0.684) pe 255 planuri live nu e peste hazard - filtrul nu se aplica",
-  "days_covered": 3242.83,
-  "balanced_agent": 66.48371691588643,
-  "balanced_baseline": 32.41978922581112,
+  "status_reason": "AUC live 0.58 (IC95 0.47-0.684) pe 256 planuri live nu e peste hazard - filtrul nu se aplica",
+  "days_covered": 3243.17,
+  "balanced_agent": 66.48072351744128,
+  "balanced_baseline": 32.42284459082636,
   "balanced_directions": [
     "LONG",
     "SHORT"
   ],
-  "auc": 0.6003699944267735,
-  "auc_score_baseline": 0.5352265527157294,
+  "auc": 0.5999435260511253,
+  "auc_score_baseline": 0.5357361956689884,
   "agent_superior": true,
   "majority_baseline": 70.06666666666666,
   "learning_status": "STALLED",
