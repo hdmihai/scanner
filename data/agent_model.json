@@ -1,100 +1,65 @@
 {
   "model": {
     "weights": {
-      "trend": -0.040054,
-      "momentum": -0.015241,
-      "volatility": -0.315827,
-      "volume": -0.172727,
+      "trend": -0.037589,
+      "momentum": -0.014082,
+      "volatility": -0.317813,
+      "volume": -0.173101,
       "persistence_n": 0.0,
-      "ev_ema_fast": -0.076698,
-      "ev_ema_stack": 0.235953,
-      "ev_supertrend": -0.055067,
-      "ev_macd": 0.167412,
-      "ev_vwap": 0.178049,
-      "ev_poc": 0.040548,
+      "ev_ema_fast": -0.076507,
+      "ev_ema_stack": 0.241049,
+      "ev_supertrend": -0.054087,
+      "ev_macd": 0.165121,
+      "ev_vwap": 0.179097,
+      "ev_poc": 0.042733,
       "ev_value_area": 0.0,
-      "ev_rsi": -0.162829,
+      "ev_rsi": -0.164063,
       "ev_volume": 0.0,
       "ev_volatility": 0.0,
       "ev_order_flow": 0.0,
       "ev_book_imbalance": 0.0,
       "ev_liq_magnet": 0.0,
-      "ev_ichimoku": 0.018492,
-      "ev_ma_cross": 0.204959,
-      "ev_regime": 0.21898,
-      "ev_mtf_align": -0.127666,
-      "ev_elliott": 0.009914,
-      "ev_liq_struct": -0.016403,
-      "ev_liq_sweep": -0.010376,
-      "ev_altseason": -0.037239,
-      "ev_analyst": 0.068734,
-      "ev_fusion": 0.024429,
+      "ev_ichimoku": 0.018828,
+      "ev_ma_cross": 0.211742,
+      "ev_regime": 0.221006,
+      "ev_mtf_align": -0.124013,
+      "ev_elliott": 0.007679,
+      "ev_liq_struct": -0.014889,
+      "ev_liq_sweep": -0.007231,
+      "ev_altseason": -0.033439,
+      "ev_analyst": 0.074639,
+      "ev_fusion": 0.025386,
       "ob_imbalance": -9e-05,
       "funding_z": 0.0,
       "oi_change": -4.8e-05,
-      "liq_change": -0.022853
+      "liq_change": -0.028165
     },
-    "bias": -1.042595
+    "bias": -1.04198
   },
-  "samples_trained": 21371,
+  "samples_trained": 21378,
   "last_trained_scan_ts": 0.0,
   "agent": {
-    "correct": 14205,
-    "total": 21371
+    "correct": 14210,
+    "total": 21378
   },
   "baseline": {
-    "correct": 6930,
-    "total": 21371
+    "correct": 6932,
+    "total": 21378
   },
   "by_direction": {
     "LONG": {
-      "agent": 6957,
-      "baseline": 3325,
-      "total": 10368
+      "agent": 6962,
+      "baseline": 3326,
+      "total": 10374
     },
     "SHORT": {
       "agent": 7248,
-      "baseline": 3605,
-      "total": 11003
+      "baseline": 3606,
+      "total": 11004
     }
   },
   "first_scan_ts": 1518552000.0,
   "pairs": [
-    [
-      0.46147,
-      1.0,
-      2.971
-    ],
-    [
-      0.5717,
-      1.0,
-      3.131
-    ],
-    [
-      0.57521,
-      1.0,
-      3.659
-    ],
-    [
-      0.61238,
-      1.0,
-      3.459
-    ],
-    [
-      0.55497,
-      1.0,
-      3.893
-    ],
-    [
-      0.64632,
-      1.0,
-      3.395
-    ],
-    [
-      0.51366,
-      1.0,
-      3.445
-    ],
     [
       0.65377,
       1.0,
@@ -15059,18 +15024,46 @@
       0.3088,
       0.0,
       -1.039
+    ],
+    [
+      0.1633,
+      0.0,
+      -1.042
+    ],
+    [
+      0.1739,
+      0.0,
+      -1.037
+    ],
+    [
+      0.2763,
+      0.0,
+      -1.027
+    ],
+    [
+      0.1452,
+      0.0,
+      -1.05
+    ],
+    [
+      0.3264,
+      1.0,
+      0.48
+    ],
+    [
+      0.2791,
+      0.0,
+      -1.05
+    ],
+    [
+      0.4502,
+      1.0,
+      0.48
     ]
   ],
   "recent": [
     1,
     1,
-    0,
-    0,
-    1,
-    0,
-    1,
-    1,
-    1,
     1,
     1,
     1,
@@ -15261,19 +15254,19 @@
     1,
     0,
     1,
-    1
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0
   ],
   "recent_baseline": [
     0,
     0,
     0,
-    1,
-    0,
-    1,
-    1,
-    0,
-    0,
-    0,
     0,
     0,
     0,
@@ -15463,7 +15456,14 @@
     0,
     1,
     0,
-    0
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
   ],
   "curve": [
     {
@@ -20589,40 +20589,18 @@
       "agent": 66.47,
       "baseline": 32.42,
       "agent_recent": 79.0
+    },
+    {
+      "n": 21375,
+      "agent": 66.47,
+      "baseline": 32.42,
+      "agent_recent": 77.5
     }
   ],
   "status": "SHADOW",
   "source": "plans-v6-4h",
   "feature_version": "f8",
   "score_pairs": [
-    [
-      0.74,
-      1.0
-    ],
-    [
-      0.56,
-      1.0
-    ],
-    [
-      0.61,
-      1.0
-    ],
-    [
-      0.56,
-      1.0
-    ],
-    [
-      0.44,
-      1.0
-    ],
-    [
-      0.72,
-      1.0
-    ],
-    [
-      0.54,
-      1.0
-    ],
     [
       0.63,
       1.0
@@ -32594,33 +32572,61 @@
     [
       0.56,
       0.0
+    ],
+    [
+      0.56,
+      0.0
+    ],
+    [
+      0.43,
+      0.0
+    ],
+    [
+      0.68,
+      0.0
+    ],
+    [
+      0.55,
+      0.0
+    ],
+    [
+      0.59,
+      1.0
+    ],
+    [
+      0.62,
+      0.0
+    ],
+    [
+      0.56,
+      1.0
     ]
   ],
-  "last_event_ts": 1798804800.0,
+  "last_event_ts": 1798833600.0,
   "learning_rate": 0.00423,
   "eval_version": "causal-v1",
   "live": {
-    "n": 257,
-    "auc": 0.579,
-    "ci_low": 0.469,
-    "ci_high": 0.687,
-    "avg_r": -0.467
+    "n": 264,
+    "auc": 0.595,
+    "ci_low": 0.485,
+    "ci_high": 0.692,
+    "avg_r": -0.47
   },
-  "status_reason": "AUC live 0.579 (IC95 0.469-0.687) pe 257 planuri live nu e peste hazard - filtrul nu se aplica",
-  "days_covered": 3243.67,
-  "balanced_agent": 66.48681909353004,
-  "balanced_baseline": 32.41681097004408,
+  "status_reason": "AUC live 0.595 (IC95 0.485-0.692) pe 264 planuri live nu e peste hazard - filtrul nu se aplica",
+  "days_covered": 3244.0,
+  "balanced_agent": 66.48852018478375,
+  "balanced_baseline": 32.415411694238536,
   "balanced_directions": [
     "LONG",
     "SHORT"
   ],
-  "auc": 0.5998358780893536,
-  "auc_score_baseline": 0.5358415942422596,
+  "auc": 0.5979152996696856,
+  "auc_score_baseline": 0.5348493097031108,
   "agent_superior": true,
-  "majority_baseline": 70.13333333333334,
+  "majority_baseline": 70.3,
   "learning_status": "STALLED",
   "stalled_days": 82,
-  "predicted_positive_rate": 5.166666666666667,
+  "predicted_positive_rate": 4.966666666666667,
   "skew": {
     "ev_ema_fast": [
       100,
@@ -32687,11 +32693,11 @@
       100
     ],
     "ev_mtf_align": [
-      84,
+      83,
       83
     ],
     "ev_elliott": [
-      67,
+      68,
       76
     ],
     "ev_liq_struct": [
