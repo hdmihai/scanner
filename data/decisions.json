@@ -1,14 +1,59 @@
 {
-  "scan_time": "2027-01-02 03:21 UTC",
+  "scan_time": "2027-01-02 04:21 UTC",
   "decisions": {
+    "NEAR/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 29.6,
+      "agent_prob": 0.2897,
+      "elliott_bias": 0.2,
+      "next_entry": null
+    },
     "ZEN/USDT": {
       "action": "SKIP",
       "mode": "ASTEAPTA_CORECTIA",
-      "reason": "Elliott contrazice planul LONG (Primary Motive W5 BULLISH 58%: impulsul pare complet - W5 a atins 3.906, iar pretul a retras 162% din ea; urmeaza corectia A-B-C). Filtrul ramane activ prin histerezis - efectul nu e distinct de zero (auto-diagnostic, ultimele 3000 planuri (2736 backtest, 264 live): contra Elliott -0.206R, fara conflict -0.104R, diferenta +0.102R (IC95 pe blocuri de timp -0.074..+0.272)). Nivel urmarit pentru intrare: ~3.42695.",
-      "calibrated_prob": 29.6,
-      "agent_prob": 0.3051,
+      "reason": "Elliott contrazice planul LONG (Primary Motive W5 BULLISH 58%: impulsul pare complet - W5 a atins 3.906, iar pretul a retras 198% din ea; urmeaza corectia A-B-C). Filtrul ramane activ prin histerezis - efectul nu e distinct de zero (auto-diagnostic, ultimele 3000 planuri (2736 backtest, 264 live): contra Elliott -0.206R, fara conflict -0.104R, diferenta +0.102R (IC95 pe blocuri de timp -0.074..+0.272)). Nivel urmarit pentru intrare: ~3.42695.",
+      "calibrated_prob": 28.8,
+      "agent_prob": 0.3077,
       "elliott_bias": -0.849,
       "next_entry": 3.4269483039999997
+    },
+    "CHZ/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 39.2,
+      "agent_prob": 0.2845,
+      "elliott_bias": 0.6494,
+      "next_entry": null
+    },
+    "AVAX/USDT": {
+      "action": "ISSUE",
+      "mode": "EXPLORARE_ELLIOTT",
+      "reason": "Elliott contrazice planul SHORT (Primary Developing Motive W5 FORMING BEARISH 23%: W5 a atins deja tinta minima (5.289); finalul impulsului e aproape - potentialul ramas e mic, corectia A-B-C urmeaza). Emis pentru explorare, ca efectul sa ramana masurat.",
+      "calibrated_prob": 39.2,
+      "agent_prob": 0.2701,
+      "elliott_bias": -0.4,
+      "next_entry": 5.742243
+    },
+    "DOT/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 39.2,
+      "agent_prob": 0.3027,
+      "elliott_bias": 0.572,
+      "next_entry": null
+    },
+    "ICP/USDT": {
+      "action": "ISSUE",
+      "mode": "POARTA_DEZACTIVATA",
+      "reason": "poarta de calibrare dezactivata (USE_DECISION_GATE=false) - planul se emite; dovada walk-forward a portii e evaluata in auto-audit",
+      "calibrated_prob": 39.2,
+      "agent_prob": 0.3255,
+      "elliott_bias": 0.6768,
+      "next_entry": null
     }
   }
 }
